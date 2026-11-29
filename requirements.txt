@@ -4,4 +4,10 @@ requests
 beautifulsoup4
 python-dateutil
 lxml
-deep-translator
+numpy==1.26.4
+transformers==4.48.3
+sentencepiece
+sacremoses
+protobuf
+huggingface-hub
+safetensors
