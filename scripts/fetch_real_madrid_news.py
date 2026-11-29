@@ -1,1579 +1,1717 @@
+
 import json
 import re
 import time
+import unicodedata
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, asdict
 from datetime import datetime, timezone, timedelta
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import List, Optional
-from urllib.parse import quote_plus
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 from dateutil import parser as dtparser
+from deep_translator import GoogleTranslator
+
+
+# ==================================================
+# 1. 基本設定
+# ==================================================
 
 JST = timezone(timedelta(hours=9))
-OUTPUT_DIR = Path("output")
-OUTPUT_DIR.mkdir(exist_ok=True)
+
+OUTPUT_DIR = Path(__file__).resolve().parents[1] / "output"
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+MAX_ARTICLES = 5
+MAX_PER_DOMAIN = 2
+PRIMARY_HOURS = 24
+FALLBACK_HOURS = 72
+MAX_PER_SOURCE = 25
 
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/123.0 Safari/537.36"
+        "Chrome/131.0 Safari/537.36"
     )
 }
 
-KEYWORDS = [
-    "real madrid", "madridista", "los blancos", "rmcf",
-    "bernabéu", "bernabeu",
-    "ancelotti", "carlo ancelotti", "florentino", "florentino perez",
-    "courtois", "lunin",
-    "carvajal", "lucas vazquez", "vazquez", "rudiger", "rüdiger",
-    "militao", "éder militão", "alaba", "mendy", "fran garcia",
-    "bellingham", "camavinga", "tchouameni", "modric", "kroos",
-    "valverde", "arda guler", "guler", "ceballos",
-    "vinicius", "vinicius jr", "vini jr", "rodrygo", "mbappe",
-    "endrick", "brahim", "joselu",
-    "nico paz", "latasa", "marvel",
-    "real madrid vs", "madrid derby", "el clasico", "ucl",
-    "champions league", "la liga",
+SOURCES = [
+    (
+        "Real Madrid Official",
+        "https://www.realmadrid.com/en-US/news"
+    ),
+    (
+        "Managing Madrid",
+        "https://www.managingmadrid.com/"
+    ),
+    (
+        "Football España",
+        "https://www.football-espana.net/category/la-liga/real-madrid"
+    ),
+    (
+        "AS",
+        "https://en.as.com/soccer/"
+    ),
+    (
+        "OneFootball",
+        "https://onefootball.com/en/competition/laliga-10"
+    ),
+    (
+        "LaLiga",
+        "https://www.laliga.com/laliga-easports"
+    ),
+    (
+        "ESPN",
+        "https://www.espn.com/soccer/league/_/name/esp.1"
+    ),
+    (
+        "Sky Sports",
+        "https://www.skysports.com/la-liga"
+    ),
+    (
+        "Get Football News Spain",
+        "https://getfootballnewsspain.com/"
+    ),
+    (
+        "SoccerNews",
+        "https://www.soccernews.com/"
+    ),
+    (
+        "NewsNow",
+        "https://www.newsnow.co.uk/h/Sport/Football/La+Liga/Real+Madrid"
+    ),
 ]
 
-EXCLUDE_KEYWORDS = [
-    "real sociedad",
-    "betis",
-    "sevilla",
-    "girona",
-    "osasuna",
-    "barcelona femeni",
+RSS_SOURCES = [
+    (
+        "Managing Madrid",
+        "https://www.managingmadrid.com/rss/index.xml"
+    ),
+    (
+        "Football España",
+        "https://www.football-espana.net/feed"
+    ),
+    (
+        "Get Football News Spain",
+        "https://getfootballnewsspain.com/feed/"
+    ),
+    (
+        "SoccerNews",
+        "https://www.soccernews.com/feed/"
+    ),
 ]
 
+CLUB_KEYWORDS = [
+    "real madrid",
+    "madridista",
+    "los blancos",
+    "bernabeu",
+    "rmcf",
+]
+
+PLAYER_KEYWORDS = [
+    "mbappe",
+    "vinicius",
+    "vini jr",
+    "bellingham",
+    "valverde",
+    "courtois",
+    "lunin",
+    "camavinga",
+    "tchouameni",
+    "rodrygo",
+    "endrick",
+    "brahim",
+    "arda guler",
+    "guler",
+    "militao",
+    "rudiger",
+    "carvajal",
+    "mendy",
+    "ceballos",
+    "fran garcia",
+    "florentino",
+]
+
+EXCLUDED_PATHS = [
+    "/category/",
+    "/categories/",
+    "/tag/",
+    "/tags/",
+    "/author/",
+    "/authors/",
+    "/search/",
+    "/competition/",
+    "/standings/",
+    "/basket/",
+    "/basketball/",
+    "/women/",
+    "/femenino/",
+    "/video/",
+    "/videos/",
+    "/live-blog/",
+    "/gallery/",
+    "/galleries/",
+    "/podcast/",
+    "/podcasts/",
+]
+
+STOP_WORDS = set("""
+real madrid the a an of to in on for with from at by
+and or is are was were be been has have had will would
+could should as it its their his her after before
+about over new latest news report reports official
+confirmed update updates football soccer liga league
+champions says said que del los las una por para
+""".split())
+
+
+# ==================================================
+# 2. データ構造
+# ==================================================
 
 @dataclass
 class NewsItem:
     title: str
     link: str
     source: str
-    published: Optional[str] = None
+    published: str = ""
     summary: str = ""
+    article_text: str = ""
+    category: str = ""
+    title_ja: str = ""
+    summary_ja: str = ""
 
 
-def now_jst() -> datetime:
+def now_jst():
     return datetime.now(timezone.utc).astimezone(JST)
 
 
-def clean_text(text: str) -> str:
-    text = BeautifulSoup(text or "", "html.parser").get_text(" ", strip=True)
-    text = re.sub(r"\s+", " ", text).strip()
+def clean_text(text):
+    text = BeautifulSoup(
+        str(text or ""),
+        "html.parser"
+    ).get_text(" ", strip=True)
+
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def normalize_text(text):
+    text = unicodedata.normalize(
+        "NFKD",
+        clean_text(text).lower()
+    )
+
+    text = "".join(
+        c for c in text
+        if not unicodedata.combining(c)
+    )
+
     return text
 
 
-def get_html(url: str, timeout: int = 20) -> str:
-    r = requests.get(url, headers=HEADERS, timeout=timeout)
-    r.raise_for_status()
-    return r.text
+def get_domain(url):
+    host = urlsplit(url).hostname or ""
+    host = host.lower()
+
+    for prefix in ("www.", "en.", "amp.", "m."):
+        if host.startswith(prefix):
+            host = host[len(prefix):]
+
+    return host
 
 
-def parse_dt(value: Optional[str]) -> Optional[datetime]:
+def normalize_url(url):
+    parts = urlsplit(url.strip())
+
+    return urlunsplit((
+        "https",
+        parts.netloc.lower(),
+        parts.path.rstrip("/"),
+        "",
+        ""
+    ))
+
+
+def get_html(url, timeout=15):
+    response = requests.get(
+        url,
+        headers=HEADERS,
+        timeout=timeout
+    )
+
+    response.raise_for_status()
+    return response.text
+
+
+def parse_dt(value):
     if not value:
         return None
+
     try:
-        dt = dtparser.parse(value)
+        dt = dtparser.parse(str(value))
+
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
-        return dt
+
+        return dt.astimezone(timezone.utc)
+
     except Exception:
         return None
 
 
-def is_relevant(title: str, summary: str = "") -> bool:
-    hay = f"{title} {summary}".lower()
+def age_hours(dt):
+    if not dt:
+        return float("inf")
 
-    if any(ex in hay for ex in EXCLUDE_KEYWORDS):
-        return False
-
-    return any(k in hay for k in KEYWORDS)
-
-
-def normalize_title(title: str) -> str:
-    title = title.lower()
-
-    title = re.sub(r"\b(real madrid|report|rumor|rumour|official|update|news)\b", "", title)
-    title = re.sub(r"\s*-\s*(managing madrid|football españa|football espana|real madrid).*?$", "", title)
-    title = re.sub(r"[^a-z0-9]+", "", title)
-
-    return title
+    return (
+        datetime.now(timezone.utc) - dt
+    ).total_seconds() / 3600
 
 
-def dedupe_items(items: List[NewsItem]) -> List[NewsItem]:
-    seen_titles = set()
-    seen_links = set()
-    out = []
-
-    for item in items:
-        link_key = item.link.lower().strip().rstrip("/")
-        title_key = normalize_title(item.title)
-
-        if link_key in seen_links:
-            continue
-
-        if title_key and title_key in seen_titles:
-            continue
-
-        seen_links.add(link_key)
-        if title_key:
-            seen_titles.add(title_key)
-
-        out.append(item)
-
-    return out
-
-
-def filter_recent_items(items: List[NewsItem], hours: int = 24) -> List[NewsItem]:
-    now = now_jst()
-    recent = []
-
-    for item in items:
-        dt = parse_dt(item.published)
-
-        if not dt:
-            recent.append(item)
-            continue
-
-        dt_jst = dt.astimezone(JST)
-        if now - dt_jst <= timedelta(hours=hours):
-            recent.append(item)
-
-    return recent
-
-
-def sort_items(items: List[NewsItem]) -> List[NewsItem]:
-    def sort_key(item: NewsItem):
-        dt = parse_dt(item.published) or datetime(1970, 1, 1, tzinfo=timezone.utc)
-
-        score = 0
-        if "realmadrid.com" in item.link:
-            score -= 1
-        if "managingmadrid.com" in item.link:
-            score -= 0.5
-
-        return (dt, score)
-
-    return sorted(items, key=sort_key, reverse=True)
-
-
-def trim_summary(text: str, max_len: int = 180) -> str:
-    text = clean_text(text)
-    if len(text) <= max_len:
-        return text
-    return text[: max_len - 1].rstrip() + "…"
-
-
-def fetch_article_text(url: str, max_paragraphs: int = 5) -> str:
-    try:
-        html = get_html(url, timeout=20)
-        soup = BeautifulSoup(html, "lxml")
-
-        for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside"]):
-            tag.decompose()
-
-        paragraphs = []
-        for p in soup.select("p"):
-            text = clean_text(p.get_text(" ", strip=True))
-            if len(text) < 40:
-                continue
-            paragraphs.append(text)
-
-        return " ".join(paragraphs[:max_paragraphs])
-    except Exception as e:
-        print(f"[WARN] fetch_article_text failed: {url} / {e}")
-        return ""
-
-
-def generate_summary(item: NewsItem, max_len: int = 230) -> str:
-    base_text = clean_text(item.summary) if item.summary else ""
-
-    if len(base_text) < 60:
-        article_text = fetch_article_text(item.link)
-        if article_text:
-            base_text = article_text
-
-    if not base_text:
-        return "記事の詳細はリンク先で確認してください。"
-
-    sentences = re.split(r"(?<=[。.!?])\s+", base_text)
-    picked = []
-
-    for s in sentences:
-        s = clean_text(s)
-        if len(s) < 20:
-            continue
-        picked.append(s)
-        if len(" ".join(picked)) >= max_len:
-            break
-
-    result = " ".join(picked)
-
-    if len(result) > max_len:
-        result = result[: max_len - 1].rstrip() + "…"
-
-    return result
-
-
-def translate_title_simple(title: str) -> str:
-    t = clean_text(title)
-
-    rules = [
-        ("New Bernabéu", "新ベルナベウに関するニュース"),
-        ("Bernabéu", "ベルナベウに関するニュース"),
-        ("training", "トレーニングに関するニュース"),
-        ("Training", "トレーニングに関するニュース"),
-        ("Valverde", "バルベルデに関するニュース"),
-        ("Courtois", "クルトワに関するニュース"),
-        ("Florentino Pérez", "フロレンティーノ・ペレス会長に関するニュース"),
-        ("match", "試合に関するニュース"),
-        ("Match", "試合に関するニュース"),
-        ("injury", "負傷に関するニュース"),
-        ("Injury", "負傷に関するニュース"),
-        ("medical", "負傷・コンディションに関するニュース"),
-        ("Medical", "負傷・コンディションに関するニュース"),
-        ("transfer", "移籍に関するニュース"),
-        ("Transfer", "移籍に関するニュース"),
-        ("Champions League", "チャンピオンズリーグに関するニュース"),
-        ("Endrick", "エンドリッキに関するニュース"),
-        ("Vinicius", "ヴィニシウスに関するニュース"),
-        ("Mbappe", "エムバペに関するニュース"),
-        ("Bellingham", "ベリンガムに関するニュース"),
-        ("Rodrygo", "ロドリゴに関するニュース"),
-        ("Güler", "ギュレルに関するニュース"),
-        ("Guler", "ギュレルに関するニュース"),
+def extract_date_from_url(url):
+    patterns = [
+        (r"/(20\d{2})/(\d{1,2})/(\d{1,2})(?:/|$)", "ymd"),
+        (r"(\d{2})-(\d{2})-(20\d{2})(?:/|$)", "dmy"),
+        (r"(20\d{2})-(\d{2})-(\d{2})(?:/|$)", "ymd"),
     ]
 
-    for en, ja in rules:
-        if en in t:
-            return ja
+    path = urlsplit(url).path
 
-    return "レアル・マドリード関連ニュース"
+    for pattern, order in patterns:
+        match = re.search(pattern, path)
 
-
-def translate_summary_simple(title: str, en_summary: str) -> str:
-    text = clean_text(en_summary)
-    tl = clean_text(title).lower()
-    sl = text.lower()
-
-    if "bernabeu" in tl or "bernabéu" in tl:
-        return "ベルナベウに関する話題で、スタジアムの機能やクラブの将来性に注目が集まっている。収益面やブランド価値にも関わるテーマであり、今後のレアル・マドリードの成長戦略を考えるうえでも重要なニュース。"
-
-    if "training" in tl or "train" in tl:
-        return "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。"
-
-    if "injury" in tl or "medical" in tl:
-        return "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。"
-
-    if "transfer" in tl or "rumor" in tl or "rumour" in tl:
-        return "移籍や補強に関する話題で、今後のチーム編成や市場での動きに関わる内容として注目したい。若手の去就や主力選手の契約状況は、来季のレアル・マドリードの戦い方にも影響しそうだ。"
-
-    if "match" in tl or "preview" in tl or "derby" in tl:
-        return "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。"
-
-    if "champions league" in tl or "ucl" in tl:
-        return "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。"
-
-    if "real madrid" in sl:
-        return "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。"
-
-    return "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。"
-
-
-def build_japanese_summary(item: NewsItem, max_len: int = 230) -> str:
-    en_summary = generate_summary(item, max_len)
-    return translate_summary_simple(item.title, en_summary)
-
-
-def resolve_google_news_url(url: str) -> str:
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=10, allow_redirects=True)
-        return r.url
-    except Exception:
-        return url
-
-
-def fetch_google_news_rss(query: str, label: str, limit: int = 10) -> List[NewsItem]:
-    url = (
-        "https://news.google.com/rss/search?"
-        f"q={quote_plus(query)}&hl=en-US&gl=US&ceid=US:en"
-    )
-    feed = feedparser.parse(url)
-    items: List[NewsItem] = []
-
-    for entry in feed.entries[:limit]:
-        title = clean_text(entry.get("title", ""))
-        raw_link = entry.get("link", "")
-        link = resolve_google_news_url(raw_link)
-        summary = clean_text(entry.get("summary", ""))
-        published = entry.get("published", "") or entry.get("updated", "")
-
-        if not title or not link:
+        if not match:
             continue
 
-        if "news.google.com" in link:
+        try:
+            values = list(map(int, match.groups()))
+
+            if order == "ymd":
+                year, month, day = values
+            else:
+                day, month, year = values
+
+            return datetime(
+                year,
+                month,
+                day,
+                tzinfo=timezone.utc
+            )
+
+        except ValueError:
             continue
 
-        if not is_relevant(title, summary):
-            continue
+    return None
 
-        items.append(
-            NewsItem(
-                title=title,
-                link=link,
-                source=label,
-                published=published,
-                summary=summary,
+
+# ==================================================
+# 3. 記事URLの判定
+# ==================================================
+
+def is_article_url(url):
+    parts = urlsplit(url)
+
+    if parts.scheme not in ("http", "https"):
+        return False
+
+    path = parts.path.lower().rstrip("/")
+    domain = get_domain(url)
+
+    if not path:
+        return False
+
+    if any(word in path + "/" for word in EXCLUDED_PATHS):
+        return False
+
+    if path.endswith((
+        ".jpg", ".png", ".pdf", ".webp",
+        ".xml", ".jpeg", ".gif"
+    )):
+        return False
+
+    if domain == "managingmadrid.com":
+        return bool(
+            re.search(r"/\d{5,}/[^/]+", path)
+            or re.search(
+                r"/20\d{2}/\d{1,2}/\d{1,2}/[^/]+",
+                path
             )
         )
+
+    if domain == "football-espana.net":
+        return bool(
+            re.search(
+                r"/20\d{2}/\d{1,2}/\d{1,2}/[^/]+",
+                path
+            )
+        )
+
+    if domain == "realmadrid.com":
+        return (
+            "/news/football/first-team/" in path
+            or "/news/club/" in path
+        ) and len(path.split("/")) >= 6
+
+    if domain == "onefootball.com":
+        return (
+            "/news/" in path
+            and bool(re.search(r"-\d{5,}$", path))
+        )
+
+    if domain == "as.com":
+        return (
+            "/soccer/" in path
+            and path.endswith("-n")
+        )
+
+    if domain == "espn.com":
+        return "/story/" in path
+
+    if domain == "skysports.com":
+        return "/news/" in path
+
+    if domain == "laliga.com":
+        return (
+            "/news/" in path
+            or "/noticias/" in path
+        )
+
+    segments = [
+        s for s in path.split("/") if s
+    ]
+
+    return (
+        bool(segments)
+        and len(segments[-1]) >= 20
+        and segments[-1].count("-") >= 3
+    )
+
+
+def is_bad_title(title):
+    text = normalize_text(title)
+
+    exact_titles = {
+        "real madrid",
+        "real madrid news",
+        "real madrid transfer news",
+        "more real madrid news",
+        "la liga news",
+        "real madrid cf",
+        "atletico madrid",
+        "football news",
+    }
+
+    if text in exact_titles:
+        return True
+
+    patterns = [
+        "how to watch",
+        "live stream",
+        "tv channels",
+        "live online",
+        "predicted lineups",
+        "confirmed lineups",
+        "transfer news & rumors",
+        "transfer news & rumours",
+        "a real madrid community",
+    ]
+
+    return any(p in text for p in patterns)
+
+
+def is_relevant(title, body="", source=""):
+    title = normalize_text(title)
+    body = normalize_text(body[:3500])
+
+    if is_bad_title(title):
+        return False
+
+    if any(k in title for k in [
+        "euroleague",
+        "basketball",
+        "baloncesto",
+        "liga femenina",
+        "women's football",
+    ]):
+        return False
+
+    direct_title = any(
+        k in title for k in CLUB_KEYWORDS
+    )
+
+    direct_body = any(
+        k in body for k in CLUB_KEYWORDS
+    )
+
+    player_title = any(
+        k in title for k in PLAYER_KEYWORDS
+    )
+
+    if direct_title:
+        return True
+
+    if player_title and direct_body:
+        return True
+
+    if source in (
+        "Real Madrid Official",
+        "Managing Madrid"
+    ):
+        return direct_body
+
+    return False
+
+
+# ==================================================
+# 4. ニュース候補の収集
+# ==================================================
+
+def fetch_site(source, url):
+    items = []
+
+    try:
+        soup = BeautifulSoup(
+            get_html(url),
+            "lxml"
+        )
+
+        for a in soup.select("a[href]"):
+            href = a.get("href", "")
+            title = clean_text(a.get_text(" ", strip=True))
+
+            if len(title) < 12:
+                continue
+
+            link = urljoin(url, href)
+
+            if not is_article_url(link):
+                continue
+
+            if is_bad_title(title):
+                continue
+
+            if (
+                source != "NewsNow"
+                and get_domain(link) != get_domain(url)
+            ):
+                continue
+
+            if source not in (
+                "Real Madrid Official",
+                "Managing Madrid"
+            ):
+                normalized = normalize_text(title)
+
+                if not any(
+                    k in normalized
+                    for k in CLUB_KEYWORDS + PLAYER_KEYWORDS
+                ):
+                    continue
+
+            url_date = extract_date_from_url(link)
+
+            if url_date and age_hours(url_date) > FALLBACK_HOURS + 24:
+                continue
+
+            items.append(
+                NewsItem(
+                    title=title,
+                    link=normalize_url(link),
+                    source=source
+                )
+            )
+
+        items = dedupe_urls(items)[:MAX_PER_SOURCE]
+
+        print(f"[INFO] {source}: {len(items)} candidates")
+
+    except Exception as e:
+        print(f"[WARN] {source}: {e}")
 
     return items
 
 
-def fetch_realmadrid_official(limit: int = 12) -> List[NewsItem]:
-    url = "https://www.realmadrid.com/en-US/news"
-    html = get_html(url)
-    soup = BeautifulSoup(html, "lxml")
-    items: List[NewsItem] = []
-
-    for a in soup.select("a[href]"):
-        href = a.get("href", "").strip()
-        text = clean_text(a.get_text(" ", strip=True))
-
-        if not href or not text:
-            continue
-        if "/news/" not in href:
-            continue
-        if len(text) < 12:
-            continue
-
-        if href.startswith("/"):
-            link = "https://www.realmadrid.com" + href
-        elif href.startswith("http"):
-            link = href
-        else:
-            continue
-
-        if not is_relevant(text, "") and "real madrid" not in link.lower():
-            continue
-
-        items.append(
-            NewsItem(
-                title=text,
-                link=link,
-                source="Real Madrid Official",
-                published="",
-                summary="",
-            )
-        )
-
-    return dedupe_items(items)[:limit]
-
-
-def fetch_managing_madrid(limit: int = 12) -> List[NewsItem]:
-    url = "https://www.managingmadrid.com/"
-    html = get_html(url)
-    soup = BeautifulSoup(html, "lxml")
-    items: List[NewsItem] = []
-
-    for a in soup.select("a[href]"):
-        href = a.get("href", "").strip()
-        text = clean_text(a.get_text(" ", strip=True))
-
-        if not href or not text:
-            continue
-        if "managingmadrid.com" not in href and not href.startswith("/"):
-            continue
-        if len(text) < 12:
-            continue
-
-        if href.startswith("/"):
-            link = "https://www.managingmadrid.com" + href
-        else:
-            link = href
-
-        low_link = link.lower().rstrip("/")
-
-        if low_link == "https://www.managingmadrid.com":
-            continue
-
-        category_paths = [
-            "managingmadrid.com/real-madrid-cf-news",
-            "managingmadrid.com/real-madrid-cf-transfer-talk",
-            "managingmadrid.com/real-madrid-cf-champions-league",
-        ]
-
-        if any(path in low_link for path in category_paths) and "/20" not in low_link:
-            continue
-
-        if not is_relevant(text, ""):
-            continue
-
-        items.append(
-            NewsItem(
-                title=text,
-                link=link,
-                source="Managing Madrid",
-                published="",
-                summary="",
-            )
-        )
-
-    return dedupe_items(items)[:limit]
-
-
-def fetch_football_espana(limit: int = 12) -> List[NewsItem]:
-    url = "https://www.football-espana.net/category/la-liga/real-madrid"
-    html = get_html(url)
-    soup = BeautifulSoup(html, "lxml")
-    items: List[NewsItem] = []
-
-    for a in soup.select("a[href]"):
-        href = a.get("href", "").strip()
-        text = clean_text(a.get_text(" ", strip=True))
-
-        if not href or not text:
-            continue
-        if "football-espana.net" not in href and not href.startswith("/"):
-            continue
-        if len(text) < 12:
-            continue
-
-        if href.startswith("/"):
-            link = "https://www.football-espana.net" + href
-        else:
-            link = href
-
-        if link.rstrip("/") == "https://www.football-espana.net":
-            continue
-
-        if not is_relevant(text, ""):
-            continue
-
-        items.append(
-            NewsItem(
-                title=text,
-                link=link,
-                source="Football España",
-                published="",
-                summary="",
-            )
-        )
-
-    return dedupe_items(items)[:limit]
-
-
-def fetch_extra_sites() -> List[NewsItem]:
-    sources = [
-        ("LaLiga", "https://www.laliga.com/laliga-easports", "https://www.laliga.com"),
-        ("Football España Home", "https://www.football-espana.net/", "https://www.football-espana.net"),
-        ("AS", "https://en.as.com/soccer/", "https://en.as.com"),
-        ("OneFootball", "https://onefootball.com/en/competition/laliga-10", "https://onefootball.com"),
-        ("ESPN", "https://www.espn.com/soccer/league/_/name/esp.1", "https://www.espn.com"),
-        ("Sky Sports", "https://www.skysports.com/la-liga", "https://www.skysports.com"),
-        ("NewsNow", "https://www.newsnow.co.uk/h/?search=La%2BLiga&lang=a", "https://www.newsnow.co.uk"),
-    ]
-
-    extra_keywords = [
-        "madrid", "real madrid", "bellingham", "vinicius", "vini", "rodrygo",
-        "mbappe", "valverde", "courtois", "ancelotti", "florentino",
-        "camavinga", "tchouameni", "modric", "guler", "endrick", "bernabeu",
-    ]
-
-    bad_exact_urls = {
-        "https://www.managingmadrid.com",
-        "https://www.football-espana.net",
-        "https://en.as.com/soccer",
-        "https://www.skysports.com/la-liga",
-        "https://onefootball.com/en/competition/laliga-10",
-        "https://www.laliga.com/laliga-easports",
-        "https://www.newsnow.co.uk/h/?search=La%2BLiga&lang=a",
-    }
-
-    items: List[NewsItem] = []
-
-    for label, url, base in sources:
-        try:
-            html = get_html(url)
-            soup = BeautifulSoup(html, "lxml")
-
-            source_count = 0
-
-            for a in soup.select("a[href]"):
-                href = a.get("href", "").strip()
-                text = clean_text(a.get_text(" ", strip=True))
-
-                if not href or not text:
-                    continue
-                if len(text) < 10:
-                    continue
-
-                if href.startswith("/"):
-                    link = base + href
-                else:
-                    link = href
-
-                if link.rstrip("/") in bad_exact_urls:
-                    continue
-
-                if not link.startswith("http"):
-                    continue
-
-                hay = text.lower()
-                if not any(k in hay for k in extra_keywords):
-                    continue
-
-                items.append(
-                    NewsItem(
-                        title=text,
-                        link=link,
-                        source=label,
-                        published="",
-                        summary="",
-                    )
-                )
-                source_count += 1
-
-            print(f"[INFO] {label}: {source_count} items")
-
-        except Exception as e:
-            print(f"[WARN] {label} failed: {e}")
-
-    return dedupe_items(items)[:40]
-
-
-def collect_all_items() -> List[NewsItem]:
-    all_items: List[NewsItem] = []
-
-    fetchers = [
-        ("realmadrid_official", fetch_realmadrid_official),
-        ("managing_madrid", fetch_managing_madrid),
-        ("football_espana", fetch_football_espana),
-    ]
-
-    for name, fn in fetchers:
-        try:
-            items = fn()
-            all_items.extend(items)
-            time.sleep(1)
-        except Exception as e:
-            print(f"[WARN] {name} failed: {e}")
+def fetch_rss(source, url):
+    items = []
 
     try:
-        extra_items = fetch_extra_sites()
-        all_items.extend(extra_items)
-        time.sleep(1)
-    except Exception as e:
-        print(f"[WARN] extra sites failed: {e}")
+        response = requests.get(
+            url,
+            headers=HEADERS,
+            timeout=15
+        )
 
-    rss_queries = [
-        ("Google News / Real Madrid", "Real Madrid when:1d"),
-        ("Google News / Managing Madrid", "Real Madrid site:managingmadrid.com when:1d"),
-        ("Google News / Football España", "Real Madrid site:football-espana.net when:1d"),
-        ("Google News / AS", "Real Madrid site:en.as.com when:1d"),
-        ("Google News / Sky Sports", "Real Madrid site:skysports.com when:1d"),
+        response.raise_for_status()
+
+        feed = feedparser.parse(response.content)
+
+        for entry in feed.entries[:40]:
+            title = clean_text(entry.get("title", ""))
+            link = entry.get("link", "")
+
+            published = (
+                entry.get("published", "")
+                or entry.get("updated", "")
+            )
+
+            summary = clean_text(
+                entry.get("summary", "")
+            )
+
+            if not title or not is_article_url(link):
+                continue
+
+            dt = parse_dt(published)
+
+            if dt and age_hours(dt) > FALLBACK_HOURS:
+                continue
+
+            if not is_relevant(
+                title,
+                summary,
+                source
+            ):
+                continue
+
+            items.append(
+                NewsItem(
+                    title=title,
+                    link=normalize_url(link),
+                    source=source,
+                    published=published,
+                    summary=summary
+                )
+            )
+
+        print(f"[INFO] RSS {source}: {len(items)} candidates")
+
+    except Exception as e:
+        print(f"[WARN] RSS {source}: {e}")
+
+    return items
+
+
+def dedupe_urls(items):
+    results = {}
+
+    for item in items:
+        key = normalize_url(item.link)
+
+        if key not in results:
+            results[key] = item
+            continue
+
+        old = results[key]
+
+        if not old.published and item.published:
+            old.published = item.published
+
+        if len(item.summary) > len(old.summary):
+            old.summary = item.summary
+
+    return list(results.values())
+
+
+# ==================================================
+# 5. 記事本文・公開日時の取得
+# ==================================================
+
+def walk_json(data):
+    if isinstance(data, dict):
+        yield data
+
+        for value in data.values():
+            yield from walk_json(value)
+
+    elif isinstance(data, list):
+        for value in data:
+            yield from walk_json(value)
+
+
+def extract_article_metadata(soup):
+    published = ""
+    body = ""
+    headline = ""
+
+    date_selectors = [
+        'meta[property="article:published_time"]',
+        'meta[name="article:published_time"]',
+        'meta[itemprop="datePublished"]',
+        'meta[name="datePublished"]',
+        'meta[name="pubdate"]',
+        'meta[name="publish-date"]',
     ]
 
-    for label, query in rss_queries:
+    for selector in date_selectors:
+        tag = soup.select_one(selector)
+
+        if tag:
+            value = tag.get("content", "")
+
+            if parse_dt(value):
+                published = value
+                break
+
+    for script in soup.select(
+        'script[type="application/ld+json"]'
+    ):
         try:
-            items = fetch_google_news_rss(query, label=label)
-            all_items.extend(items)
-            time.sleep(1)
-        except Exception as e:
-            print(f"[WARN] RSS {label} failed: {e}")
+            data = json.loads(
+                script.string or script.get_text()
+            )
 
-    all_items = dedupe_items(all_items)
-    all_items = [item for item in all_items if "news.google.com" not in item.link]
+            for node in walk_json(data):
+                types = node.get("@type", [])
 
-    recent_items = filter_recent_items(all_items, 24)
+                if isinstance(types, str):
+                    types = [types]
 
-    if len(recent_items) >= 3:
-        all_items = recent_items
-    else:
-        print("[WARN] recent items are few. fallback to all collected items.")
+                if not any(
+                    t in types for t in (
+                        "NewsArticle",
+                        "Article",
+                        "BlogPosting",
+                        "SportsArticle",
+                        "ReportageNewsArticle"
+                    )
+                ):
+                    continue
 
-    all_items = sort_items(all_items)
+                if not published:
+                    published = node.get(
+                        "datePublished", ""
+                    )
 
-    source_summary = {}
-    for item in all_items:
-        source_summary[item.source] = source_summary.get(item.source, 0) + 1
+                if not headline:
+                    headline = clean_text(
+                        node.get("headline", "")
+                    )
 
-    print("[INFO] source counts:", source_summary)
+                candidate = clean_text(
+                    node.get("articleBody", "")
+                )
 
-    return all_items
+                if len(candidate) > len(body):
+                    body = candidate
 
-
-def pick_diverse_items(items: List[NewsItem], limit: int = 5, max_per_domain: int = 2) -> List[NewsItem]:
-    bad_exact_urls = {
-        "https://www.managingmadrid.com",
-        "https://www.football-espana.net",
-        "https://en.as.com/soccer",
-        "https://www.skysports.com/la-liga",
-        "https://onefootball.com/en/competition/laliga-10",
-        "https://www.laliga.com/laliga-easports",
-        "https://www.newsnow.co.uk/h/?search=La%2BLiga&lang=a",
-    }
-
-    def normalize_url(url: str) -> str:
-        url = url.lower().strip().rstrip("/")
-        url = url.replace("http://", "https://")
-        return url
-
-    def get_domain(url: str) -> str:
-        u = normalize_url(url)
-        u = u.replace("https://", "")
-        domain = u.split("/")[0]
-        if domain.startswith("www."):
-            domain = domain[4:]
-        return domain
-
-    def get_topic_group(item: NewsItem) -> str:
-        title = normalize_title(item.title)
-        return f"title:{title[:80]}"
-
-    def is_bad_item(item: NewsItem) -> bool:
-        link = normalize_url(item.link)
-        title = item.title.lower()
-
-        if link in {normalize_url(u) for u in bad_exact_urls}:
-            return True
-
-        managing_categories = [
-            "/real-madrid-cf-news",
-            "/real-madrid-cf-transfer-talk",
-            "/real-madrid-cf-champions-league",
-        ]
-
-        if "managingmadrid.com/" in link:
-            if any(path in link for path in managing_categories) and "/20" not in link:
-                return True
-
-        bad_title_patterns = [
-            "real madrid cf: news",
-            "real madrid transfer news & rumors",
-            "real madrid transfer news & rumours",
-            "real madrid cf: champions league",
-            "a real madrid community",
-            "la liga news",
-        ]
-
-        if any(p in title for p in bad_title_patterns):
-            return True
-
-        return False
-
-    filtered = [item for item in items if not is_bad_item(item)]
-    filtered = sort_items(filtered)
-
-    picked = []
-    domain_counts = {}
-    used_groups = set()
-
-    for item in filtered:
-        domain = get_domain(item.link)
-        topic_group = get_topic_group(item)
-
-        if domain_counts.get(domain, 0) >= max_per_domain:
-            continue
-        if topic_group in used_groups:
+        except Exception:
             continue
 
-        picked.append(item)
-        domain_counts[domain] = domain_counts.get(domain, 0) + 1
-        used_groups.add(topic_group)
+    if not published:
+        tag = soup.select_one(
+            'time[itemprop="datePublished"], '
+            'time.published[datetime], '
+            'article time[datetime]'
+        )
 
-        if len(picked) >= limit:
-            return picked
+        if tag:
+            published = tag.get("datetime", "")
 
-    for item in filtered:
-        if item in picked:
+    if not headline:
+        tag = soup.select_one("article h1, main h1, h1")
+
+        if tag:
+            headline = clean_text(tag.get_text())
+
+    return published, body, headline
+
+
+def extract_body(soup):
+    for tag in soup.select(
+        "script, style, nav, header, footer, aside, "
+        "noscript, .related-posts, .advertisement, "
+        ".comments, .newsletter"
+    ):
+        tag.decompose()
+
+    selectors = [
+        '[itemprop="articleBody"]',
+        ".article-body",
+        ".article-content",
+        ".entry-content",
+        ".post-content",
+        ".article__body",
+        "article",
+        "main",
+    ]
+
+    best = ""
+
+    for selector in selectors:
+        container = soup.select_one(selector)
+
+        if not container:
             continue
 
-        topic_group = get_topic_group(item)
-        if topic_group in used_groups:
-            continue
+        paragraphs = []
 
-        picked.append(item)
-        used_groups.add(topic_group)
+        for p in container.select("p"):
+            text = clean_text(p.get_text(" ", strip=True))
 
-        if len(picked) >= limit:
+            if len(text) < 45:
+                continue
+
+            low = normalize_text(text)
+
+            if any(k in low for k in [
+                "subscribe to",
+                "sign up for",
+                "privacy policy",
+                "cookie policy",
+                "all rights reserved",
+                "follow us on",
+                "read more:",
+            ]):
+                continue
+
+            paragraphs.append(text)
+
+        candidate = "\n".join(paragraphs)
+
+        if len(candidate) > len(best):
+            best = candidate
+
+        if len(best) >= 500:
             break
 
-    return picked
+    return best[:7000]
 
 
-def build_note_md(items: List[NewsItem]) -> str:
+def enrich_item(item):
+    try:
+        response = requests.get(
+            item.link,
+            headers=HEADERS,
+            timeout=15
+        )
+
+        response.raise_for_status()
+
+        final_url = normalize_url(response.url)
+
+        if not is_article_url(final_url):
+            return None
+
+        item.link = final_url
+
+        soup = BeautifulSoup(
+            response.text,
+            "lxml"
+        )
+
+        published, body, headline = (
+            extract_article_metadata(soup)
+        )
+
+        dt = (
+            parse_dt(published)
+            or parse_dt(item.published)
+            or extract_date_from_url(item.link)
+        )
+
+        if not dt:
+            print(f"[SKIP] No publication date: {item.title}")
+            return None
+
+        hours = age_hours(dt)
+
+        if hours > FALLBACK_HOURS or hours < -24:
+            return None
+
+        item.published = dt.isoformat()
+
+        if headline and len(headline) >= 12:
+            item.title = headline
+
+        if len(body) < 250:
+            body = extract_body(soup)
+
+        if len(body) < 150:
+            body = item.summary
+
+        if len(body) < 150:
+            print(f"[SKIP] No article text: {item.title}")
+            return None
+
+        item.article_text = body[:7000]
+
+        if not is_relevant(
+            item.title,
+            item.article_text,
+            item.source
+        ):
+            return None
+
+        item.category = classify_article(item)
+
+        return item
+
+    except Exception as e:
+        print(f"[WARN] Article failed: {item.link} / {e}")
+        return None
+
+
+# ==================================================
+# 6. ニュース分類
+# ==================================================
+
+def classify_article(item):
+    text = normalize_text(
+        item.title + " " + item.link
+    )
+
+    categories = [
+        (
+            "負傷・コンディション",
+            [
+                "injury", "injured", "medical",
+                "fitness", "recovery", "ruled out",
+                "lesion", "lesionado", "injuries",
+            ]
+        ),
+        (
+            "移籍・契約",
+            [
+                "transfer", "contract", "extension",
+                "renewal", "signing", "loan",
+                "signs", "renew", "fichaje",
+                "renovacion", "until 2031",
+            ]
+        ),
+        (
+            "クラブ運営",
+            [
+                "florentino", "tebas", "negreira",
+                "finance", "revenue", "president",
+                "stadium", "assembly", "sponsorship",
+            ]
+        ),
+        (
+            "試合・戦術",
+            [
+                "player ratings", "immediate reaction",
+                "defeat", "victory", "match",
+                "tactical", "lineup", " vs ",
+                "crónica", "cronica", "highlights",
+                "beat", "wins", "loses",
+            ]
+        ),
+        (
+            "監督・選手の発言",
+            [
+                "interview", "press conference",
+                "says", "said", "message",
+                "praises", "speaks", "quotes",
+            ]
+        ),
+        (
+            "選手・記録",
+            [
+                "record", "award", "nominated",
+                "team of the week", "appearances",
+                "milestone", "100 games",
+            ]
+        ),
+        (
+            "チーム情報",
+            [
+                "training", "squad", "preparation",
+                "returns", "called up",
+            ]
+        ),
+    ]
+
+    for category, words in categories:
+        if any(word in text for word in words):
+            return category
+
+    if re.search(r"\b\d+\s*[-:]\s*\d+\b", text):
+        return "試合・戦術"
+
+    return "その他"
+
+
+# ==================================================
+# 7. 同じニュースの重複排除
+# ==================================================
+
+def title_tokens(text):
+    words = re.findall(
+        r"[a-z0-9]+",
+        normalize_text(text)
+    )
+
+    return {
+        word for word in words
+        if len(word) >= 3
+        and word not in STOP_WORDS
+    }
+
+
+def get_players(item):
+    text = normalize_text(
+        item.title + " " + item.link
+    )
+
+    return {
+        player for player in PLAYER_KEYWORDS
+        if player in text
+    }
+
+
+def get_match_opponents(item):
+    text = normalize_text(
+        item.title + " "
+        + item.link + " "
+        + item.article_text[:900]
+    )
+
+    opponents = [
+        "alaves", "barcelona", "atletico",
+        "villarreal", "sevilla", "valencia",
+        "getafe", "osasuna", "girona",
+        "betis", "real sociedad", "celta",
+        "espanyol", "mallorca", "rayo",
+        "athletic", "elche", "levante",
+        "oviedo", "manchester city",
+        "manchester united", "liverpool",
+        "arsenal", "chelsea", "bayern",
+        "dortmund", "juventus", "inter milan",
+        "roma", "psg", "benfica", "napoli",
+    ]
+
+    return {
+        team for team in opponents
+        if re.search(
+            r"\b" + re.escape(team) + r"\b",
+            text
+        )
+    }
+
+
+def get_event_type(item):
+    text = normalize_text(
+        item.title + " " + item.link
+    )
+
+    events = [
+        (
+            "contract",
+            [
+                "contract", "extension", "renew",
+                "lock down", "renovacion",
+            ]
+        ),
+        (
+            "injury",
+            [
+                "injury", "injured", "medical",
+                "fitness", "lesion", "ruled out",
+            ]
+        ),
+        (
+            "transfer",
+            [
+                "transfer", "signing", "loan",
+                "fichaje", "move to",
+            ]
+        ),
+        (
+            "award",
+            [
+                "award", "nominated", "nomination",
+                "team of the week",
+            ]
+        ),
+        (
+            "dispute",
+            [
+                "tebas", "negreira", "legal action",
+            ]
+        ),
+        (
+            "match",
+            [
+                "player ratings", "immediate reaction",
+                "defeat", "victory", "match",
+                "lineup", " vs ", "cronica",
+                "beat", "wins", "loses",
+            ]
+        ),
+    ]
+
+    for event, words in events:
+        if any(word in text for word in words):
+            return event
+
+    if re.search(r"\b\d+\s*[-:]\s*\d+\b", text):
+        return "match"
+
+    return ""
+
+
+def jaccard_similarity(a, b):
+    if not a or not b:
+        return 0.0
+
+    return len(a & b) / len(a | b)
+
+
+def is_duplicate(a, b):
+    if normalize_url(a.link) == normalize_url(b.link):
+        return True
+
+    ta = normalize_text(a.title)
+    tb = normalize_text(b.title)
+
+    if SequenceMatcher(None, ta, tb).ratio() >= 0.76:
+        return True
+
+    tokens_a = title_tokens(a.title)
+    tokens_b = title_tokens(b.title)
+
+    if jaccard_similarity(tokens_a, tokens_b) >= 0.48:
+        return True
+
+    body_a = title_tokens(a.article_text[:1200])
+    body_b = title_tokens(b.article_text[:1200])
+
+    if jaccard_similarity(body_a, body_b) >= 0.65:
+        return True
+
+    event_a = get_event_type(a)
+    event_b = get_event_type(b)
+
+    players_a = get_players(a)
+    players_b = get_players(b)
+
+    # 同じ選手の契約・負傷・移籍・受賞
+    if (
+        event_a
+        and event_a == event_b
+        and event_a in (
+            "contract",
+            "injury",
+            "transfer",
+            "award"
+        )
+        and players_a & players_b
+    ):
+        return True
+
+    # 同じ試合の結果・採点・リアクション
+    if (
+        event_a == "match"
+        and event_b == "match"
+        and get_match_opponents(a)
+        & get_match_opponents(b)
+    ):
+        return True
+
+    # 同じクラブ内の論争
+    if event_a == event_b == "dispute":
+        if tokens_a & tokens_b & {"tebas", "negreira"}:
+            return True
+
+    # 同じ選手・同じ分類・類似した見出し
+    if (
+        players_a & players_b
+        and a.category == b.category
+        and jaccard_similarity(tokens_a, tokens_b) >= 0.25
+    ):
+        return True
+
+    return False
+
+
+# ==================================================
+# 8. 記事の優先順位
+# ==================================================
+
+def article_quality(item):
+    text = normalize_text(item.title)
+
+    score = min(
+        len(item.article_text) / 1000,
+        5
+    )
+
+    if item.source == "Real Madrid Official":
+        score += 1.5
+
+    if "official" in text:
+        score += 1
+
+    if "player ratings" in text:
+        score -= 0.5
+
+    if "immediate reaction" in text:
+        score -= 0.5
+
+    return score
+
+
+def sort_items(items):
+    return sorted(
+        items,
+        key=lambda item: (
+            age_hours(parse_dt(item.published))
+            <= PRIMARY_HOURS,
+            -age_hours(parse_dt(item.published))
+            + article_quality(item)
+        ),
+        reverse=True
+    )
+
+
+def pick_diverse_items(items):
+    picked = []
+    domain_counts = Counter()
+    category_counts = Counter()
+
+    ordered = sort_items(items)
+
+    def add_items(
+        hours,
+        domain_limit,
+        category_limit
+    ):
+        while len(picked) < MAX_ARTICLES:
+            candidates = []
+
+            for item in ordered:
+                if item in picked:
+                    continue
+
+                if age_hours(
+                    parse_dt(item.published)
+                ) > hours:
+                    continue
+
+                domain = get_domain(item.link)
+
+                if domain_counts[domain] >= domain_limit:
+                    continue
+
+                if category_counts[item.category] >= category_limit:
+                    continue
+
+                if any(
+                    is_duplicate(item, old)
+                    for old in picked
+                ):
+                    continue
+
+                candidates.append(item)
+
+            if not candidates:
+                break
+
+            # 未採用の分類・媒体を優先
+            candidates.sort(
+                key=lambda item: (
+                    category_counts[item.category] == 0,
+                    domain_counts[get_domain(item.link)] == 0,
+                    -age_hours(parse_dt(item.published))
+                    + article_quality(item)
+                ),
+                reverse=True
+            )
+
+            item = candidates[0]
+
+            picked.append(item)
+
+            domain_counts[
+                get_domain(item.link)
+            ] += 1
+
+            category_counts[item.category] += 1
+
+    # 24時間以内・異なる分類を優先
+    add_items(PRIMARY_HOURS, MAX_PER_DOMAIN, 1)
+
+    # 24時間以内・同じ分類でも別ニュースなら許可
+    add_items(PRIMARY_HOURS, MAX_PER_DOMAIN, 2)
+
+    # 72時間以内まで対象を拡大
+    add_items(FALLBACK_HOURS, MAX_PER_DOMAIN, 1)
+    add_items(FALLBACK_HOURS, MAX_PER_DOMAIN, 2)
+
+    # 記事不足時のみ媒体・分類の上限を緩和
+    # 内容の重複判定は解除しない
+    add_items(FALLBACK_HOURS, MAX_ARTICLES, MAX_ARTICLES)
+
+    return picked[:MAX_ARTICLES]
+
+
+# ==================================================
+# 9. 無料翻訳・記事要約
+# ==================================================
+
+TRANSLATION_CACHE = {}
+
+
+def translate_text(text):
+    text = clean_text(text)
+
+    if not text:
+        return ""
+
+    if text in TRANSLATION_CACHE:
+        return TRANSLATION_CACHE[text]
+
+    for attempt in range(3):
+        try:
+            result = GoogleTranslator(
+                source="auto",
+                target="ja"
+            ).translate(text[:4500])
+
+            if result:
+                TRANSLATION_CACHE[text] = result
+                time.sleep(0.5)
+                return result
+
+        except Exception as e:
+            print(f"[WARN] Translation attempt {attempt + 1}: {e}")
+            time.sleep(2)
+
+    return ""
+
+
+def polish_japanese(text):
+    replacements = {
+        "レアルマドリード": "レアル・マドリード",
+        "レアル・マドリッド": "レアル・マドリード",
+        "ヴィニシウス・ジュニオール": "ヴィニシウス",
+        "ビニシウス": "ヴィニシウス",
+        "ムバッペ": "エムバペ",
+        "ベリンガム": "ベリンガム",
+        "クルトイス": "クルトワ",
+        "ベルナベウスタジアム": "ベルナベウ",
+    }
+
+    for old, new in replacements.items():
+        text = text.replace(old, new)
+
+    return text.strip()
+
+
+def extract_important_sentences(item):
+    text = clean_text(item.article_text)
+
+    sentences = re.split(
+        r"(?<=[.!?。！？])\s+",
+        text
+    )
+
+    sentences = [
+        sentence for sentence in sentences
+        if len(sentence) >= 35
+    ]
+
+    if not sentences:
+        return text[:1000]
+
+    title_words = title_tokens(item.title)
+
+    scored = []
+
+    for index, sentence in enumerate(sentences[:25]):
+        words = title_tokens(sentence)
+
+        score = len(words & title_words) * 2
+
+        if index < 3:
+            score += 5 - index
+
+        if re.search(r"\d", sentence):
+            score += 1
+
+        if any(
+            k in normalize_text(sentence)
+            for k in CLUB_KEYWORDS
+        ):
+            score += 2
+
+        scored.append(
+            (score, index, sentence)
+        )
+
+    scored.sort(
+        key=lambda x: x[0],
+        reverse=True
+    )
+
+    selected = []
+
+    for _, index, sentence in scored:
+        if any(
+            SequenceMatcher(
+                None,
+                sentence,
+                old_sentence
+            ).ratio() > 0.75
+            for _, old_sentence in selected
+        ):
+            continue
+
+        selected.append((index, sentence))
+
+        if len(selected) >= 4:
+            break
+
+    selected.sort(key=lambda x: x[0])
+
+    result = " ".join(
+        sentence for _, sentence in selected
+    )
+
+    return result[:1600]
+
+
+def translate_article(item):
+    translated_title = translate_text(item.title)
+
+    item.title_ja = (
+        polish_japanese(translated_title)
+        if translated_title
+        else "日本語タイトルの翻訳に失敗しました"
+    )
+
+    important_text = extract_important_sentences(item)
+
+    item.summary = important_text
+
+    translated_summary = translate_text(
+        important_text
+    )
+
+    if translated_summary:
+        item.summary_ja = polish_japanese(
+            translated_summary
+        )
+    else:
+        item.summary_ja = (
+            "日本語への自動翻訳に失敗しました。"
+            "以下は抽出した原文です。\n\n"
+            + important_text
+        )
+
+    return item
+
+
+# ==================================================
+# 10. 全体コメント
+# ==================================================
+
+def build_overall_comment(items):
+    if not items:
+        return (
+            "公開日時と記事本文を確認できる"
+            "有効なニュースを取得できませんでした。"
+        )
+
+    categories = list(dict.fromkeys(
+        item.category for item in items
+    ))
+
+    headlines = [
+        item.title_ja
+        for item in items[:3]
+        if item.title_ja
+        and "翻訳に失敗" not in item.title_ja
+    ]
+
+    parts = []
+
+    if headlines:
+        parts.append(
+            "今回の主なトピックは、"
+            + "、".join(
+                f"「{title}」"
+                for title in headlines
+            )
+            + "です。"
+        )
+
+    parts.append(
+        "今回は"
+        + "・".join(categories)
+        + f"など、異なる内容のニュースを"
+        + f"{len(items)}件取り上げました。"
+    )
+
+    if "負傷・コンディション" in categories:
+        parts.append(
+            "負傷者の回復状況と今後の選手起用に注目です。"
+        )
+
+    if "移籍・契約" in categories:
+        parts.append(
+            "移籍や契約については、"
+            "報道とクラブの正式発表を区別して"
+            "確認していきたいところです。"
+        )
+
+    if "試合・戦術" in categories:
+        parts.append(
+            "直近の試合内容が次戦の戦術や"
+            "チーム編成にどう影響するかにも注目したいです。"
+        )
+
+    return "\n\n".join(parts)
+
+
+# ==================================================
+# 11. Note用ニュース
+# ==================================================
+
+def build_note_md(items):
     date_str = now_jst().strftime("%Y-%m-%d")
+
     lines = [
-        f"📰 レアル・マドリードニュースまとめ（{date_str}）",
+        f"# 📰 レアル・マドリードニュースまとめ（{date_str}）",
         "",
     ]
 
     if not items:
         lines += [
-            "本日は有力な更新を取得できませんでした。",
+            "有効な最新ニュースを取得できませんでした。",
             "",
-            "🧾 記事全体のコメント",
-            "",
-            "今日は大きな更新が少ない一日でした。主要メディアを中心に引き続き確認していきます。",
+            "次回の自動更新をお待ちください。",
         ]
+
         return "\n".join(lines)
 
-    top_items = pick_diverse_items(items, 5)
-    number_map = ["①", "②", "③", "④", "⑤"]
+    numbers = ["①", "②", "③", "④", "⑤"]
 
-    for i, item in enumerate(top_items):
-        ja_summary = build_japanese_summary(item, 230)
-        ja_title = translate_title_simple(item.title)
+    for index, item in enumerate(items):
+        dt = parse_dt(item.published)
+
+        date_label = (
+            dt.astimezone(JST).strftime("%Y-%m-%d %H:%M")
+            if dt else "不明"
+        )
 
         lines += [
-            f"{number_map[i]} **{item.title}**",
-            f"**{ja_title}**",
+            f"## {numbers[index]} {item.title}",
+            "",
+            f"**{item.title_ja}**",
+            "",
+            f"情報元：{item.source}",
+            "",
+            f"分類：{item.category}",
+            "",
+            f"公開日時（日本時間・日付のみ取得時は概算）：{date_label}",
             "",
             "🔗 リンク",
+            "",
             item.link,
             "",
-            "📝 要約（日本語）",
-            ja_summary,
+            "📝 **要約（日本語）**",
+            "",
+            item.summary_ja,
+            "",
+            "---",
             "",
         ]
 
     lines += [
-        "🧾 記事全体のコメント",
+        "## 🧾 記事全体のコメント",
         "",
-        "今日もレアル・マドリード関連の動きは多く、チーム状況・選手評価・クラブの方向性まで幅広く追う必要がある一日。公式発表だけでなく、専門メディアやリーガ全体の視点も合わせて見ることで、今後の流れがより立体的に見えてくる。",
+        build_overall_comment(items),
+        "",
+        "※海外メディアの記事から重要部分を抽出し、"
+        "自動翻訳したニュースまとめです。",
     ]
 
     return "\n".join(lines)
 
 
-def build_x_text(items: List[NewsItem]) -> str:
-    if not items:
-        return "⚽レアル・マドリード最新ニュース\n\n本日は主要ニュースを確認できませんでした。\n\n▼noteで詳細\n\n#レアルマドリード #realmadrid #laliga"
+# ==================================================
+# 12. X用ニュース
+# ==================================================
 
-    top_items = pick_diverse_items(items, 4)
-
-    bullets = []
-    for item in top_items:
-        title = trim_summary(item.title, 34)
-        bullets.append(f"・{title}")
-
-    return (
-        "⚽レアル・マドリード最新ニュース\n\n"
-        + "\n".join(bullets)
-        + "\n\n"
-        + "移籍、負傷、チーム状況まで要チェック。\n"
-        + "今のレアルは大きな分岐点にいる。\n\n"
-        + "▼noteで詳細\n\n"
-        + "#レアルマドリード #realmadrid #laliga"
-    )
-
-
-def build_json(items: List[NewsItem]) -> str:
-    payload = {
-        "generated_at_jst": now_jst().isoformat(),
-        "count": len(items),
-        "items": [asdict(i) for i in items],
-    }
-    return json.dumps(payload, ensure_ascii=False, indent=2)
-
-
-def main():
-    items = collect_all_items()
-
-    (OUTPUT_DIR / "note.md").write_text(build_note_md(items), encoding="utf-8")
-    (OUTPUT_DIR / "x.txt").write_text(build_x_text(items), encoding="utf-8")
-    (OUTPUT_DIR / "news.json").write_text(build_json(items), encoding="utf-8")
-
-    print(f"done: {len(items)} items")
-
-
-if __name__ == "__main__":
-    main()
-from bs4 import BeautifulSoup
-from dateutil import parser as dtparser
-
-JST = timezone(timedelta(hours=9))
-OUTPUT_DIR = Path("output")
-OUTPUT_DIR.mkdir(exist_ok=True)
-
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/123.0 Safari/537.36"
-    )
-}
-
-KEYWORDS = [
-    "real madrid", "madridista", "los blancos", "rmcf",
-    "bernabéu", "bernabeu",
-    "ancelotti", "carlo ancelotti", "florentino", "florentino perez",
-    "courtois", "lunin",
-    "carvajal", "lucas vazquez", "vazquez", "rudiger", "rüdiger",
-    "militao", "éder militão", "alaba", "mendy", "fran garcia",
-    "bellingham", "camavinga", "tchouameni", "modric", "kroos",
-    "valverde", "arda guler", "guler", "ceballos",
-    "vinicius", "vinicius jr", "vini jr", "rodrygo", "mbappe",
-    "endrick", "brahim", "joselu",
-    "nico paz", "latasa", "marvel",
-    "real madrid vs", "madrid derby", "el clasico", "ucl",
-    "champions league", "la liga",
-]
-
-EXCLUDE_KEYWORDS = [
-    "real sociedad",
-    "betis",
-    "sevilla",
-    "girona",
-    "osasuna",
-    "barcelona femeni",
-]
-
-
-@dataclass
-class NewsItem:
-    title: str
-    link: str
-    source: str
-    published: Optional[str] = None
-    summary: str = ""
-
-
-def now_jst() -> datetime:
-    return datetime.now(timezone.utc).astimezone(JST)
-
-
-def clean_text(text: str) -> str:
-    text = BeautifulSoup(text or "", "html.parser").get_text(" ", strip=True)
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
-
-
-def get_html(url: str, timeout: int = 20) -> str:
-    r = requests.get(url, headers=HEADERS, timeout=timeout)
-    r.raise_for_status()
-    return r.text
-
-
-def parse_dt(value: Optional[str]) -> Optional[datetime]:
-    if not value:
-        return None
-    try:
-        dt = dtparser.parse(value)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt
-    except Exception:
-        return None
-
-
-def is_relevant(title: str, summary: str = "") -> bool:
-    hay = f"{title} {summary}".lower()
-
-    if any(ex in hay for ex in EXCLUDE_KEYWORDS):
-        return False
-
-    return any(k in hay for k in KEYWORDS)
-
-
-def normalize_title(title: str) -> str:
-    title = title.lower()
-    title = re.sub(r"\s*-\s*(managing madrid|football españa|real madrid).*?$", "", title)
-    title = re.sub(r"[^a-z0-9]+", "", title)
-    return title
-
-
-def dedupe_items(items: List[NewsItem]) -> List[NewsItem]:
-    seen_titles = set()
-    seen_links = set()
-    out = []
-
-    for item in items:
-        link_key = item.link.lower().strip().rstrip("/")
-        title_key = normalize_title(item.title)
-
-        if link_key in seen_links:
-            continue
-
-        if title_key and title_key in seen_titles:
-            continue
-
-        seen_links.add(link_key)
-        if title_key:
-            seen_titles.add(title_key)
-
-        out.append(item)
-
-    return out
-
-
-def filter_recent_items(items: List[NewsItem], hours: int = 24) -> List[NewsItem]:
-    now = now_jst()
-    recent = []
-
-    for item in items:
-        dt = parse_dt(item.published)
-        if not dt:
-            continue
-
-        dt_jst = dt.astimezone(JST)
-        if now - dt_jst <= timedelta(hours=hours):
-            recent.append(item)
-
-    return recent
-
-
-def sort_items(items: List[NewsItem]) -> List[NewsItem]:
-    def sort_key(item: NewsItem):
-        dt = parse_dt(item.published) or datetime(1970, 1, 1, tzinfo=timezone.utc)
-
-        score = 0
-        if "realmadrid.com" in item.link:
-            score -= 1
-        if "managingmadrid.com" in item.link:
-            score -= 0.5
-
-        return (dt, score)
-
-    return sorted(items, key=sort_key, reverse=True)
-
-
-def trim_summary(text: str, max_len: int = 180) -> str:
-    text = clean_text(text)
+def trim_text(text, max_len):
     if len(text) <= max_len:
         return text
-    return text[: max_len - 1].rstrip() + "…"
+
+    return text[:max_len - 1] + "…"
 
 
-def fetch_article_text(url: str, max_paragraphs: int = 5) -> str:
-    try:
-        html = get_html(url, timeout=20)
-        soup = BeautifulSoup(html, "lxml")
-
-        for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside"]):
-            tag.decompose()
-
-        paragraphs = []
-        for p in soup.select("p"):
-            text = clean_text(p.get_text(" ", strip=True))
-            if len(text) < 40:
-                continue
-            paragraphs.append(text)
-
-        return " ".join(paragraphs[:max_paragraphs])
-    except Exception as e:
-        print(f"[WARN] fetch_article_text failed: {url} / {e}")
-        return ""
-
-
-def generate_summary(item: NewsItem, max_len: int = 230) -> str:
-    base_text = clean_text(item.summary) if item.summary else ""
-
-    if len(base_text) < 60:
-        article_text = fetch_article_text(item.link)
-        if article_text:
-            base_text = article_text
-
-    if not base_text:
-        return "記事の詳細はリンク先で確認してください。"
-
-    sentences = re.split(r"(?<=[。.!?])\s+", base_text)
-    picked = []
-
-    for s in sentences:
-        s = clean_text(s)
-        if len(s) < 20:
-            continue
-        picked.append(s)
-        if len(" ".join(picked)) >= max_len:
-            break
-
-    result = " ".join(picked)
-
-    if len(result) > max_len:
-        result = result[: max_len - 1].rstrip() + "…"
-
-    return result
-
-
-def translate_title_simple(title: str) -> str:
-    t = clean_text(title)
-
-    rules = [
-        ("New Bernabéu", "新ベルナベウに関するニュース"),
-        ("Bernabéu", "ベルナベウに関するニュース"),
-        ("training", "トレーニングに関するニュース"),
-        ("Training", "トレーニングに関するニュース"),
-        ("Valverde", "バルベルデに関するニュース"),
-        ("Courtois", "クルトワに関するニュース"),
-        ("Florentino Pérez", "フロレンティーノ・ペレス会長に関するニュース"),
-        ("match", "試合に関するニュース"),
-        ("Match", "試合に関するニュース"),
-        ("injury", "負傷に関するニュース"),
-        ("Injury", "負傷に関するニュース"),
-        ("medical", "負傷・コンディションに関するニュース"),
-        ("Medical", "負傷・コンディションに関するニュース"),
-        ("transfer", "移籍に関するニュース"),
-        ("Transfer", "移籍に関するニュース"),
-        ("Champions League", "チャンピオンズリーグに関するニュース"),
-        ("Endrick", "エンドリッキに関するニュース"),
-        ("Vinicius", "ヴィニシウスに関するニュース"),
-        ("Mbappe", "エムバペに関するニュース"),
-        ("Bellingham", "ベリンガムに関するニュース"),
-        ("Rodrygo", "ロドリゴに関するニュース"),
-        ("Güler", "ギュレルに関するニュース"),
-        ("Guler", "ギュレルに関するニュース"),
-    ]
-
-    for en, ja in rules:
-        if en in t:
-            return ja
-
-    return "レアル・マドリード関連ニュース"
-
-
-def translate_summary_simple(title: str, en_summary: str) -> str:
-    text = clean_text(en_summary)
-    tl = clean_text(title).lower()
-    sl = text.lower()
-
-    if "bernabeu" in tl or "bernabéu" in tl:
-        return "ベルナベウに関する話題で、スタジアムの機能やクラブの将来性に注目が集まっている。収益面やブランド価値にも関わるテーマであり、今後のレアル・マドリードの成長戦略を考えるうえでも重要なニュース。"
-
-    if "training" in tl or "train" in tl:
-        return "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。"
-
-    if "injury" in tl or "medical" in tl:
-        return "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。"
-
-    if "transfer" in tl or "rumor" in tl or "rumour" in tl:
-        return "移籍や補強に関する話題で、今後のチーム編成や市場での動きに関わる内容として注目したい。若手の去就や主力選手の契約状況は、来季のレアル・マドリードの戦い方にも影響しそうだ。"
-
-    if "match" in tl or "preview" in tl or "derby" in tl:
-        return "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。"
-
-    if "champions league" in tl or "ucl" in tl:
-        return "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。"
-
-    if "real madrid" in sl:
-        return "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。"
-
-    return "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。"
-
-
-def build_japanese_summary(item: NewsItem, max_len: int = 230) -> str:
-    en_summary = generate_summary(item, max_len)
-    return translate_summary_simple(item.title, en_summary)
-
-
-def resolve_google_news_url(url: str) -> str:
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=10, allow_redirects=True)
-        return r.url
-    except Exception:
-        return url
-
-
-def fetch_google_news_rss(query: str, label: str, limit: int = 10) -> List[NewsItem]:
-    url = (
-        "https://news.google.com/rss/search?"
-        f"q={quote_plus(query)}&hl=en-US&gl=US&ceid=US:en"
+def build_x_text(items):
+    hashtags = (
+        "#レアルマドリード #realmadrid #laliga"
     )
-    feed = feedparser.parse(url)
-    items: List[NewsItem] = []
-
-    for entry in feed.entries[:limit]:
-        title = clean_text(entry.get("title", ""))
-        raw_link = entry.get("link", "")
-        link = resolve_google_news_url(raw_link)
-        summary = clean_text(entry.get("summary", ""))
-        published = entry.get("published", "") or entry.get("updated", "")
-
-        if not title or not link:
-            continue
-
-        if "news.google.com" in link:
-            continue
-
-        if not is_relevant(title, summary):
-            continue
-
-        items.append(
-            NewsItem(
-                title=title,
-                link=link,
-                source=label,
-                published=published,
-                summary=summary,
-            )
-        )
-
-    return items
-
-
-def fetch_realmadrid_official(limit: int = 12) -> List[NewsItem]:
-    url = "https://www.realmadrid.com/en-US/news"
-    html = get_html(url)
-    soup = BeautifulSoup(html, "lxml")
-    items: List[NewsItem] = []
-
-    for a in soup.select("a[href]"):
-        href = a.get("href", "").strip()
-        text = clean_text(a.get_text(" ", strip=True))
-
-        if not href or not text:
-            continue
-        if "/news/" not in href:
-            continue
-        if len(text) < 12:
-            continue
-
-        if href.startswith("/"):
-            link = "https://www.realmadrid.com" + href
-        elif href.startswith("http"):
-            link = href
-        else:
-            continue
-
-        if not is_relevant(text, "") and "real madrid" not in link.lower():
-            continue
-
-        items.append(
-            NewsItem(
-                title=text,
-                link=link,
-                source="Real Madrid Official",
-                published="",
-                summary="",
-            )
-        )
-
-    return dedupe_items(items)[:limit]
-
-
-def fetch_managing_madrid(limit: int = 12) -> List[NewsItem]:
-    url = "https://www.managingmadrid.com/"
-    html = get_html(url)
-    soup = BeautifulSoup(html, "lxml")
-    items: List[NewsItem] = []
-
-    for a in soup.select("a[href]"):
-        href = a.get("href", "").strip()
-        text = clean_text(a.get_text(" ", strip=True))
-
-        if not href or not text:
-            continue
-        if "managingmadrid.com" not in href and not href.startswith("/"):
-            continue
-        if len(text) < 12:
-            continue
-
-        if href.startswith("/"):
-            link = "https://www.managingmadrid.com" + href
-        else:
-            link = href
-
-        low_link = link.lower().rstrip("/")
-
-        if low_link == "https://www.managingmadrid.com":
-            continue
-
-        category_paths = [
-            "managingmadrid.com/real-madrid-cf-news",
-            "managingmadrid.com/real-madrid-cf-transfer-talk",
-            "managingmadrid.com/real-madrid-cf-champions-league",
-        ]
-
-        if any(path in low_link for path in category_paths) and "/20" not in low_link:
-            continue
-
-        if not is_relevant(text, ""):
-            continue
-
-        items.append(
-            NewsItem(
-                title=text,
-                link=link,
-                source="Managing Madrid",
-                published="",
-                summary="",
-            )
-        )
-
-    return dedupe_items(items)[:limit]
-
-
-def fetch_football_espana(limit: int = 12) -> List[NewsItem]:
-    url = "https://www.football-espana.net/category/la-liga/real-madrid"
-    html = get_html(url)
-    soup = BeautifulSoup(html, "lxml")
-    items: List[NewsItem] = []
-
-    for a in soup.select("a[href]"):
-        href = a.get("href", "").strip()
-        text = clean_text(a.get_text(" ", strip=True))
-
-        if not href or not text:
-            continue
-        if "football-espana.net" not in href and not href.startswith("/"):
-            continue
-        if len(text) < 12:
-            continue
-
-        if href.startswith("/"):
-            link = "https://www.football-espana.net" + href
-        else:
-            link = href
-
-        if link.rstrip("/") == "https://www.football-espana.net":
-            continue
-
-        if not is_relevant(text, ""):
-            continue
-
-        items.append(
-            NewsItem(
-                title=text,
-                link=link,
-                source="Football España",
-                published="",
-                summary="",
-            )
-        )
-
-    return dedupe_items(items)[:limit]
-
-
-def fetch_extra_sites() -> List[NewsItem]:
-    sources = [
-        ("LaLiga", "https://www.laliga.com/laliga-easports", "https://www.laliga.com"),
-        ("Football España Home", "https://www.football-espana.net/", "https://www.football-espana.net"),
-        ("AS", "https://en.as.com/soccer/", "https://en.as.com"),
-        ("OneFootball", "https://onefootball.com/en/competition/laliga-10", "https://onefootball.com"),
-        ("ESPN", "https://www.espn.com/soccer/league/_/name/esp.1", "https://www.espn.com"),
-        ("Sky Sports", "https://www.skysports.com/la-liga", "https://www.skysports.com"),
-        ("NewsNow", "https://www.newsnow.co.uk/h/?search=La%2BLiga&lang=a", "https://www.newsnow.co.uk"),
-    ]
-
-    extra_keywords = [
-        "madrid", "real madrid", "bellingham", "vinicius", "vini", "rodrygo",
-        "mbappe", "valverde", "courtois", "ancelotti", "florentino",
-        "camavinga", "tchouameni", "modric", "guler", "endrick", "bernabeu",
-    ]
-
-    bad_exact_urls = {
-        "https://www.managingmadrid.com",
-        "https://www.football-espana.net",
-        "https://en.as.com/soccer",
-        "https://www.skysports.com/la-liga",
-        "https://onefootball.com/en/competition/laliga-10",
-        "https://www.laliga.com/laliga-easports",
-        "https://www.newsnow.co.uk/h/?search=La%2BLiga&lang=a",
-    }
-
-    items: List[NewsItem] = []
-
-    for label, url, base in sources:
-        try:
-            html = get_html(url)
-            soup = BeautifulSoup(html, "lxml")
-
-            source_count = 0
-
-            for a in soup.select("a[href]"):
-                href = a.get("href", "").strip()
-                text = clean_text(a.get_text(" ", strip=True))
-
-                if not href or not text:
-                    continue
-                if len(text) < 10:
-                    continue
-
-                if href.startswith("/"):
-                    link = base + href
-                else:
-                    link = href
-
-                if link.rstrip("/") in bad_exact_urls:
-                    continue
-
-                if not link.startswith("http"):
-                    continue
-
-                hay = text.lower()
-                if not any(k in hay for k in extra_keywords):
-                    continue
-
-                items.append(
-                    NewsItem(
-                        title=text,
-                        link=link,
-                        source=label,
-                        published="",
-                        summary="",
-                    )
-                )
-                source_count += 1
-
-            print(f"[INFO] {label}: {source_count} items")
-
-        except Exception as e:
-            print(f"[WARN] {label} failed: {e}")
-
-    return dedupe_items(items)[:40]
-
-
-def collect_all_items() -> List[NewsItem]:
-    all_items: List[NewsItem] = []
-
-    fetchers = [
-        ("realmadrid_official", fetch_realmadrid_official),
-        ("managing_madrid", fetch_managing_madrid),
-        ("football_espana", fetch_football_espana),
-    ]
-
-    for name, fn in fetchers:
-        try:
-            items = fn()
-            all_items.extend(items)
-            time.sleep(1)
-        except Exception as e:
-            print(f"[WARN] {name} failed: {e}")
-
-    try:
-        extra_items = fetch_extra_sites()
-        all_items.extend(extra_items)
-        time.sleep(1)
-    except Exception as e:
-        print(f"[WARN] extra sites failed: {e}")
-
-    rss_queries = [
-        ("Google News / Real Madrid", "Real Madrid when:1d"),
-        ("Google News / Managing Madrid", "Real Madrid site:managingmadrid.com when:1d"),
-        ("Google News / Football España", "Real Madrid site:football-espana.net when:1d"),
-        ("Google News / AS", "Real Madrid site:en.as.com when:1d"),
-        ("Google News / Sky Sports", "Real Madrid site:skysports.com when:1d"),
-    ]
-
-    for label, query in rss_queries:
-        try:
-            items = fetch_google_news_rss(query, label=label)
-            all_items.extend(items)
-            time.sleep(1)
-        except Exception as e:
-            print(f"[WARN] RSS {label} failed: {e}")
-
-    all_items = dedupe_items(all_items)
-    all_items = [item for item in all_items if "news.google.com" not in item.link]
-
-    recent_items = filter_recent_items(all_items, 24)
-
-    if len(recent_items) >= 3:
-        all_items = recent_items
-    else:
-        print("[WARN] recent items are few. fallback to all collected items.")
-
-    all_items = sort_items(all_items)
-
-    source_summary = {}
-    for item in all_items:
-        source_summary[item.source] = source_summary.get(item.source, 0) + 1
-
-    print("[INFO] source counts:", source_summary)
-
-    return all_items
-
-
-def pick_diverse_items(items: List[NewsItem], limit: int = 5, max_per_domain: int = 2) -> List[NewsItem]:
-    bad_exact_urls = {
-        "https://www.managingmadrid.com",
-        "https://www.football-espana.net",
-        "https://en.as.com/soccer",
-        "https://www.skysports.com/la-liga",
-        "https://onefootball.com/en/competition/laliga-10",
-        "https://www.laliga.com/laliga-easports",
-        "https://www.newsnow.co.uk/h/?search=La%2BLiga&lang=a",
-    }
-
-    def normalize_url(url: str) -> str:
-        url = url.lower().strip().rstrip("/")
-        url = url.replace("http://", "https://")
-        return url
-
-    def get_domain(url: str) -> str:
-        u = normalize_url(url)
-        u = u.replace("https://", "")
-        domain = u.split("/")[0]
-        if domain.startswith("www."):
-            domain = domain[4:]
-        return domain
-
-    def get_topic_group(item: NewsItem) -> str:
-        title = item.title.lower()
-        simplified_title = re.sub(r"[^a-z0-9]+", "", title)
-        return f"title:{simplified_title[:80]}"
-
-    def is_bad_item(item: NewsItem) -> bool:
-        link = normalize_url(item.link)
-        title = item.title.lower()
-
-        if link in {normalize_url(u) for u in bad_exact_urls}:
-            return True
-
-        managing_categories = [
-            "/real-madrid-cf-news",
-            "/real-madrid-cf-transfer-talk",
-            "/real-madrid-cf-champions-league",
-        ]
-
-        if "managingmadrid.com/" in link:
-            if any(path in link for path in managing_categories) and "/20" not in link:
-                return True
-
-        bad_title_patterns = [
-            "real madrid cf: news",
-            "real madrid transfer news & rumors",
-            "real madrid cf: champions league",
-            "a real madrid community",
-            "la liga news",
-        ]
-
-        if any(p in title for p in bad_title_patterns):
-            return True
-
-        return False
-
-    filtered = [item for item in items if not is_bad_item(item)]
-    filtered = sort_items(filtered)
-
-    picked = []
-    domain_counts = {}
-    used_groups = set()
-
-    for item in filtered:
-        domain = get_domain(item.link)
-        topic_group = get_topic_group(item)
-
-        if domain_counts.get(domain, 0) >= max_per_domain:
-            continue
-        if topic_group in used_groups:
-            continue
-
-        picked.append(item)
-        domain_counts[domain] = domain_counts.get(domain, 0) + 1
-        used_groups.add(topic_group)
-
-        if len(picked) >= limit:
-            return picked
-
-    for item in filtered:
-        if item in picked:
-            continue
-
-        topic_group = get_topic_group(item)
-        if topic_group in used_groups:
-            continue
-
-        picked.append(item)
-        used_groups.add(topic_group)
-
-        if len(picked) >= limit:
-            break
-
-    return picked
-
-
-def build_note_md(items: List[NewsItem]) -> str:
-    date_str = now_jst().strftime("%Y-%m-%d")
-    lines = [
-        f"📰 レアル・マドリードニュースまとめ（{date_str}）",
-        "",
-    ]
 
     if not items:
-        lines += [
-            "本日は有力な更新を取得できませんでした。",
-            "",
-            "🧾 記事全体のコメント",
-            "",
-            "今日は大きな更新が少ない一日でした。主要メディアを中心に引き続き確認していきます。",
-        ]
-        return "\n".join(lines)
+        return (
+            "⚽ レアル・マドリード最新ニュース\n\n"
+            "有効な最新ニュースを取得できませんでした。\n\n"
+            + hashtags
+        )
 
-    top_items = pick_diverse_items(items, 5)
-    number_map = ["①", "②", "③", "④", "⑤"]
+    lines = [
+        "⚽ レアル・マドリード最新ニュース",
+        "",
+    ]
 
-    for i, item in enumerate(top_items):
-        ja_summary = build_japanese_summary(item, 230)
-        ja_title = translate_title_simple(item.title)
+    for item in items:
+        title = item.title_ja
 
-        lines += [
-            f"{number_map[i]} **{item.title}**",
-            f"**{ja_title}**",
-            "",
-            "🔗 リンク",
-            item.link,
-            "",
-            "📝 要約（日本語）",
-            ja_summary,
-            "",
-        ]
+        if not title or "翻訳に失敗" in title:
+            title = item.title
+
+        lines.append(
+            "・" + trim_text(title, 16)
+        )
 
     lines += [
-        "🧾 記事全体のコメント",
         "",
-        "今日もレアル・マドリード関連の動きは多く、チーム状況・選手評価・クラブの方向性まで幅広く追う必要がある一日。公式発表だけでなく、専門メディアやリーガ全体の視点も合わせて見ることで、今後の流れがより立体的に見えてくる。",
+        "▼noteで詳細",
+        "",
+        hashtags,
     ]
 
     return "\n".join(lines)
 
 
-def build_x_text(items: List[NewsItem]) -> str:
-    if not items:
-        return "⚽レアル・マドリード最新ニュース\n\n本日は主要ニュースを確認できませんでした。\n\n▼noteで詳細\n\n#レアルマドリード #realmadrid #laliga"
+# ==================================================
+# 13. JSON出力
+# ==================================================
 
-    top_items = pick_diverse_items(items, 4)
+def build_json(items, selected):
+    selected_links = {
+        item.link for item in selected
+    }
 
-    bullets = []
-    for item in top_items:
-        title = trim_summary(item.title, 34)
-        bullets.append(f"・{title}")
-
-    return (
-        "⚽レアル・マドリード最新ニュース\n\n"
-        + "\n".join(bullets)
-        + "\n\n"
-        + "移籍、負傷、チーム状況まで要チェック。\n"
-        + "今のレアルは大きな分岐点にいる。\n\n"
-        + "▼noteで詳細\n\n"
-        + "#レアルマドリード #realmadrid #laliga"
-    )
-
-
-def build_json(items: List[NewsItem]) -> str:
     payload = {
         "generated_at_jst": now_jst().isoformat(),
         "count": len(items),
-        "items": [asdict(i) for i in items],
+        "selected_count": len(selected),
+        "selected_items": [
+            asdict(item) for item in selected
+        ],
+        "items": [
+            {
+                **asdict(item),
+                "selected": item.link in selected_links
+            }
+            for item in items
+        ]
     }
-    return json.dumps(payload, ensure_ascii=False, indent=2)
 
+    return json.dumps(
+        payload,
+        ensure_ascii=False,
+        indent=2
+    )
+
+
+# ==================================================
+# 14. 全ニュース収集
+# ==================================================
+
+def collect_all_items():
+    candidates = []
+
+    for source, url in RSS_SOURCES:
+        candidates.extend(
+            fetch_rss(source, url)
+        )
+
+    for source, url in SOURCES:
+        candidates.extend(
+            fetch_site(source, url)
+        )
+
+    candidates = dedupe_urls(candidates)
+
+    print(
+        f"[INFO] Unique URL candidates: {len(candidates)}"
+    )
+
+    valid_items = []
+
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        for result in executor.map(
+            enrich_item,
+            candidates
+        ):
+            if result:
+                valid_items.append(result)
+
+    valid_items = dedupe_urls(valid_items)
+    valid_items = sort_items(valid_items)
+
+    source_counts = Counter(
+        item.source for item in valid_items
+    )
+
+    print("[INFO] Valid source counts:", dict(source_counts))
+    print("[INFO] Valid recent articles:", len(valid_items))
+
+    return valid_items
+
+
+# ==================================================
+# 15. メイン処理
+# ==================================================
 
 def main():
+    print("=" * 50)
+    print("[START] Real Madrid News Bot")
+    print("[TIME]", now_jst().isoformat())
+    print("=" * 50)
+
     items = collect_all_items()
 
-    (OUTPUT_DIR / "note.md").write_text(build_note_md(items), encoding="utf-8")
-    (OUTPUT_DIR / "x.txt").write_text(build_x_text(items), encoding="utf-8")
-    (OUTPUT_DIR / "news.json").write_text(build_json(items), encoding="utf-8")
+    selected = pick_diverse_items(items)
 
-    print(f"done: {len(items)} items")
+    selected = [
+        translate_article(item)
+        for item in selected
+    ]
+
+    print("=" * 50)
+    print("[SELECTED ARTICLES]")
+
+    for index, item in enumerate(selected, 1):
+        print(
+            f"{index}. [{item.category}] "
+            f"{item.source}: {item.title}"
+        )
+
+    (OUTPUT_DIR / "note.md").write_text(
+        build_note_md(selected),
+        encoding="utf-8"
+    )
+
+    (OUTPUT_DIR / "x.txt").write_text(
+        build_x_text(selected),
+        encoding="utf-8"
+    )
+
+    (OUTPUT_DIR / "news.json").write_text(
+        build_json(items, selected),
+        encoding="utf-8"
+    )
+
+    print("=" * 50)
+    print(f"[DONE] Valid articles: {len(items)}")
+    print(f"[DONE] Selected articles: {len(selected)}")
+    print("[DONE] note.md / x.txt / news.json")
+    print("=" * 50)
 
 
 if __name__ == "__main__":
