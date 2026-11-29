@@ -1,62 +1,106 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-11-29T23:44:40.129065+09:00",
-  "count": 33,
+  "generated_at_jst": "2026-11-30T08:29:11.982020+09:00",
+  "count": 31,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "The six matches in December",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/los-seis-partidos-de-diciembre-29-11-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-11-29T10:24:00+00:00",
-      "category": "試合日程",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Mourinho explains his decision to take Arda Güler out of the game",
-      "link": "https://www.managingmadrid.com/115992/mourinho-explains-his-decision-to-take-arda-guler-out-of-the-game",
+      "title": "Real Madrid Set New Season High with 27 Successful Dribbles in Shock 2-1 Loss to Alavés",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/115973/real-madrid-set-new-season-high-with-27-successful-dribbles-in-shock-2-1-loss-to-alaves",
       "source": "Managing Madrid",
-      "published": "2026-11-29T09:58:46+00:00",
-      "category": "監督・選手の発言",
-      "title_ja": "ギュレルに関するニュース",
+      "published": "2026-11-29T22:43:55+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "Hopes of a second half remontada finally runs out of luck",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/115949/hopes-of-a-second-half-remontada-finally-runs-out-of-luck",
+      "title": "Castilla draws against Rayo Majadahonda",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/reports/rayo-majadahonda-castilla-29-11-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-11-29T17:30:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Bellingham takes accountability for his red card against Alavés",
+      "link": "https://www.managingmadrid.com/116003/bellingham-takes-accountability-for-his-red-card-against-alaves",
       "source": "Managing Madrid",
-      "published": "2026-11-28T23:46:22+00:00",
+      "published": "2026-11-29T17:21:46+00:00",
+      "category": "その他",
+      "title_ja": "ベリンガムに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Raphinha pulls clear of Mbappé in La Liga scoring charts",
+      "link": "https://onefootball.com/en/news/raphinha-pulls-clear-of-mbappe-in-la-liga-scoring-charts-43865436",
+      "source": "OneFootball",
+      "published": "2026-11-29T17:16:03+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "The Bernabéu expressed its indignation over the Negreira case",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-bernabeu-mostro-su-indignacion-por-el-caso-negreira-28-11-2026",
+      "title": "The six matches in December",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/los-seis-partidos-de-diciembre-29-11-2026",
       "source": "Real Madrid Official",
-      "published": "2026-11-28T21:01:00+00:00",
-      "category": "審判・クラブ運営",
-      "title_ja": "ベルナベウに関するニュース",
-      "summary_ja": "ベルナベウに関する話題で、スタジアムの機能やクラブの将来性に注目が集まっている。収益面やブランド価値にも関わるテーマであり、今後のレアル・マドリードの成長戦略を考えるうえでも重要なニュース。",
-      "date_estimated": false
-    },
-    {
-      "title": "Why isn’t Endrick playing for Real Madrid against Alavés? Injury update",
-      "link": "https://en.as.com/soccer/why-isnt-endrick-playing-for-real-madrid-against-alaves-injury-update-f202611-n",
-      "source": "AS",
-      "published": "2026-11-28T19:00:00+00:00",
-      "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
+      "published": "2026-11-29T10:24:00+00:00",
+      "category": "試合日程",
+      "title_ja": "試合に関するニュース",
+      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
       "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Real Madrid Set New Season High with 27 Successful Dribbles in Shock 2-1 Loss to Alavés",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/115973/real-madrid-set-new-season-high-with-27-successful-dribbles-in-shock-2-1-loss-to-alaves",
+      "source": "Managing Madrid",
+      "published": "2026-11-29T22:43:55+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Castilla draws against Rayo Majadahonda",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/reports/rayo-majadahonda-castilla-29-11-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-11-29T17:30:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Raphinha pulls clear of Mbappé in La Liga scoring charts",
+      "link": "https://onefootball.com/en/news/raphinha-pulls-clear-of-mbappe-in-la-liga-scoring-charts-43865436",
+      "source": "OneFootball",
+      "published": "2026-11-29T17:16:03+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Bellingham takes accountability for his red card against Alavés",
+      "link": "https://www.managingmadrid.com/116003/bellingham-takes-accountability-for-his-red-card-against-alaves",
+      "source": "Managing Madrid",
+      "published": "2026-11-29T17:21:46+00:00",
+      "category": "その他",
+      "title_ja": "ベリンガムに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
     {
       "title": "The six matches in December",
       "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/los-seis-partidos-de-diciembre-29-11-2026",
@@ -74,10 +118,10 @@
       "source": "Managing Madrid",
       "published": "2026-11-29T09:58:46+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "ギュレルに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Real Madrid stunned by Alavés as Mourinho’s tactical gamble falls flat",
@@ -113,17 +157,6 @@
       "selected": false
     },
     {
-      "title": "Mourinho: “We lacked physical freshness”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-28-11-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-11-28T22:28:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Player Ratings: Real Madrid 1 - 2 Alaves",
       "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/115970/player-ratings-real-madrid-1-2-alaves",
       "source": "Managing Madrid",
@@ -140,10 +173,21 @@
       "source": "Managing Madrid",
       "published": "2026-11-28T23:46:22+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
+    },
+    {
+      "title": "Mourinho: “We lacked physical freshness”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-28-11-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-11-28T22:28:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "Mourinho equals Leo Beenhakker as the 5th coach with the most matches for Real Madrid",
@@ -173,10 +217,10 @@
       "source": "Real Madrid Official",
       "published": "2026-11-28T21:01:00+00:00",
       "category": "審判・クラブ運営",
-      "title_ja": "ベルナベウに関するニュース",
-      "summary_ja": "ベルナベウに関する話題で、スタジアムの機能やクラブの将来性に注目が集まっている。収益面やブランド価値にも関わるテーマであり、今後のレアル・マドリードの成長戦略を考えるうえでも重要なニュース。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mbappé receives LaLiga Player of the Month award for October",
@@ -195,10 +239,10 @@
       "source": "AS",
       "published": "2026-11-28T19:00:00+00:00",
       "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "CONFIRMED lineups: Real Madrid vs Alavés, 2026 La Liga",
@@ -228,17 +272,6 @@
       "source": "Real Madrid Official",
       "published": "2026-11-28T08:19:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid-Alavés: aiming to extend the streak at the Bernabéu",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-madrid-alaves-tercer-partido-consecutivo-en-el-bernabeu-28-11-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-11-28T08:46:00+00:00",
-      "category": "試合日程",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -282,17 +315,6 @@
       "link": "https://en.as.com/soccer/mourinho-sends-blunt-message-to-vinicius-over-real-madrid-bench-role-f202611-n",
       "source": "AS",
       "published": "2026-11-27T14:59:20+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid lock down Brahim Díaz until 2031",
-      "link": "https://en.as.com/soccer/real-madrid-lock-down-brahim-diaz-until-2031-f202611-n",
-      "source": "AS",
-      "published": "2026-11-27T14:29:08+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
@@ -366,55 +388,11 @@
       "selected": false
     },
     {
-      "title": "How Mourinho Changed the Game in Real Madrid’s 5–1 Win Over PSV",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-champions-league/115797/real-madrid-psv-eindhoven-mourinho-second-half-tactical-analysis",
-      "source": "Managing Madrid",
-      "published": "2026-11-26T23:11:51+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Quique Sánchez Flores on José Mourinho: ‘He’s a timeless figure’",
       "link": "https://www.managingmadrid.com/latest-news/115893/quique-sanchez-flores-on-jose-mourinho-hes-a-timeless-figure",
       "source": "Managing Madrid",
       "published": "2026-11-26T23:59:40+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Florentino finds an unexpected opening in Gil Marín's split with Tebas",
-      "link": "https://onefootball.com/en/news/florentino-finds-an-unexpected-opening-in-gil-marins-split-with-tebas-43846789",
-      "source": "OneFootball",
-      "published": "2026-11-26T18:20:34+00:00",
-      "category": "審判・クラブ運営",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mbappé, Bellingham make Champions League’s Team of the Week",
-      "link": "https://www.managingmadrid.com/115880/mbappe-bellingham-make-champions-leagues-team-of-the-week",
-      "source": "Managing Madrid",
-      "published": "2026-11-26T16:56:35+00:00",
-      "category": "選手・記録",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Barella praises Bellingham: “He’s my favorite player right now”",
-      "link": "https://www.managingmadrid.com/115877/barella-bellingham-quotes-2026",
-      "source": "Managing Madrid",
-      "published": "2026-11-26T16:14:33+00:00",
-      "category": "監督・選手の発言",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
