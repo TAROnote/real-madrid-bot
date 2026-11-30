@@ -1,18 +1,28 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-11-30T08:29:11.982020+09:00",
-  "count": 31,
+  "generated_at_jst": "2026-11-30T14:03:49.164575+09:00",
+  "count": 34,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Real Madrid Set New Season High with 27 Successful Dribbles in Shock 2-1 Loss to Alavés",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/115973/real-madrid-set-new-season-high-with-27-successful-dribbles-in-shock-2-1-loss-to-alaves",
+      "title": "Nico Paz continues to dazzle Serie A amidst strong interest from the Premier League",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-transfer-talk/116030/nico-paz-continues-to-dazzle-serie-a-amidst-strong-interest-from-the-premier-league",
       "source": "Managing Madrid",
-      "published": "2026-11-29T22:43:55+00:00",
-      "category": "試合・戦術",
+      "published": "2026-11-30T01:20:40+00:00",
+      "category": "移籍・契約",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "DAILY THREAD: 30 Nov. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116012/daily-thread-30-nov-2026",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     },
     {
@@ -22,16 +32,6 @@
       "published": "2026-11-29T17:30:00+00:00",
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Bellingham takes accountability for his red card against Alavés",
-      "link": "https://www.managingmadrid.com/116003/bellingham-takes-accountability-for-his-red-card-against-alaves",
-      "source": "Managing Madrid",
-      "published": "2026-11-29T17:21:46+00:00",
-      "category": "その他",
-      "title_ja": "ベリンガムに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
@@ -58,15 +58,59 @@
   ],
   "items": [
     {
+      "title": "DAILY THREAD: 30 Nov. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116012/daily-thread-30-nov-2026",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T00:00:00+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Nico Paz continues to dazzle Serie A amidst strong interest from the Premier League",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-transfer-talk/116030/nico-paz-continues-to-dazzle-serie-a-amidst-strong-interest-from-the-premier-league",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T01:20:40+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Back-to-back in the Basque Country for the first time since 1985",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-history/116041/back-to-back-in-the-basque-country-for-the-first-time-since-1985",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T01:57:51+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid likely to appeal Bellingham suspension—report",
+      "link": "https://www.managingmadrid.com/latest-news/116038/real-madrid-likely-to-appeal-bellingham-suspension-report",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T01:34:23+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
       "title": "Real Madrid Set New Season High with 27 Successful Dribbles in Shock 2-1 Loss to Alavés",
       "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/115973/real-madrid-set-new-season-high-with-27-successful-dribbles-in-shock-2-1-loss-to-alaves",
       "source": "Managing Madrid",
       "published": "2026-11-29T22:43:55+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Castilla draws against Rayo Majadahonda",
@@ -96,10 +140,10 @@
       "source": "Managing Madrid",
       "published": "2026-11-29T17:21:46+00:00",
       "category": "その他",
-      "title_ja": "ベリンガムに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "The six matches in December",
@@ -157,6 +201,17 @@
       "selected": false
     },
     {
+      "title": "Mourinho: “We lacked physical freshness”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-28-11-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-11-28T22:28:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
       "title": "Player Ratings: Real Madrid 1 - 2 Alaves",
       "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/115970/player-ratings-real-madrid-1-2-alaves",
       "source": "Managing Madrid",
@@ -173,17 +228,6 @@
       "source": "Managing Madrid",
       "published": "2026-11-28T23:46:22+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho: “We lacked physical freshness”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-28-11-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-11-28T22:28:00+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -382,17 +426,6 @@
       "source": "Managing Madrid",
       "published": "2026-11-27T09:47:02+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Quique Sánchez Flores on José Mourinho: ‘He’s a timeless figure’",
-      "link": "https://www.managingmadrid.com/latest-news/115893/quique-sanchez-flores-on-jose-mourinho-hes-a-timeless-figure",
-      "source": "Managing Madrid",
-      "published": "2026-11-26T23:59:40+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
