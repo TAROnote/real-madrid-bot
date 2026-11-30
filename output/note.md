@@ -1,18 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-11-30）
+# 📰 レアル・マドリードニュースまとめ（2026-12-01）
 
-## ① Nico Paz continues to dazzle Serie A amidst strong interest from the Premier League
+## ① Mbappé receives his second Pichichi award
 
 **レアル・マドリード関連ニュース**
 
 情報元：Managing Madrid
 
-分類：移籍・契約
+分類：選手・記録
 
-公開日時：2026-11-30 10:20
+公開日時：2026-12-01 00:47
 
 🔗 リンク
 
-https://www.managingmadrid.com/real-madrid-cf-transfer-talk/116030/nico-paz-continues-to-dazzle-serie-a-amidst-strong-interest-from-the-premier-league
+https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award
 
 📝 **参考コメント（日本語）**
 
@@ -20,39 +20,19 @@ https://www.managingmadrid.com/real-madrid-cf-transfer-talk/116030/nico-paz-cont
 
 ---
 
-## ② DAILY THREAD: 30 Nov. 2026
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-11-30 09:00
-
-🔗 リンク
-
-https://www.managingmadrid.com/latest-news/116012/daily-thread-30-nov-2026
-
-📝 **参考コメント（日本語）**
-
-この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
-
----
-
-## ③ Castilla draws against Rayo Majadahonda
+## ② The Real Madrid Foundation and GSK renew their alliance to promote health, inclusion, and sports
 
 **レアル・マドリード関連ニュース**
 
 情報元：Real Madrid Official
 
-分類：試合・戦術
+分類：移籍・契約
 
-公開日時：2026-11-30 02:30
+公開日時：2026-11-30 20:55
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/reports/rayo-majadahonda-castilla-29-11-2026
+https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-gsk-renuevan-su-alianza-para-impulsar-la-salud-la-inclusion-y-el-deporte-30-11-2026
 
 📝 **参考コメント（日本語）**
 
@@ -60,39 +40,19 @@ https://www.realmadrid.com/en-US/news/football/first-team/reports/rayo-majadahon
 
 ---
 
-## ④ Raphinha pulls clear of Mbappé in La Liga scoring charts
-
-**レアル・マドリード関連ニュース**
-
-情報元：OneFootball
-
-分類：その他
-
-公開日時：2026-11-30 02:16
-
-🔗 リンク
-
-https://onefootball.com/en/news/raphinha-pulls-clear-of-mbappe-in-la-liga-scoring-charts-43865436
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ⑤ The six matches in December
+## ③ The Deportivo-Real Madrid match will be played on Sunday, December 20, at 9:00 pm CEST
 
 **試合に関するニュース**
 
 情報元：Real Madrid Official
 
-分類：試合日程
+分類：試合・戦術
 
-公開日時：2026-11-29 19:24
+公開日時：2026-11-30 20:33
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/los-seis-partidos-de-diciembre-29-11-2026
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026
 
 📝 **参考コメント（日本語）**
 
@@ -100,11 +60,49 @@ https://www.realmadrid.com/en-US/news/football/first-team/latest-news/los-seis-p
 
 ---
 
+## ④ Real Sociedad’s Aramburu suspended against Real Madrid
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-11-30 19:31
+
+🔗 リンク
+
+https://www.managingmadrid.com/116048/real-sociedads-aramburu-suspended-against-real-madrid
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ⑤ Raphinha's hat-trick for Barcelona, Jude Bellingham's red card and Abdallah Sima scoring five goals all in the Euro Debrief
+
+**ベリンガムに関するニュース**
+
+情報元：Sky Sports
+
+分類：その他
+
+公開日時：2026-11-30 18:00
+
+🔗 リンク
+
+https://www.skysports.com/football/news/13616418/raphinhas-hat-trick-for-barcelona-jude-bellinghams-red-card-and-abdallah-sima-scoring-five-goals-all-in-the-euro-debrief
+
+📝 **参考コメント（日本語）**
+
+この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
+
+---
+
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
-
-今後の試合日程と、各大会での選手起用に注目です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「試合に関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
