@@ -1,10 +1,30 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-01T02:45:04.182819+09:00",
-  "count": 27,
+  "generated_at_jst": "2026-12-01T17:04:51.400995+09:00",
+  "count": 32,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "28 years ago, the second Intercontinental Cup was won",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-28-anos-de-la-segunda-copa-intercontinental-01-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-01T08:11:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Spanish referees’ president Fran Soto: “As things stand, there is no relationship with Real Madrid”",
+      "link": "https://www.managingmadrid.com/116112/spanish-referees-president-fran-soto-as-things-stand-there-is-no-relationship-with-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-01T07:20:32+00:00",
+      "category": "審判・クラブ運営",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Mbappé receives his second Pichichi award",
       "link": "https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award",
@@ -26,26 +46,6 @@
       "date_estimated": false
     },
     {
-      "title": "The Deportivo-Real Madrid match will be played on Sunday, December 20, at 9:00 pm CEST",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-11-30T11:33:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Real Sociedad’s Aramburu suspended against Real Madrid",
-      "link": "https://www.managingmadrid.com/116048/real-sociedads-aramburu-suspended-against-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-11-30T10:31:07+00:00",
-      "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
       "title": "Raphinha's hat-trick for Barcelona, Jude Bellingham's red card and Abdallah Sima scoring five goals all in the Euro Debrief",
       "link": "https://www.skysports.com/football/news/13616418/raphinhas-hat-trick-for-barcelona-jude-bellinghams-red-card-and-abdallah-sima-scoring-five-goals-all-in-the-euro-debrief",
       "source": "Sky Sports",
@@ -57,6 +57,83 @@
     }
   ],
   "items": [
+    {
+      "title": "28 years ago, the second Intercontinental Cup was won",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-28-anos-de-la-segunda-copa-intercontinental-01-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-01T08:11:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Spanish referees’ president Fran Soto: “As things stand, there is no relationship with Real Madrid”",
+      "link": "https://www.managingmadrid.com/116112/spanish-referees-president-fran-soto-as-things-stand-there-is-no-relationship-with-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-01T07:20:32+00:00",
+      "category": "審判・クラブ運営",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "DAILY THREAD: 01 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116086/daily-thread-01-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-01T00:00:08+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid’s 1-2 Defeat to Alavés: Mourinho’s Worries Realised in Bernabéu Slip-Up",
+      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116055/real-madrid-1-2-alaves-mourinho-defeat-analysis",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T23:45:56+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Comparing Nico Paz and Arda Güler’s passing profiles",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116080/comparing-nico-paz-and-arda-gulers-passing-profiles",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T22:02:55+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Set piece numbers add to the absurdity of the Alavés defeat",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116104/set-piece-numbers-add-to-the-absurdity-of-the-alaves-defeat",
+      "source": "Managing Madrid",
+      "published": "2026-12-01T00:11:19+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Madrid Daily: Real Madrid challenge Bellingham’s dismissal ahead of Sociedad trip",
+      "link": "https://www.managingmadrid.com/latest-news/116066/madrid-daily-real-madrid-challenge-bellinghams-dismissal-ahead-of-sociedad-trip",
+      "source": "Managing Madrid",
+      "published": "2026-11-30T20:21:39+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
     {
       "title": "Mbappé receives his second Pichichi award",
       "link": "https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award",
@@ -107,10 +184,10 @@
       "source": "Real Madrid Official",
       "published": "2026-11-30T11:33:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "The first Namibia Challenge of the Real Madrid Foundation was held with Cadilu Fishing",
@@ -129,10 +206,10 @@
       "source": "Managing Madrid",
       "published": "2026-11-30T10:31:07+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Real Madrid prepares for the match against Real Sociedad",
@@ -205,17 +282,6 @@
       "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/115973/real-madrid-set-new-season-high-with-27-successful-dribbles-in-shock-2-1-loss-to-alaves",
       "source": "Managing Madrid",
       "published": "2026-11-29T22:43:55+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Castilla draws against Rayo Majadahonda",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/reports/rayo-majadahonda-castilla-29-11-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-11-29T17:30:00+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -337,17 +403,6 @@
       "link": "https://www.managingmadrid.com/115942/real-madrid-vs-alaves-2026-la-liga-live-online-stream",
       "source": "Managing Madrid",
       "published": "2026-11-28T18:58:34+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "OPEN THREAD | NOVEMBER 28, 2026",
-      "link": "https://www.managingmadrid.com/general/115861/open-thread-november-28-2026",
-      "source": "Managing Madrid",
-      "published": "2026-11-28T00:22:16+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
