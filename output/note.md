@@ -1,18 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-01）
+# 📰 レアル・マドリードニュースまとめ（2026-12-02）
 
-## ① 28 years ago, the second Intercontinental Cup was won
+## ① Real Sociedad-Real Madrid: aiming for victory at Anoeta
 
 **レアル・マドリード関連ニュース**
 
 情報元：Real Madrid Official
 
-分類：試合・戦術
+分類：試合日程
 
-公開日時：2026-12-01 17:11
+公開日時：2026-12-02 09:13
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-28-anos-de-la-segunda-copa-intercontinental-01-12-2026
+https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -20,19 +20,19 @@ https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-28-anos-de-la-
 
 ---
 
-## ② Spanish referees’ president Fran Soto: “As things stand, there is no relationship with Real Madrid”
+## ② Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad
 
-**レアル・マドリード関連ニュース**
+**ベリンガムに関するニュース**
 
 情報元：Managing Madrid
 
-分類：審判・クラブ運営
+分類：負傷・コンディション
 
-公開日時：2026-12-01 16:20
+公開日時：2026-12-02 08:36
 
 🔗 リンク
 
-https://www.managingmadrid.com/116112/spanish-referees-president-fran-soto-as-things-stand-there-is-no-relationship-with-real-madrid
+https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad
 
 📝 **参考コメント（日本語）**
 
@@ -40,19 +40,19 @@ https://www.managingmadrid.com/116112/spanish-referees-president-fran-soto-as-th
 
 ---
 
-## ③ Mbappé receives his second Pichichi award
+## ③ Real Madrid and Barça: why the Super Cup means LaLiga games in December?
 
 **レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：OneFootball
 
-分類：選手・記録
+分類：その他
 
-公開日時：2026-12-01 00:47
+公開日時：2026-12-02 06:16
 
 🔗 リンク
 
-https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award
+https://onefootball.com/en/news/real-madrid-and-barca-why-the-super-cup-means-laliga-games-in-december-43879551
 
 📝 **参考コメント（日本語）**
 
@@ -60,7 +60,27 @@ https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award
 
 ---
 
-## ④ The Real Madrid Foundation and GSK renew their alliance to promote health, inclusion, and sports
+## ④ Real Madrid furious with Spanish FA after Bellingham appeal deadline leaves club just 15 minutes to respond
+
+**ベリンガムに関するニュース**
+
+情報元：AS
+
+分類：その他
+
+公開日時：2026-12-02 05:45
+
+🔗 リンク
+
+https://en.as.com/soccer/real-madrid-furious-with-spanish-fa-after-bellingham-appeal-deadline-leaves-club-just-15-minutes-to-respond-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ⑤ Tchouameni and Mendy shine at the signing session in San Sebastian
 
 **レアル・マドリード関連ニュース**
 
@@ -68,11 +88,11 @@ https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award
 
 分類：移籍・契約
 
-公開日時：2026-11-30 20:55
+公開日時：2026-12-02 05:00
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-gsk-renuevan-su-alianza-para-impulsar-la-salud-la-inclusion-y-el-deporte-30-11-2026
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/protagonistas-sesion-de-firmas-san-sebastian-01-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -80,35 +100,13 @@ https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y
 
 ---
 
-## ⑤ Raphinha's hat-trick for Barcelona, Jude Bellingham's red card and Abdallah Sima scoring five goals all in the Euro Debrief
-
-**ベリンガムに関するニュース**
-
-情報元：Sky Sports
-
-分類：その他
-
-公開日時：2026-11-30 18:00
-
-🔗 リンク
-
-https://www.skysports.com/football/news/13616418/raphinhas-hat-trick-for-barcelona-jude-bellinghams-red-card-and-abdallah-sima-scoring-five-goals-all-in-the-euro-debrief
-
-📝 **参考コメント（日本語）**
-
-この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「ベリンガムに関するニュース」、「レアル・マドリード関連ニュース」です。
 
-直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
+今後の試合日程を踏まえると、負傷者の回復状況や選手のコンディション管理が注目点となります。
 
 移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
-
-クラブ運営や審判に関する問題も、今後の公式発表を確認していきたいです。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 
