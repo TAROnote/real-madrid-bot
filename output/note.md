@@ -1,78 +1,38 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-02）
+# 📰 レアル・マドリードニュースまとめ（2026-12-03）
 
-## ① Real Sociedad-Real Madrid: aiming for victory at Anoeta
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合日程
-
-公開日時：2026-12-02 09:13
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad
-
-**ベリンガムに関するニュース**
-
-情報元：Managing Madrid
-
-分類：負傷・コンディション
-
-公開日時：2026-12-02 08:36
-
-🔗 リンク
-
-https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ Real Madrid and Barça: why the Super Cup means LaLiga games in December?
+## ① José Mourinho is back to his old tricks: 14 flashpoints in 175 days at Real Madrid
 
 **レアル・マドリード関連ニュース**
-
-情報元：OneFootball
-
-分類：その他
-
-公開日時：2026-12-02 06:16
-
-🔗 リンク
-
-https://onefootball.com/en/news/real-madrid-and-barca-why-the-super-cup-means-laliga-games-in-december-43879551
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Real Madrid furious with Spanish FA after Bellingham appeal deadline leaves club just 15 minutes to respond
-
-**ベリンガムに関するニュース**
 
 情報元：AS
 
 分類：その他
 
-公開日時：2026-12-02 05:45
+公開日時：2026-12-03 22:30
 
 🔗 リンク
 
-https://en.as.com/soccer/real-madrid-furious-with-spanish-fa-after-bellingham-appeal-deadline-leaves-club-just-15-minutes-to-respond-f202612-n
+https://en.as.com/soccer/jose-mourinho-is-back-to-his-old-tricks-14-flashpoints-in-175-days-at-real-madrid-f202612-n
+
+📝 **参考コメント（日本語）**
+
+この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
+
+---
+
+## ② Camavinga: “It was important to bounce back after our last game”
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：監督・選手の発言
+
+公開日時：2026-12-03 19:38
+
+🔗 リンク
+
+https://www.managingmadrid.com/116233/camavinga-real-madrid-real-sociedad-2026-quotes
 
 📝 **参考コメント（日本語）**
 
@@ -80,19 +40,59 @@ https://en.as.com/soccer/real-madrid-furious-with-spanish-fa-after-bellingham-ap
 
 ---
 
-## ⑤ Tchouameni and Mendy shine at the signing session in San Sebastian
+## ③ 🗞️ Lamine and Güler set La Liga and Thursday's front pages alight
+
+**ギュレルに関するニュース**
+
+情報元：OneFootball
+
+分類：その他
+
+公開日時：2026-12-03 16:36
+
+🔗 リンク
+
+https://onefootball.com/en/news/lamine-and-gueler-set-la-liga-and-thursdays-front-pages-alight-43887861
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ 37 years without Fernando Martín
 
 **レアル・マドリード関連ニュース**
 
 情報元：Real Madrid Official
 
-分類：移籍・契約
+分類：試合・戦術
 
-公開日時：2026-12-02 05:00
+公開日時：2026-12-03 16:14
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/protagonistas-sesion-de-firmas-san-sebastian-01-12-2026
+https://www.realmadrid.com/en-US/news/club/latest-news/37-anos-sin-fernando-martin-03-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ⑤ 24 years ago, the third Intercontinental Cup was won
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：試合・戦術
+
+公開日時：2026-12-03 08:17
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/latest-news/hace-24-anos-se-gano-la-tercera-copa-intercontinental-03-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -102,11 +102,11 @@ https://www.realmadrid.com/en-US/news/football/first-team/latest-news/protagonis
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「ベリンガムに関するニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「ギュレルに関するニュース」です。
 
-今後の試合日程を踏まえると、負傷者の回復状況や選手のコンディション管理が注目点となります。
+直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
-移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
+監督や選手の発言を通じて、今後のチーム方針を確認していきたいです。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 
