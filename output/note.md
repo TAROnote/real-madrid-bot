@@ -1,58 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-04）
+# 📰 レアル・マドリードニュースまとめ（2026-12-05）
 
-## ① Real Madrid could be about to sell Endrick: Where would he go?
-
-**エンドリッキに関するニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-04 16:26
-
-🔗 リンク
-
-https://en.as.com/soccer/real-madrid-could-be-about-to-sell-endrick-where-would-he-go-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② Real Madrid will learn their opponent in the Copa del Rey Round of 32 today
+## ① Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
 
 **レアル・マドリード関連ニュース**
 
-情報元：Real Madrid Official
+情報元：OneFootball
 
-分類：試合・戦術
+分類：選手・記録
 
-公開日時：2026-12-04 10:00
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-conocera-hoy-a-su-rival-en-los-dieciseisavos-de-la-copa-del-rey-04-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ DAILY THREAD: 04 Dec. 2026
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-04 08:13
+公開日時：2026-12-05 04:45
 
 🔗 リンク
 
-https://www.managingmadrid.com/latest-news/116243/daily-thread-04-dec-2026
+https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049
 
 📝 **参考コメント（日本語）**
 
@@ -60,7 +20,47 @@ https://www.managingmadrid.com/latest-news/116243/daily-thread-04-dec-2026
 
 ---
 
-## ④ The Real Madrid Foundation hosts the Alma Cup in Guatemala
+## ② Real Madrid draw Ávila in Copa del Rey’s Round of 32
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-05 01:35
+
+🔗 リンク
+
+https://www.managingmadrid.com/116259/real-madrid-draw-avila-in-copa-del-reys-round-of-32
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Fede Valverde agrees Real Madrid contract extension: What we know about his new deal
+
+**バルベルデに関するニュース**
+
+情報元：AS
+
+分類：移籍・契約
+
+公開日時：2026-12-04 21:12
+
+🔗 リンク
+
+https://en.as.com/soccer/fede-valverde-agrees-real-madrid-contract-extension-what-we-know-about-his-new-deal-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ The Real Madrid Foundation and Fundación MTP will continue promoting active aging in the digital sphere
 
 **レアル・マドリード関連ニュース**
 
@@ -68,11 +68,11 @@ https://www.managingmadrid.com/latest-news/116243/daily-thread-04-dec-2026
 
 分類：試合・戦術
 
-公開日時：2026-12-04 02:14
+公開日時：2026-12-04 19:45
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-celebra-la-copa-alma-en-guatemala-03-12-2026
+https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-fundacion-mtp-continuaran-impulsando-el-envejecimiento-activo-en-el-ambito-digital-04-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -80,33 +80,33 @@ https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-c
 
 ---
 
-## ⑤ Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad
+## ⑤ Güler free kick ends Madrid’s 129-match LaLiga drought in 4-0 win at Real Sociedad
 
-**ベリンガムに関するニュース**
+**試合に関するニュース**
 
-情報元：Managing Madrid
+情報元：Football España
 
-分類：負傷・コンディション
+分類：試合・戦術
 
-公開日時：2026-12-02 08:36
+公開日時：2026-12-04 16:28
 
 🔗 リンク
 
-https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad
+https://www.football-espana.net/2026/12/04/guler-free-kick-ends-madrids-129-match-laliga-drought-in-4-0-win-at-real-sociedad
 
 📝 **参考コメント（日本語）**
 
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
 
 ---
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「バルベルデに関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
-負傷者の回復状況と、今後の選手起用にも注目です。
+移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 
