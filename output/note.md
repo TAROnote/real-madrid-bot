@@ -1,18 +1,58 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-03）
+# 📰 レアル・マドリードニュースまとめ（2026-12-04）
 
-## ① José Mourinho is back to his old tricks: 14 flashpoints in 175 days at Real Madrid
+## ① Real Madrid could be about to sell Endrick: Where would he go?
 
-**レアル・マドリード関連ニュース**
+**エンドリッキに関するニュース**
 
 情報元：AS
 
 分類：その他
 
-公開日時：2026-12-03 22:30
+公開日時：2026-12-04 16:26
 
 🔗 リンク
 
-https://en.as.com/soccer/jose-mourinho-is-back-to-his-old-tricks-14-flashpoints-in-175-days-at-real-madrid-f202612-n
+https://en.as.com/soccer/real-madrid-could-be-about-to-sell-endrick-where-would-he-go-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Real Madrid will learn their opponent in the Copa del Rey Round of 32 today
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：試合・戦術
+
+公開日時：2026-12-04 10:00
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-conocera-hoy-a-su-rival-en-los-dieciseisavos-de-la-copa-del-rey-04-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ DAILY THREAD: 04 Dec. 2026
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-04 08:13
+
+🔗 リンク
+
+https://www.managingmadrid.com/latest-news/116243/daily-thread-04-dec-2026
 
 📝 **参考コメント（日本語）**
 
@@ -20,79 +60,39 @@ https://en.as.com/soccer/jose-mourinho-is-back-to-his-old-tricks-14-flashpoints-
 
 ---
 
-## ② Camavinga: “It was important to bounce back after our last game”
+## ④ The Real Madrid Foundation hosts the Alma Cup in Guatemala
 
 **レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：試合・戦術
+
+公開日時：2026-12-04 02:14
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-celebra-la-copa-alma-en-guatemala-03-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ⑤ Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad
+
+**ベリンガムに関するニュース**
 
 情報元：Managing Madrid
 
-分類：監督・選手の発言
+分類：負傷・コンディション
 
-公開日時：2026-12-03 19:38
-
-🔗 リンク
-
-https://www.managingmadrid.com/116233/camavinga-real-madrid-real-sociedad-2026-quotes
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ 🗞️ Lamine and Güler set La Liga and Thursday's front pages alight
-
-**ギュレルに関するニュース**
-
-情報元：OneFootball
-
-分類：その他
-
-公開日時：2026-12-03 16:36
+公開日時：2026-12-02 08:36
 
 🔗 リンク
 
-https://onefootball.com/en/news/lamine-and-gueler-set-la-liga-and-thursdays-front-pages-alight-43887861
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ 37 years without Fernando Martín
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-03 16:14
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/club/latest-news/37-anos-sin-fernando-martin-03-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ⑤ 24 years ago, the third Intercontinental Cup was won
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-03 08:17
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/club/latest-news/hace-24-anos-se-gano-la-tercera-copa-intercontinental-03-12-2026
+https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad
 
 📝 **参考コメント（日本語）**
 
@@ -102,11 +102,11 @@ https://www.realmadrid.com/en-US/news/club/latest-news/hace-24-anos-se-gano-la-t
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「ギュレルに関するニュース」です。
+今回の主なニュースは、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
-監督や選手の発言を通じて、今後のチーム方針を確認していきたいです。
+負傷者の回復状況と、今後の選手起用にも注目です。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 

@@ -1,72 +1,127 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-03T23:06:50.349904+09:00",
-  "count": 32,
+  "generated_at_jst": "2026-12-04T18:22:54.997396+09:00",
+  "count": 27,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "José Mourinho is back to his old tricks: 14 flashpoints in 175 days at Real Madrid",
-      "link": "https://en.as.com/soccer/jose-mourinho-is-back-to-his-old-tricks-14-flashpoints-in-175-days-at-real-madrid-f202612-n",
+      "title": "Real Madrid could be about to sell Endrick: Where would he go?",
+      "link": "https://en.as.com/soccer/real-madrid-could-be-about-to-sell-endrick-where-would-he-go-f202612-n",
       "source": "AS",
-      "published": "2026-12-03T13:30:24+00:00",
+      "published": "2026-12-04T07:26:29+00:00",
+      "category": "その他",
+      "title_ja": "エンドリッキに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Real Madrid will learn their opponent in the Copa del Rey Round of 32 today",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-conocera-hoy-a-su-rival-en-los-dieciseisavos-de-la-copa-del-rey-04-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-04T01:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "DAILY THREAD: 04 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116243/daily-thread-04-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-03T23:13:14+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     },
     {
-      "title": "Camavinga: “It was important to bounce back after our last game”",
-      "link": "https://www.managingmadrid.com/116233/camavinga-real-madrid-real-sociedad-2026-quotes",
+      "title": "The Real Madrid Foundation hosts the Alma Cup in Guatemala",
+      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-celebra-la-copa-alma-en-guatemala-03-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-03T17:14:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad",
+      "link": "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
       "source": "Managing Madrid",
-      "published": "2026-12-03T10:38:49+00:00",
-      "category": "監督・選手の発言",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "🗞️ Lamine and Güler set La Liga and Thursday's front pages alight",
-      "link": "https://onefootball.com/en/news/lamine-and-gueler-set-la-liga-and-thursdays-front-pages-alight-43887861",
-      "source": "OneFootball",
-      "published": "2026-12-03T07:36:14+00:00",
-      "category": "その他",
-      "title_ja": "ギュレルに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "37 years without Fernando Martín",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/37-anos-sin-fernando-martin-03-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-03T07:14:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "24 years ago, the third Intercontinental Cup was won",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-24-anos-se-gano-la-tercera-copa-intercontinental-03-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-02T23:17:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
+      "published": "2026-12-01T23:36:45+00:00",
+      "category": "負傷・コンディション",
+      "title_ja": "ベリンガムに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     }
   ],
   "items": [
     {
-      "title": "José Mourinho is back to his old tricks: 14 flashpoints in 175 days at Real Madrid",
-      "link": "https://en.as.com/soccer/jose-mourinho-is-back-to-his-old-tricks-14-flashpoints-in-175-days-at-real-madrid-f202612-n",
+      "title": "Real Madrid could be about to sell Endrick: Where would he go?",
+      "link": "https://en.as.com/soccer/real-madrid-could-be-about-to-sell-endrick-where-would-he-go-f202612-n",
       "source": "AS",
-      "published": "2026-12-03T13:30:24+00:00",
+      "published": "2026-12-04T07:26:29+00:00",
+      "category": "その他",
+      "title_ja": "エンドリッキに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid will learn their opponent in the Copa del Rey Round of 32 today",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-conocera-hoy-a-su-rival-en-los-dieciseisavos-de-la-copa-del-rey-04-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-04T01:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "DAILY THREAD: 04 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116243/daily-thread-04-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-03T23:13:14+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false,
       "selected": true
+    },
+    {
+      "title": "The Real Madrid Foundation hosts the Alma Cup in Guatemala",
+      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-celebra-la-copa-alma-en-guatemala-03-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-03T17:14:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "José Mourinho is back to his old tricks: 14 flashpoints in 175 days at Real Madrid",
+      "link": "https://en.as.com/soccer/jose-mourinho-is-back-to-his-old-tricks-14-flashpoints-in-175-days-at-real-madrid-f202612-n",
+      "source": "AS",
+      "published": "2026-12-03T13:30:24+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Endrick awaits Real Madrid’s approval for move to AC Milan",
+      "link": "https://www.managingmadrid.com/116236/endrick-awaits-real-madrids-approval-for-move-to-ac-milan",
+      "source": "Managing Madrid",
+      "published": "2026-12-03T14:59:49+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "Real Madrid’s unlikely heroes: Three players who stepped up against Real Sociedad",
@@ -85,10 +140,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-03T10:38:49+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "🗞️ Lamine and Güler set La Liga and Thursday's front pages alight",
@@ -96,21 +151,10 @@
       "source": "OneFootball",
       "published": "2026-12-03T07:36:14+00:00",
       "category": "その他",
-      "title_ja": "ギュレルに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "37 years without Fernando Martín",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/37-anos-sin-fernando-martin-03-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-03T07:14:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "DAILY THREAD: 03 Dec. 2026",
@@ -157,17 +201,6 @@
       "selected": false
     },
     {
-      "title": "24 years ago, the third Intercontinental Cup was won",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-24-anos-se-gano-la-tercera-copa-intercontinental-03-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-02T23:17:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
       "title": "Real Madrid player ratings against Real Sociedad: Arda Güler steals the show",
       "link": "https://en.as.com/soccer/real-madrid-player-ratings-against-real-sociedad-arda-guler-steals-the-show-f202612-n",
       "source": "AS",
@@ -212,17 +245,6 @@
       "selected": false
     },
     {
-      "title": "Why isn’t Jude Bellingham playing for Real Madrid against Real Sociedad in LaLiga?",
-      "link": "https://en.as.com/soccer/why-isnt-jude-bellingham-playing-for-real-madrid-against-real-sociedad-in-laliga-f202612-n",
-      "source": "AS",
-      "published": "2026-12-02T17:30:00+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Madrid Daily: Özil praises Güler as Bellingham’s suspension stands",
       "link": "https://www.managingmadrid.com/latest-news/116180/madrid-daily-ozil-praises-guler-as-bellinghams-suspension-stands",
       "source": "Managing Madrid",
@@ -261,10 +283,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-01T23:36:45+00:00",
       "category": "負傷・コンディション",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "ベリンガムに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "DAILY THREAD: 02 Dec. 2026",
@@ -327,83 +349,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-01T15:39:10+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Spanish referees’ president Fran Soto: “As things stand, there is no relationship with Real Madrid”",
-      "link": "https://www.managingmadrid.com/116112/spanish-referees-president-fran-soto-as-things-stand-there-is-no-relationship-with-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-01T07:20:32+00:00",
-      "category": "審判・クラブ運営",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "DAILY THREAD: 01 Dec. 2026",
-      "link": "https://www.managingmadrid.com/latest-news/116086/daily-thread-01-dec-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-01T00:00:08+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid’s 1-2 Defeat to Alavés: Mourinho’s Worries Realised in Bernabéu Slip-Up",
-      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116055/real-madrid-1-2-alaves-mourinho-defeat-analysis",
-      "source": "Managing Madrid",
-      "published": "2026-11-30T23:45:56+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Comparing Nico Paz and Arda Güler’s passing profiles",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116080/comparing-nico-paz-and-arda-gulers-passing-profiles",
-      "source": "Managing Madrid",
-      "published": "2026-11-30T22:02:55+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Set piece numbers add to the absurdity of the Alavés defeat",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116104/set-piece-numbers-add-to-the-absurdity-of-the-alaves-defeat",
-      "source": "Managing Madrid",
-      "published": "2026-12-01T00:11:19+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Madrid Daily: Real Madrid challenge Bellingham’s dismissal ahead of Sociedad trip",
-      "link": "https://www.managingmadrid.com/latest-news/116066/madrid-daily-real-madrid-challenge-bellinghams-dismissal-ahead-of-sociedad-trip",
-      "source": "Managing Madrid",
-      "published": "2026-11-30T20:21:39+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mbappé receives his second Pichichi award",
-      "link": "https://www.managingmadrid.com/116051/mbappe-receives-his-second-pichichi-award",
-      "source": "Managing Madrid",
-      "published": "2026-11-30T15:47:03+00:00",
-      "category": "選手・記録",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
