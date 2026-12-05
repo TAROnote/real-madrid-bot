@@ -1,10 +1,20 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-05T05:03:30.409620+09:00",
-  "count": 27,
+  "generated_at_jst": "2026-12-05T14:10:26.096128+09:00",
+  "count": 26,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Five Bullet Points From Real Madrid’s Win Over Real Sociedad",
+      "link": "https://www.managingmadrid.com/kiyans-observations/116262/five-bullet-points-from-real-madrids-win-over-real-sociedad",
+      "source": "Managing Madrid",
+      "published": "2026-12-05T04:03:28+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award",
       "link": "https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049",
@@ -16,11 +26,11 @@
       "date_estimated": false
     },
     {
-      "title": "Real Madrid draw Ávila in Copa del Rey’s Round of 32",
-      "link": "https://www.managingmadrid.com/116259/real-madrid-draw-avila-in-copa-del-reys-round-of-32",
-      "source": "Managing Madrid",
-      "published": "2026-12-04T16:35:28+00:00",
-      "category": "その他",
+      "title": "Real Ávila vs. Real Madrid in the Round of 32 of the Copa del Rey",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-16avos-de-final-copa-del-rey-04-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-04T12:30:14+00:00",
+      "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
@@ -32,16 +42,6 @@
       "published": "2026-12-04T12:12:05+00:00",
       "category": "移籍・契約",
       "title_ja": "バルベルデに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "The Real Madrid Foundation and Fundación MTP will continue promoting active aging in the digital sphere",
-      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-fundacion-mtp-continuaran-impulsando-el-envejecimiento-activo-en-el-ambito-digital-04-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-04T10:45:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
@@ -58,6 +58,28 @@
   ],
   "items": [
     {
+      "title": "Five Bullet Points From Real Madrid’s Win Over Real Sociedad",
+      "link": "https://www.managingmadrid.com/kiyans-observations/116262/five-bullet-points-from-real-madrids-win-over-real-sociedad",
+      "source": "Managing Madrid",
+      "published": "2026-12-05T04:03:28+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "DAILY THREAD: 05 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116263/daily-thread-05-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-05T01:05:12+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
       "title": "Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award",
       "link": "https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049",
       "source": "OneFootball",
@@ -74,10 +96,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-04T16:35:28+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Who are Real Ávila, Real Madrid’s Copa del Rey opponents?",
@@ -107,10 +129,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-04T12:30:14+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "OFFICIAL: Fede Valverde signs contract extension with Real Madrid",
@@ -129,10 +151,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-04T10:45:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Official Announcement: Valverde contract renewal",
@@ -316,39 +338,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-02T10:10:28+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad",
-      "link": "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
-      "source": "Managing Madrid",
-      "published": "2026-12-01T23:36:45+00:00",
-      "category": "負傷・コンディション",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "DAILY THREAD: 02 Dec. 2026",
-      "link": "https://www.managingmadrid.com/latest-news/116138/daily-thread-02-dec-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-01T23:05:50+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid and Barça: why the Super Cup means LaLiga games in December?",
-      "link": "https://onefootball.com/en/news/real-madrid-and-barca-why-the-super-cup-means-laliga-games-in-december-43879551",
-      "source": "OneFootball",
-      "published": "2026-12-01T21:16:21+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,

@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-05）
 
-## ① Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
+## ① Five Bullet Points From Real Madrid’s Win Over Real Sociedad
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-05 13:03
+
+🔗 リンク
+
+https://www.managingmadrid.com/kiyans-observations/116262/five-bullet-points-from-real-madrids-win-over-real-sociedad
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
 
 **レアル・マドリード関連ニュース**
 
@@ -20,19 +40,19 @@ https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real
 
 ---
 
-## ② Real Madrid draw Ávila in Copa del Rey’s Round of 32
+## ③ Real Ávila vs. Real Madrid in the Round of 32 of the Copa del Rey
 
 **レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：Real Madrid Official
 
-分類：その他
+分類：試合・戦術
 
-公開日時：2026-12-05 01:35
+公開日時：2026-12-04 21:30
 
 🔗 リンク
 
-https://www.managingmadrid.com/116259/real-madrid-draw-avila-in-copa-del-reys-round-of-32
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-16avos-de-final-copa-del-rey-04-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -40,7 +60,7 @@ https://www.managingmadrid.com/116259/real-madrid-draw-avila-in-copa-del-reys-ro
 
 ---
 
-## ③ Fede Valverde agrees Real Madrid contract extension: What we know about his new deal
+## ④ Fede Valverde agrees Real Madrid contract extension: What we know about his new deal
 
 **バルベルデに関するニュース**
 
@@ -53,26 +73,6 @@ https://www.managingmadrid.com/116259/real-madrid-draw-avila-in-copa-del-reys-ro
 🔗 リンク
 
 https://en.as.com/soccer/fede-valverde-agrees-real-madrid-contract-extension-what-we-know-about-his-new-deal-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ The Real Madrid Foundation and Fundación MTP will continue promoting active aging in the digital sphere
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-04 19:45
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-fundacion-mtp-continuaran-impulsando-el-envejecimiento-activo-en-el-ambito-digital-04-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -102,7 +102,7 @@ https://www.football-espana.net/2026/12/04/guler-free-kick-ends-madrids-129-matc
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「バルベルデに関するニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
