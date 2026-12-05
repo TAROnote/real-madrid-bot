@@ -1,6 +1,46 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-05）
 
-## ① Five Bullet Points From Real Madrid’s Win Over Real Sociedad
+## ① Nico Paz: More Messi than Güler, and the numbers prove it
+
+**ギュレルに関するニュース**
+
+情報元：AS
+
+分類：その他
+
+公開日時：2026-12-05 22:21
+
+🔗 リンク
+
+https://en.as.com/soccer/nico-paz-more-messi-than-guler-and-the-numbers-prove-it-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② JJ Gabriel to Real Madrid: Why the Manchester United wonderkid’s transfer is taking so long
+
+**移籍に関するニュース**
+
+情報元：AS
+
+分類：移籍・契約
+
+公開日時：2026-12-05 17:41
+
+🔗 リンク
+
+https://en.as.com/soccer/jj-gabriel-to-real-madrid-why-the-manchester-united-wonderkids-transfer-is-taking-so-long-f202612-n
+
+📝 **参考コメント（日本語）**
+
+移籍や補強に関する話題で、今後のチーム編成や市場での動きに関わる内容として注目したい。若手の去就や主力選手の契約状況は、来季のレアル・マドリードの戦い方にも影響しそうだ。
+
+---
+
+## ③ Five Bullet Points From Real Madrid’s Win Over Real Sociedad
 
 **レアル・マドリード関連ニュース**
 
@@ -20,7 +60,7 @@ https://www.managingmadrid.com/kiyans-observations/116262/five-bullet-points-fro
 
 ---
 
-## ② Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
+## ④ Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
 
 **レアル・マドリード関連ニュース**
 
@@ -40,7 +80,7 @@ https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real
 
 ---
 
-## ③ Real Ávila vs. Real Madrid in the Round of 32 of the Copa del Rey
+## ⑤ Real Ávila vs. Real Madrid in the Round of 32 of the Copa del Rey
 
 **レアル・マドリード関連ニュース**
 
@@ -60,49 +100,9 @@ https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-16a
 
 ---
 
-## ④ Fede Valverde agrees Real Madrid contract extension: What we know about his new deal
-
-**バルベルデに関するニュース**
-
-情報元：AS
-
-分類：移籍・契約
-
-公開日時：2026-12-04 21:12
-
-🔗 リンク
-
-https://en.as.com/soccer/fede-valverde-agrees-real-madrid-contract-extension-what-we-know-about-his-new-deal-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ⑤ Güler free kick ends Madrid’s 129-match LaLiga drought in 4-0 win at Real Sociedad
-
-**試合に関するニュース**
-
-情報元：Football España
-
-分類：試合・戦術
-
-公開日時：2026-12-04 16:28
-
-🔗 リンク
-
-https://www.football-espana.net/2026/12/04/guler-free-kick-ends-madrids-129-match-laliga-drought-in-4-0-win-at-real-sociedad
-
-📝 **参考コメント（日本語）**
-
-試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「ギュレルに関するニュース」、「移籍に関するニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
