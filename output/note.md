@@ -1,6 +1,66 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-05）
+# 📰 レアル・マドリードニュースまとめ（2026-12-06）
 
-## ① Nico Paz: More Messi than Güler, and the numbers prove it
+## ① Real Madrid possible starting XI vs Athletic Club in LaLiga
+
+**レアル・マドリード関連ニュース**
+
+情報元：AS
+
+分類：試合・戦術
+
+公開日時：2026-12-06 08:01
+
+🔗 リンク
+
+https://en.as.com/soccer/real-madrid-possible-starting-xi-vs-athletic-club-in-laliga-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Courtois and Thiago lead the signing session in Bilbao
+
+**クルトワに関するニュース**
+
+情報元：Real Madrid Official
+
+分類：移籍・契約
+
+公開日時：2026-12-06 04:30
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/protagonistas-en-la-sesion-de-firmas-en-bilbao-05-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Mourinho: “My objective is not to depend on others to become champions”
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-06 00:47
+
+🔗 リンク
+
+https://www.managingmadrid.com/coach/116284/mourinho-my-objective-is-not-to-depend-on-others-to-become-champions
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ Nico Paz: More Messi than Güler, and the numbers prove it
 
 **ギュレルに関するニュース**
 
@@ -20,47 +80,7 @@ https://en.as.com/soccer/nico-paz-more-messi-than-guler-and-the-numbers-prove-it
 
 ---
 
-## ② JJ Gabriel to Real Madrid: Why the Manchester United wonderkid’s transfer is taking so long
-
-**移籍に関するニュース**
-
-情報元：AS
-
-分類：移籍・契約
-
-公開日時：2026-12-05 17:41
-
-🔗 リンク
-
-https://en.as.com/soccer/jj-gabriel-to-real-madrid-why-the-manchester-united-wonderkids-transfer-is-taking-so-long-f202612-n
-
-📝 **参考コメント（日本語）**
-
-移籍や補強に関する話題で、今後のチーム編成や市場での動きに関わる内容として注目したい。若手の去就や主力選手の契約状況は、来季のレアル・マドリードの戦い方にも影響しそうだ。
-
----
-
-## ③ Five Bullet Points From Real Madrid’s Win Over Real Sociedad
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-05 13:03
-
-🔗 リンク
-
-https://www.managingmadrid.com/kiyans-observations/116262/five-bullet-points-from-real-madrids-win-over-real-sociedad
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
+## ⑤ Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award
 
 **レアル・マドリード関連ニュース**
 
@@ -80,29 +100,9 @@ https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real
 
 ---
 
-## ⑤ Real Ávila vs. Real Madrid in the Round of 32 of the Copa del Rey
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-04 21:30
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-16avos-de-final-copa-del-rey-04-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「ギュレルに関するニュース」、「移籍に関するニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「クルトワに関するニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
