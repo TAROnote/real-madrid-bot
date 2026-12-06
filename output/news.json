@@ -1,10 +1,20 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-06T08:36:24.074937+09:00",
-  "count": 23,
+  "generated_at_jst": "2026-12-06T13:49:22.291047+09:00",
+  "count": 22,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "DAILY THREAD: 06 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116293/daily-thread-06-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-06T00:26:17+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false
+    },
     {
       "title": "Real Madrid possible starting XI vs Athletic Club in LaLiga",
       "link": "https://en.as.com/soccer/real-madrid-possible-starting-xi-vs-athletic-club-in-laliga-f202612-n",
@@ -36,23 +46,13 @@
       "date_estimated": false
     },
     {
-      "title": "Nico Paz: More Messi than Güler, and the numbers prove it",
-      "link": "https://en.as.com/soccer/nico-paz-more-messi-than-guler-and-the-numbers-prove-it-f202612-n",
+      "title": "JJ Gabriel to Real Madrid: Why the Manchester United wonderkid’s transfer is taking so long",
+      "link": "https://en.as.com/soccer/jj-gabriel-to-real-madrid-why-the-manchester-united-wonderkids-transfer-is-taking-so-long-f202612-n",
       "source": "AS",
-      "published": "2026-12-05T13:21:28+00:00",
-      "category": "その他",
-      "title_ja": "ギュレルに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award",
-      "link": "https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049",
-      "source": "OneFootball",
-      "published": "2026-12-04T19:45:00+00:00",
-      "category": "選手・記録",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "published": "2026-12-05T08:41:48+00:00",
+      "category": "移籍・契約",
+      "title_ja": "移籍に関するニュース",
+      "summary_ja": "移籍や補強に関する話題で、今後のチーム編成や市場での動きに関わる内容として注目したい。若手の去就や主力選手の契約状況は、来季のレアル・マドリードの戦い方にも影響しそうだ。",
       "date_estimated": false
     }
   ],
@@ -65,6 +65,17 @@
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "DAILY THREAD: 06 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/116293/daily-thread-06-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-06T00:26:17+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false,
       "selected": true
     },
@@ -129,10 +140,10 @@
       "source": "AS",
       "published": "2026-12-05T13:21:28+00:00",
       "category": "その他",
-      "title_ja": "ギュレルに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Final training session ahead of the match against Athletic Club",
@@ -162,10 +173,10 @@
       "source": "AS",
       "published": "2026-12-05T08:41:48+00:00",
       "category": "移籍・契約",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "移籍に関するニュース",
+      "summary_ja": "移籍や補強に関する話題で、今後のチーム編成や市場での動きに関わる内容として注目したい。若手の去就や主力選手の契約状況は、来季のレアル・マドリードの戦い方にも影響しそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Endrick knows Real Madrid will not let him leave in January",
@@ -206,10 +217,10 @@
       "source": "OneFootball",
       "published": "2026-12-04T19:45:00+00:00",
       "category": "選手・記録",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Real Madrid draw Ávila in Copa del Rey’s Round of 32",
@@ -283,28 +294,6 @@
       "source": "OneFootball",
       "published": "2026-12-03T07:36:14+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "DAILY THREAD: 03 Dec. 2026",
-      "link": "https://www.managingmadrid.com/latest-news/116208/daily-thread-03-dec-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-02T23:43:04+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "TOP 10 PLAYERS: Real Sociedad 0–4 Real Madrid",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116225/top-10-players-real-sociedad-0-4-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-03T01:22:22+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
