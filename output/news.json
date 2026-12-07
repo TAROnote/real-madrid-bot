@@ -1,45 +1,45 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-07T14:09:30.643189+09:00",
-  "count": 29,
+  "generated_at_jst": "2026-12-08T02:52:02.856557+09:00",
+  "count": 25,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Hope Is Frail | Dec 7th, 2026",
+      "link": "https://www.managingmadrid.com/general/116369/hope-is-frail-dec-7th-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-07T15:38:16+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false
+    },
+    {
+      "title": "Police reportedly thwart plot to kidnap Kylian Mbappé",
+      "link": "https://en.as.com/soccer/police-reportedly-thwart-plot-to-kidnap-kylian-mbappe-f202612-n",
+      "source": "AS",
+      "published": "2026-12-07T11:57:22+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Real Madrid prepares for the match against Arsenal",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-07-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-07T07:59:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "試合に関するニュース",
+      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Five Bullet Points From Real Madrid’s Draw Vs Athletic Club",
       "link": "https://www.managingmadrid.com/kiyans-observations/116352/five-bullet-points-from-real-madrids-draw-vs-athletic-club",
       "source": "Managing Madrid",
       "published": "2026-12-07T01:34:49+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Real Madrid Left Frustrated In Draw Against Athletic",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116334/real-madrid-left-frustrated-in-draw-against-athletic",
-      "source": "Managing Madrid",
-      "published": "2026-12-06T22:14:04+00:00",
-      "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Real Madrid fall eight points behind Barcelona: How often has a LaLiga team overturned such a deficit?",
-      "link": "https://en.as.com/soccer/real-madrid-fall-eight-points-behind-barcelona-how-often-has-a-laliga-team-overturned-such-a-deficit-f202612-n",
-      "source": "AS",
-      "published": "2026-12-06T21:04:13+00:00",
-      "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "1-1: Arsenal draws away to Tottenham before hosting Real Madrid",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/1-1-el-arsenal-empata-en-casa-del-tottenham-antes-de-recibir-al-real-madrid-06-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-06T18:45:00+00:00",
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
@@ -57,6 +57,50 @@
     }
   ],
   "items": [
+    {
+      "title": "Hope Is Frail | Dec 7th, 2026",
+      "link": "https://www.managingmadrid.com/general/116369/hope-is-frail-dec-7th-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-07T15:38:16+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Police reportedly thwart plot to kidnap Kylian Mbappé",
+      "link": "https://en.as.com/soccer/police-reportedly-thwart-plot-to-kidnap-kylian-mbappe-f202612-n",
+      "source": "AS",
+      "published": "2026-12-07T11:57:22+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid prepares for the match against Arsenal",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-07-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-07T07:59:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "試合に関するニュース",
+      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Sven Jablonski to officiate Arsenal vs Real Madrid",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/arbitro-07-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-07T08:05:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
     {
       "title": "Five Bullet Points From Real Madrid’s Draw Vs Athletic Club",
       "link": "https://www.managingmadrid.com/kiyans-observations/116352/five-bullet-points-from-real-madrids-draw-vs-athletic-club",
@@ -85,10 +129,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-06T22:14:04+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Player Ratings: Athletic Club 1–1 Real Madrid",
@@ -107,10 +151,10 @@
       "source": "AS",
       "published": "2026-12-06T21:04:13+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "“No guarantees” for Mbappé to be ready for Arsenal",
@@ -118,17 +162,6 @@
       "source": "AS",
       "published": "2026-12-06T20:25:11+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho: \"I am proud of the work the players have done”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-06-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-06T17:39:00+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -162,10 +195,21 @@
       "source": "Real Madrid Official",
       "published": "2026-12-06T18:45:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
+    },
+    {
+      "title": "Mourinho: \"I am proud of the work the players have done”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-06-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-06T17:39:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "Real Madrid TV explodes over Tchouaméni controversy: “This double standard leads to corruption”",
@@ -179,32 +223,10 @@
       "selected": false
     },
     {
-      "title": "Courtois: \"We fought and could have won with ten men; that says a lot about the team\"",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/declas-jugador-post-athletic-rm-j15-liga-06-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-06T17:41:00+00:00",
-      "category": "監督・選手の発言",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Immediate Reaction: Athletic Bilbao 1-1 Real Madrid",
       "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116329/immediate-reaction-athletic-bilbao-1-1-real-madrid",
       "source": "Managing Madrid",
       "published": "2026-12-06T17:14:56+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Athletic Club vs Real Madrid summary: score, stats, goals & highlights | LaLiga 2026/27",
-      "link": "https://en.as.com/soccer/athletic-club-vs-real-madrid-live-online-score-stats-goals-updates-laliga-202627-f202612-n",
-      "source": "AS",
-      "published": "2026-12-06T14:45:00+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -234,44 +256,11 @@
       "selected": false
     },
     {
-      "title": "Real Madrid’s starting line-up against Athletic Club",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-athletic-club-06-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-06T14:00:21+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "CONFIRMED lineups: Athletic Bilbao vs Real Madrid, 2026 La Liga",
       "link": "https://www.managingmadrid.com/116318/athletic-bilbao-vs-real-madrid-2026-la-liga-live-online-stream",
       "source": "Managing Madrid",
       "published": "2026-12-06T13:59:04+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "The penalty paradox: what Mbappé, Lamine Yamal and Cristiano Ronaldo have in common",
-      "link": "https://en.as.com/soccer/the-penalty-paradox-what-mbappe-lamine-yamal-and-cristiano-ronaldo-have-in-common-f202612-n",
-      "source": "AS",
-      "published": "2026-12-06T10:20:48+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho and the art of protecting Vinicius",
-      "link": "https://en.as.com/soccer/mourinho-and-the-art-of-protecting-vinicius-f202612-n",
-      "source": "AS",
-      "published": "2026-12-06T08:56:26+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -342,39 +331,6 @@
       "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false,
       "selected": true
-    },
-    {
-      "title": "Real Madrid draw Ávila in Copa del Rey’s Round of 32",
-      "link": "https://www.managingmadrid.com/116259/real-madrid-draw-avila-in-copa-del-reys-round-of-32",
-      "source": "Managing Madrid",
-      "published": "2026-12-04T16:35:28+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "OFFICIAL: Fede Valverde signs contract extension with Real Madrid",
-      "link": "https://www.managingmadrid.com/116256/official-fede-valverde-signs-contract-extension-with-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-04T12:14:52+00:00",
-      "category": "移籍・契約",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Güler free kick ends Madrid’s 129-match LaLiga drought in 4-0 win at Real Sociedad",
-      "link": "https://www.football-espana.net/2026/12/04/guler-free-kick-ends-madrids-129-match-laliga-drought-in-4-0-win-at-real-sociedad",
-      "source": "Football España",
-      "published": "2026-12-04T07:28:36+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
     }
   ]
 }
