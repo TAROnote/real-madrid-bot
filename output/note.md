@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-07）
 
-## ① Real Madrid Left Frustrated In Draw Against Athletic
+## ① Five Bullet Points From Real Madrid’s Draw Vs Athletic Club
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：試合・戦術
+
+公開日時：2026-12-07 10:34
+
+🔗 リンク
+
+https://www.managingmadrid.com/kiyans-observations/116352/five-bullet-points-from-real-madrids-draw-vs-athletic-club
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Real Madrid Left Frustrated In Draw Against Athletic
 
 **レアル・マドリード関連ニュース**
 
@@ -20,7 +40,7 @@ https://www.managingmadrid.com/real-madrid-cf-la-liga/116334/real-madrid-left-fr
 
 ---
 
-## ② Real Madrid fall eight points behind Barcelona: How often has a LaLiga team overturned such a deficit?
+## ③ Real Madrid fall eight points behind Barcelona: How often has a LaLiga team overturned such a deficit?
 
 **レアル・マドリード関連ニュース**
 
@@ -40,7 +60,7 @@ https://en.as.com/soccer/real-madrid-fall-eight-points-behind-barcelona-how-ofte
 
 ---
 
-## ③ 1-1: Arsenal draws away to Tottenham before hosting Real Madrid
+## ④ 1-1: Arsenal draws away to Tottenham before hosting Real Madrid
 
 **レアル・マドリード関連ニュース**
 
@@ -53,26 +73,6 @@ https://en.as.com/soccer/real-madrid-fall-eight-points-behind-barcelona-how-ofte
 🔗 リンク
 
 https://www.realmadrid.com/en-US/news/football/first-team/latest-news/1-1-el-arsenal-empata-en-casa-del-tottenham-antes-de-recibir-al-real-madrid-06-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Mourinho: "I am proud of the work the players have done”
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-07 02:39
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-06-12-2026
 
 📝 **参考コメント（日本語）**
 
