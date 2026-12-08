@@ -1,10 +1,30 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-08T02:52:02.856557+09:00",
-  "count": 25,
+  "generated_at_jst": "2026-12-08T14:53:55.057536+09:00",
+  "count": 23,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Mbappé worry: latest update ahead of Arsenal clash",
+      "link": "https://en.as.com/soccer/mbappe-worry-latest-update-ahead-of-arsenal-clash-f202612-n",
+      "source": "AS",
+      "published": "2026-12-07T18:36:03+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Referee named for Champions League match between Arsenal and Real Madrid",
+      "link": "https://www.managingmadrid.com/116376/arsenal-real-madrid-2026-referee-news",
+      "source": "Managing Madrid",
+      "published": "2026-12-07T18:00:37+00:00",
+      "category": "試合・戦術",
+      "title_ja": "試合に関するニュース",
+      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Hope Is Frail | Dec 7th, 2026",
       "link": "https://www.managingmadrid.com/general/116369/hope-is-frail-dec-7th-2026",
@@ -26,38 +46,40 @@
       "date_estimated": false
     },
     {
-      "title": "Real Madrid prepares for the match against Arsenal",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-07-12-2026",
+      "title": "Mourinho: \"I am proud of the work the players have done”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-06-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-07T07:59:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Five Bullet Points From Real Madrid’s Draw Vs Athletic Club",
-      "link": "https://www.managingmadrid.com/kiyans-observations/116352/five-bullet-points-from-real-madrids-draw-vs-athletic-club",
-      "source": "Managing Madrid",
-      "published": "2026-12-07T01:34:49+00:00",
+      "published": "2026-12-06T17:39:00+00:00",
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award",
-      "link": "https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049",
-      "source": "OneFootball",
-      "published": "2026-12-04T19:45:00+00:00",
-      "category": "選手・記録",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     }
   ],
   "items": [
     {
+      "title": "Mbappé worry: latest update ahead of Arsenal clash",
+      "link": "https://en.as.com/soccer/mbappe-worry-latest-update-ahead-of-arsenal-clash-f202612-n",
+      "source": "AS",
+      "published": "2026-12-07T18:36:03+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Referee named for Champions League match between Arsenal and Real Madrid",
+      "link": "https://www.managingmadrid.com/116376/arsenal-real-madrid-2026-referee-news",
+      "source": "Managing Madrid",
+      "published": "2026-12-07T18:00:37+00:00",
+      "category": "試合・戦術",
+      "title_ja": "試合に関するニュース",
+      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
       "title": "Hope Is Frail | Dec 7th, 2026",
       "link": "https://www.managingmadrid.com/general/116369/hope-is-frail-dec-7th-2026",
       "source": "Managing Madrid",
@@ -85,10 +107,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-07T07:59:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Sven Jablonski to officiate Arsenal vs Real Madrid",
@@ -107,10 +129,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-07T01:34:49+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "TOP 10 PLAYERS: Athletic Club 1-1 Real Madrid",
@@ -168,6 +190,17 @@
       "selected": false
     },
     {
+      "title": "Mourinho: \"I am proud of the work the players have done”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-06-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-06T17:39:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
       "title": "Jose Mourinho: “It’s usually a red card when it involves Real Madrid”",
       "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116336/jose-mourinho-its-usually-a-red-card-when-it-involves-real-madrid",
       "source": "Managing Madrid",
@@ -184,28 +217,6 @@
       "source": "AS",
       "published": "2026-12-06T18:15:37+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "1-1: Arsenal draws away to Tottenham before hosting Real Madrid",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/1-1-el-arsenal-empata-en-casa-del-tottenham-antes-de-recibir-al-real-madrid-06-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-06T18:45:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho: \"I am proud of the work the players have done”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-06-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-06T17:39:00+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -298,39 +309,6 @@
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
-    },
-    {
-      "title": "Five Bullet Points From Real Madrid’s Win Over Real Sociedad",
-      "link": "https://www.managingmadrid.com/kiyans-observations/116262/five-bullet-points-from-real-madrids-win-over-real-sociedad",
-      "source": "Managing Madrid",
-      "published": "2026-12-05T04:03:28+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "DAILY THREAD: 05 Dec. 2026",
-      "link": "https://www.managingmadrid.com/latest-news/116263/daily-thread-05-dec-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-05T01:05:12+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Racing Santander goalscorer beats Barcelona & Real Madrid stars to La Liga Player of the Month award",
-      "link": "https://onefootball.com/en/news/racing-santander-goalscorer-beats-barcelona-real-madrid-stars-to-la-liga-player-of-the-month-award-43899049",
-      "source": "OneFootball",
-      "published": "2026-12-04T19:45:00+00:00",
-      "category": "選手・記録",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
-      "date_estimated": false,
-      "selected": true
     }
   ]
 }
