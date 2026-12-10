@@ -1,46 +1,36 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-10T04:39:27.207785+09:00",
-  "count": 34,
+  "generated_at_jst": "2026-12-10T21:00:22.664345+09:00",
+  "count": 37,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Is Lille’s Ethan Mbappé related to Real Madrid’s Kylian Mbappé?",
-      "link": "https://en.as.com/soccer/is-lilles-ethan-mbappe-related-to-real-madrids-kylian-mbappe-f202612-n",
+      "title": "Real Madrid not favorites to win the Champions League according to AI...",
+      "link": "https://en.as.com/soccer/real-madrid-not-favorites-to-win-the-champions-league-according-to-ai-f202612-n",
       "source": "AS",
-      "published": "2026-12-09T19:30:00+00:00",
+      "published": "2026-12-10T10:56:26+00:00",
+      "category": "その他",
+      "title_ja": "チャンピオンズリーグに関するニュース",
+      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
+      "date_estimated": false
+    },
+    {
+      "title": "Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn",
+      "link": "https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n",
+      "source": "AS",
+      "published": "2026-12-10T10:41:42+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Champions League",
-      "link": "https://www.managingmadrid.com/116467/arsenal-vs-real-madrid-2026-champions-league-live-online-stream",
+      "title": "TOP 10 PLAYERS: Arsenal 2-4 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116550/top-10-players-arsenal-2-4-real-madrid",
       "source": "Managing Madrid",
-      "published": "2026-12-09T18:53:54+00:00",
+      "published": "2026-12-10T03:45:11+00:00",
       "category": "試合・戦術",
-      "title_ja": "チャンピオンズリーグに関するニュース",
-      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
-      "date_estimated": false
-    },
-    {
-      "title": "Arsenal-Real Madrid: a challenging away match in the Champions League",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/arsenal-real-madrid-exigente-salida-champions-09-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-09T18:53:00+00:00",
-      "category": "試合日程",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Davor Suker analyzes the clash between his old clubs: “There’s so much quality at Real Madrid and Arsenal”",
-      "link": "https://en.as.com/soccer/davor-suker-analyzes-the-clash-between-his-old-clubs-theres-so-much-quality-at-real-madrid-and-arsenal-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T17:24:51+00:00",
-      "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
@@ -54,14 +44,24 @@
       "title_ja": "フロレンティーノ・ペレス会長に関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
+    },
+    {
+      "title": "Ten-man Real Madrid draw 1-1 at Athletic and fall eight points behind Barcelona",
+      "link": "https://www.football-espana.net/2026/12/08/ten-man-real-madrid-draw-1-1-at-athletic-and-fall-eight-points-behind-barcelona",
+      "source": "Football España",
+      "published": "2026-12-08T07:18:33+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
     }
   ],
   "items": [
     {
-      "title": "Davor Suker analyzes the clash between his old clubs: “There’s so much quality at Real Madrid and Arsenal”",
-      "link": "https://en.as.com/soccer/davor-suker-analyzes-the-clash-between-his-old-clubs-theres-so-much-quality-at-real-madrid-and-arsenal-f202612-n",
+      "title": "Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn",
+      "link": "https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n",
       "source": "AS",
-      "published": "2026-12-09T17:24:51+00:00",
+      "published": "2026-12-10T10:41:42+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
@@ -69,15 +69,169 @@
       "selected": true
     },
     {
-      "title": "Arsenal-Real Madrid: a challenging away match in the Champions League",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/arsenal-real-madrid-exigente-salida-champions-09-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-09T18:53:00+00:00",
-      "category": "試合日程",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "title": "Real Madrid not favorites to win the Champions League according to AI...",
+      "link": "https://en.as.com/soccer/real-madrid-not-favorites-to-win-the-champions-league-according-to-ai-f202612-n",
+      "source": "AS",
+      "published": "2026-12-10T10:56:26+00:00",
+      "category": "その他",
+      "title_ja": "チャンピオンズリーグに関するニュース",
+      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
       "date_estimated": false,
       "selected": true
+    },
+    {
+      "title": "José Mourinho takes huge step toward ending 13-year Champions League drought",
+      "link": "https://en.as.com/soccer/jose-mourinho-takes-huge-step-toward-ending-13-year-champions-league-drought-f202612-n",
+      "source": "AS",
+      "published": "2026-12-10T11:29:04+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Bellingham: “We played an excellent game”",
+      "link": "https://www.managingmadrid.com/116554/bellingham-we-played-an-excellent-game",
+      "source": "Managing Madrid",
+      "published": "2026-12-10T10:13:53+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Reyes de Europa | Dec 10th, 2026",
+      "link": "https://www.managingmadrid.com/general/116500/reyes-de-europa-dec-10th-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-10T02:07:47+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "TOP 10 PLAYERS: Arsenal 2-4 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116550/top-10-players-arsenal-2-4-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-10T03:45:11+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Player Ratings: Arsenal 2–4 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-champions-league/116541/player-ratings-arsenal-2-4-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-10T02:48:25+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Jose Mourinho: “Our players are just too talented”",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-europe/116511/jose-mourinho-our-players-are-just-too-talented",
+      "source": "Managing Madrid",
+      "published": "2026-12-09T23:29:31+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid Secure Their Place in the Champions League Knockout Phase",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-champions-league/116502/real-madrid-secure-their-place-in-the-champions-league-knockout-phase",
+      "source": "Managing Madrid",
+      "published": "2026-12-10T00:30:33+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "A dreamlike Real Madrid destroy Arsenal",
+      "link": "https://en.as.com/soccer/a-dreamlike-real-madrid-destroy-arsenal-f202612-n",
+      "source": "AS",
+      "published": "2026-12-09T22:50:51+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "6 stats from Arsenal 2-4 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-champions-league/116484/6-stats-from-arsenal-2-4-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-09T21:58:51+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid player ratings against Arsenal: Mbappé dazzles, Camavinga vindicates Mourinho",
+      "link": "https://en.as.com/soccer/real-madrid-player-ratings-against-arsenal-mbappe-dazzles-camavinga-vindicates-mourinho-f202612-n",
+      "source": "AS",
+      "published": "2026-12-09T22:12:59+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Qualified with a record for the Champions League Round of 16",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-se-clasifica-matematicamente-para-los-octavos-de-la-champions-09-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-09T22:25:00+00:00",
+      "category": "選手・記録",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Mbappé, MVP of the match against Arsenal",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-mvp-del-partido-ante-el-arsenal-09-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-09T22:28:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Immediate Reaction: Arsenal 2-4 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-champions-league/116488/immediate-reaction-arsenal-2-4-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-09T21:54:51+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Davor Suker analyzes the clash between his old clubs: “There’s so much quality at Real Madrid and Arsenal”",
+      "link": "https://en.as.com/soccer/davor-suker-analyzes-the-clash-between-his-old-clubs-theres-so-much-quality-at-real-madrid-and-arsenal-f202612-n",
+      "source": "AS",
+      "published": "2026-12-09T17:24:51+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "Is Lille’s Ethan Mbappé related to Real Madrid’s Kylian Mbappé?",
@@ -85,10 +239,21 @@
       "source": "AS",
       "published": "2026-12-09T19:30:00+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
+    },
+    {
+      "title": "Mourinho: “The players played an extraordinary match”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-arsenal-real-madrid-09-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-09T15:41:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "From Mesut Özil to Martin Odegaard: Players who have represented both Arsenal and Real Madrid",
@@ -107,49 +272,16 @@
       "source": "Managing Madrid",
       "published": "2026-12-09T18:53:54+00:00",
       "category": "試合・戦術",
-      "title_ja": "チャンピオンズリーグに関するニュース",
-      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "Real Madrid starting XI confirmed to face Arsenal in the Champions League today",
-      "link": "https://en.as.com/soccer/real-madrid-starting-xi-to-face-arsenal-in-the-champions-league-today-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T15:53:59+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
     },
     {
-      "title": "Arda Güler: The Martin Ødegaard Real Madrid never got",
-      "link": "https://en.as.com/soccer/arda-guler-the-martin-odegaard-real-madrid-never-got-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T14:39:49+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Can Real Madrid qualify for the Champions League round of 16 against Arsenal? What result do they need?",
-      "link": "https://en.as.com/soccer/can-real-madrid-qualify-for-the-champions-league-round-of-16-against-arsenal-what-result-do-they-need-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T15:00:00+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid starting lineup against Arsenal",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-arsenal-09-12-2026",
+      "title": "Spectacular victory for Real Madrid in London",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-arsenal-real-madrid-j6-champions-09-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-09T15:35:00+00:00",
+      "published": "2026-12-09T15:38:00+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -157,21 +289,10 @@
       "selected": false
     },
     {
-      "title": "Will Kylian Mbappé play for Real Madrid against Arsenal in the Champions League?",
-      "link": "https://en.as.com/soccer/will-kylian-mbappe-play-for-real-madrid-against-arsenal-in-the-champions-league-f202612-n",
+      "title": "Real Madrid starting XI confirmed to face Arsenal in the Champions League today",
+      "link": "https://en.as.com/soccer/real-madrid-starting-xi-to-face-arsenal-in-the-champions-league-today-f202612-n",
       "source": "AS",
-      "published": "2026-12-09T13:00:00+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "How Real Madrid snatched Fede Valverde right from under Arsenal’s noses",
-      "link": "https://en.as.com/soccer/how-real-madrid-snatched-fede-valverde-from-right-under-arsenals-noses-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T11:51:46+00:00",
+      "published": "2026-12-09T15:53:59+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
@@ -223,17 +344,6 @@
       "selected": false
     },
     {
-      "title": "Marc Cucurella on defending Arsenal’s set pieces: “We’ve worked on it well”",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-europe/116425/marc-cucurella-on-defending-arsenals-set-pieces-weve-worked-on-it-well",
-      "source": "Managing Madrid",
-      "published": "2026-12-08T20:23:14+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Jude Bellingham under Jose Mourinho: Real Madrid star has improved under the legendary Portuguese coach but why?",
       "link": "https://www.skysports.com/football/news/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
       "source": "Sky Sports",
@@ -245,22 +355,11 @@
       "selected": false
     },
     {
-      "title": "Mourinho: \"It's a decisive match for us\"",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-08-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-08T16:27:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Cucurella: \"We’re going all out to stay unbeaten\"",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/cucurella-08-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-08T16:32:00+00:00",
-      "category": "試合・戦術",
+      "title": "Marc Cucurella on defending Arsenal’s set pieces: “We’ve worked on it well”",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-europe/116425/marc-cucurella-on-defending-arsenals-set-pieces-weve-worked-on-it-well",
+      "source": "Managing Madrid",
+      "published": "2026-12-08T20:23:14+00:00",
+      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -311,28 +410,6 @@
       "selected": false
     },
     {
-      "title": "Real Madrid squad list against Arsenal",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-08T14:30:56+00:00",
-      "category": "チーム情報",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Official Announcement",
-      "link": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-08-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-08T10:35:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "OFFICIAL: Florentino Pérez undergoes surgery to repair torn Achilles",
       "link": "https://www.managingmadrid.com/116393/official-florentino-perez-undergoes-surgery-to-repair-torn-achilles",
       "source": "Managing Madrid",
@@ -360,10 +437,10 @@
       "source": "Football España",
       "published": "2026-12-08T07:18:33+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Referee named for Champions League match between Arsenal and Real Madrid",
@@ -382,50 +459,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-07T15:38:16+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Five Bullet Points From Real Madrid’s Draw Vs Athletic Club",
-      "link": "https://www.managingmadrid.com/kiyans-observations/116352/five-bullet-points-from-real-madrids-draw-vs-athletic-club",
-      "source": "Managing Madrid",
-      "published": "2026-12-07T01:34:49+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "TOP 10 PLAYERS: Athletic Club 1-1 Real Madrid",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116358/top-10-players-athletic-club-1-1-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-07T01:54:15+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid Left Frustrated In Draw Against Athletic",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116334/real-madrid-left-frustrated-in-draw-against-athletic",
-      "source": "Managing Madrid",
-      "published": "2026-12-06T22:14:04+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Player Ratings: Athletic Club 1–1 Real Madrid",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116347/player-ratings-athletic-club-1-1-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-06T22:38:36+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,

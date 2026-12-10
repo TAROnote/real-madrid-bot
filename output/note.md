@@ -1,38 +1,18 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-10）
 
-## ① Is Lille’s Ethan Mbappé related to Real Madrid’s Kylian Mbappé?
+## ① Real Madrid not favorites to win the Champions League according to AI...
 
-**レアル・マドリード関連ニュース**
+**チャンピオンズリーグに関するニュース**
 
 情報元：AS
 
 分類：その他
 
-公開日時：2026-12-10 04:30
+公開日時：2026-12-10 19:56
 
 🔗 リンク
 
-https://en.as.com/soccer/is-lilles-ethan-mbappe-related-to-real-madrids-kylian-mbappe-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Champions League
-
-**チャンピオンズリーグに関するニュース**
-
-情報元：Managing Madrid
-
-分類：試合・戦術
-
-公開日時：2026-12-10 03:53
-
-🔗 リンク
-
-https://www.managingmadrid.com/116467/arsenal-vs-real-madrid-2026-champions-league-live-online-stream
+https://en.as.com/soccer/real-madrid-not-favorites-to-win-the-champions-league-according-to-ai-f202612-n
 
 📝 **参考コメント（日本語）**
 
@@ -40,27 +20,7 @@ https://www.managingmadrid.com/116467/arsenal-vs-real-madrid-2026-champions-leag
 
 ---
 
-## ③ Arsenal-Real Madrid: a challenging away match in the Champions League
-
-**試合に関するニュース**
-
-情報元：Real Madrid Official
-
-分類：試合日程
-
-公開日時：2026-12-10 03:53
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/fixtures/arsenal-real-madrid-exigente-salida-champions-09-12-2026
-
-📝 **参考コメント（日本語）**
-
-試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
-
----
-
-## ④ Davor Suker analyzes the clash between his old clubs: “There’s so much quality at Real Madrid and Arsenal”
+## ② Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn
 
 **レアル・マドリード関連ニュース**
 
@@ -68,11 +28,11 @@ https://www.realmadrid.com/en-US/news/football/first-team/fixtures/arsenal-real-
 
 分類：その他
 
-公開日時：2026-12-10 02:24
+公開日時：2026-12-10 19:41
 
 🔗 リンク
 
-https://en.as.com/soccer/davor-suker-analyzes-the-clash-between-his-old-clubs-theres-so-much-quality-at-real-madrid-and-arsenal-f202612-n
+https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n
 
 📝 **参考コメント（日本語）**
 
@@ -80,7 +40,27 @@ https://en.as.com/soccer/davor-suker-analyzes-the-clash-between-his-old-clubs-th
 
 ---
 
-## ⑤ OFFICIAL: Florentino Pérez undergoes surgery to repair torn Achilles
+## ③ TOP 10 PLAYERS: Arsenal 2-4 Real Madrid
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：試合・戦術
+
+公開日時：2026-12-10 12:45
+
+🔗 リンク
+
+https://www.managingmadrid.com/real-madrid-cf-data-analysis/116550/top-10-players-arsenal-2-4-real-madrid
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ OFFICIAL: Florentino Pérez undergoes surgery to repair torn Achilles
 
 **フロレンティーノ・ペレス会長に関するニュース**
 
@@ -100,11 +80,29 @@ https://www.managingmadrid.com/116393/official-florentino-perez-undergoes-surger
 
 ---
 
+## ⑤ Ten-man Real Madrid draw 1-1 at Athletic and fall eight points behind Barcelona
+
+**レアル・マドリード関連ニュース**
+
+情報元：Football España
+
+分類：試合・戦術
+
+公開日時：2026-12-08 16:18
+
+🔗 リンク
+
+https://www.football-espana.net/2026/12/08/ten-man-real-madrid-draw-1-1-at-athletic-and-fall-eight-points-behind-barcelona
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「チャンピオンズリーグに関するニュース」、「試合に関するニュース」です。
-
-今後の試合日程と、各大会での選手起用に注目です。
+今回の主なニュースは、「チャンピオンズリーグに関するニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
