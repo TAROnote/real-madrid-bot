@@ -1,37 +1,37 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-10T21:00:22.664345+09:00",
-  "count": 37,
+  "generated_at_jst": "2026-12-11T14:31:11.198371+09:00",
+  "count": 32,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Real Madrid not favorites to win the Champions League according to AI...",
-      "link": "https://en.as.com/soccer/real-madrid-not-favorites-to-win-the-champions-league-according-to-ai-f202612-n",
-      "source": "AS",
-      "published": "2026-12-10T10:56:26+00:00",
-      "category": "その他",
-      "title_ja": "チャンピオンズリーグに関するニュース",
-      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
+      "title": "Silvia Cristóbal, Mahou Five-Star Player for November",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/silvia-cristobal-jugadora-cinco-estrellas-mahou-de-noviembre-10-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-10T17:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn",
-      "link": "https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n",
+      "title": "Camavinga’s Real Madrid revival: The change José Mourinho has made to unlock his potential",
+      "link": "https://en.as.com/soccer/camavingas-real-madrid-revival-the-change-jose-mourinho-has-made-to-unlock-his-potential-f202612-n",
       "source": "AS",
-      "published": "2026-12-10T10:41:42+00:00",
+      "published": "2026-12-10T12:58:32+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "TOP 10 PLAYERS: Arsenal 2-4 Real Madrid",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116550/top-10-players-arsenal-2-4-real-madrid",
+      "title": "Bellingham: “We played an excellent game”",
+      "link": "https://www.managingmadrid.com/116554/bellingham-we-played-an-excellent-game",
       "source": "Managing Madrid",
-      "published": "2026-12-10T03:45:11+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
+      "published": "2026-12-10T10:13:53+00:00",
+      "category": "その他",
+      "title_ja": "ベリンガムに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
@@ -58,10 +58,21 @@
   ],
   "items": [
     {
-      "title": "Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn",
-      "link": "https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n",
+      "title": "Silvia Cristóbal, Mahou Five-Star Player for November",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/silvia-cristobal-jugadora-cinco-estrellas-mahou-de-noviembre-10-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-10T17:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Camavinga’s Real Madrid revival: The change José Mourinho has made to unlock his potential",
+      "link": "https://en.as.com/soccer/camavingas-real-madrid-revival-the-change-jose-mourinho-has-made-to-unlock-his-potential-f202612-n",
       "source": "AS",
-      "published": "2026-12-10T10:41:42+00:00",
+      "published": "2026-12-10T12:58:32+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
@@ -69,15 +80,26 @@
       "selected": true
     },
     {
+      "title": "Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn",
+      "link": "https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n",
+      "source": "AS",
+      "published": "2026-12-10T10:41:42+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
       "title": "Real Madrid not favorites to win the Champions League according to AI...",
       "link": "https://en.as.com/soccer/real-madrid-not-favorites-to-win-the-champions-league-according-to-ai-f202612-n",
       "source": "AS",
       "published": "2026-12-10T10:56:26+00:00",
       "category": "その他",
-      "title_ja": "チャンピオンズリーグに関するニュース",
-      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "José Mourinho takes huge step toward ending 13-year Champions League drought",
@@ -96,10 +118,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-10T10:13:53+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "ベリンガムに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Reyes de Europa | Dec 10th, 2026",
@@ -118,10 +140,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-10T03:45:11+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Player Ratings: Arsenal 2–4 Real Madrid",
@@ -190,17 +212,6 @@
       "selected": false
     },
     {
-      "title": "Qualified with a record for the Champions League Round of 16",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-se-clasifica-matematicamente-para-los-octavos-de-la-champions-09-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-09T22:25:00+00:00",
-      "category": "選手・記録",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Mbappé, MVP of the match against Arsenal",
       "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-mvp-del-partido-ante-el-arsenal-09-12-2026",
       "source": "Real Madrid Official",
@@ -223,44 +234,11 @@
       "selected": false
     },
     {
-      "title": "Davor Suker analyzes the clash between his old clubs: “There’s so much quality at Real Madrid and Arsenal”",
-      "link": "https://en.as.com/soccer/davor-suker-analyzes-the-clash-between-his-old-clubs-theres-so-much-quality-at-real-madrid-and-arsenal-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T17:24:51+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Is Lille’s Ethan Mbappé related to Real Madrid’s Kylian Mbappé?",
-      "link": "https://en.as.com/soccer/is-lilles-ethan-mbappe-related-to-real-madrids-kylian-mbappe-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T19:30:00+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Mourinho: “The players played an extraordinary match”",
       "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-arsenal-real-madrid-09-12-2026",
       "source": "Real Madrid Official",
       "published": "2026-12-09T15:41:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "From Mesut Özil to Martin Odegaard: Players who have represented both Arsenal and Real Madrid",
-      "link": "https://en.as.com/soccer/from-mesut-ozil-to-martin-odegaard-players-who-have-represented-both-arsenal-and-real-madrid-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T16:15:33+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -283,17 +261,6 @@
       "source": "Real Madrid Official",
       "published": "2026-12-09T15:38:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid starting XI confirmed to face Arsenal in the Champions League today",
-      "link": "https://en.as.com/soccer/real-madrid-starting-xi-to-face-arsenal-in-the-champions-league-today-f202612-n",
-      "source": "AS",
-      "published": "2026-12-09T15:53:59+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -441,28 +408,6 @@
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
       "selected": true
-    },
-    {
-      "title": "Referee named for Champions League match between Arsenal and Real Madrid",
-      "link": "https://www.managingmadrid.com/116376/arsenal-real-madrid-2026-referee-news",
-      "source": "Managing Madrid",
-      "published": "2026-12-07T18:00:37+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Hope Is Frail | Dec 7th, 2026",
-      "link": "https://www.managingmadrid.com/general/116369/hope-is-frail-dec-7th-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-07T15:38:16+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
     }
   ]
 }

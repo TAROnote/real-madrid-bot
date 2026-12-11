@@ -1,38 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-10）
+# 📰 レアル・マドリードニュースまとめ（2026-12-11）
 
-## ① Real Madrid not favorites to win the Champions League according to AI...
-
-**チャンピオンズリーグに関するニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-10 19:56
-
-🔗 リンク
-
-https://en.as.com/soccer/real-madrid-not-favorites-to-win-the-champions-league-according-to-ai-f202612-n
-
-📝 **参考コメント（日本語）**
-
-チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。
-
----
-
-## ② Mourinho reflects on Real Madrid’s “spectacular” Arsenal win: “If we’re not doing even better in Spain, you kn
+## ① Silvia Cristóbal, Mahou Five-Star Player for November
 
 **レアル・マドリード関連ニュース**
 
-情報元：AS
+情報元：Real Madrid Official
 
-分類：その他
+分類：試合・戦術
 
-公開日時：2026-12-10 19:41
+公開日時：2026-12-11 02:00
 
 🔗 リンク
 
-https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-win-if-were-not-doing-even-better-in-spain-you-know-why-f202612-n
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/silvia-cristobal-jugadora-cinco-estrellas-mahou-de-noviembre-10-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -40,19 +20,39 @@ https://en.as.com/soccer/mourinho-reflects-on-real-madrids-spectacular-arsenal-w
 
 ---
 
-## ③ TOP 10 PLAYERS: Arsenal 2-4 Real Madrid
+## ② Camavinga’s Real Madrid revival: The change José Mourinho has made to unlock his potential
 
 **レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：AS
 
-分類：試合・戦術
+分類：その他
 
-公開日時：2026-12-10 12:45
+公開日時：2026-12-10 21:58
 
 🔗 リンク
 
-https://www.managingmadrid.com/real-madrid-cf-data-analysis/116550/top-10-players-arsenal-2-4-real-madrid
+https://en.as.com/soccer/camavingas-real-madrid-revival-the-change-jose-mourinho-has-made-to-unlock-his-potential-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Bellingham: “We played an excellent game”
+
+**ベリンガムに関するニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-10 19:13
+
+🔗 リンク
+
+https://www.managingmadrid.com/116554/bellingham-we-played-an-excellent-game
 
 📝 **参考コメント（日本語）**
 
@@ -102,7 +102,7 @@ https://www.football-espana.net/2026/12/08/ten-man-real-madrid-draw-1-1-at-athle
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「チャンピオンズリーグに関するニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「ベリンガムに関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
