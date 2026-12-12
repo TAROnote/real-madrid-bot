@@ -1,38 +1,38 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-12）
 
-## ① Vini Jr is back under the spotlight
+## ① Mourinho: "We want to end the year at home with a good match and a victory"
 
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-12 04:24
-
-🔗 リンク
-
-https://en.as.com/soccer/vini-jr-is-back-under-the-spotlight-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② Diomande, Mahou Five-Star Player of November
-
-**レアル・マドリード関連ニュース**
+**試合に関するニュース**
 
 情報元：Real Madrid Official
 
 分類：試合・戦術
 
-公開日時：2026-12-12 00:27
+公開日時：2026-12-12 21:38
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/diomande-jugador-cinco-estrellas-mahou-de-noviembre-11-12-2026
+https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-12-12-2026
+
+📝 **参考コメント（日本語）**
+
+試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
+
+---
+
+## ② Mourinho: “No-one can work a miracle to make those who don’t play happy”
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-12 19:20
+
+🔗 リンク
+
+https://www.managingmadrid.com/coach/116637/mourinho-no-one-can-work-a-miracle-to-make-those-who-dont-play-happy
 
 📝 **参考コメント（日本語）**
 
@@ -40,7 +40,27 @@ https://www.realmadrid.com/en-US/news/football/first-team/latest-news/diomande-j
 
 ---
 
-## ③ Rodrygo completes part of Friday’s training session with Real Madrid squad
+## ③ Real Madrid first into Champions League last 16 after 4-2 win at Arsenal
+
+**チャンピオンズリーグに関するニュース**
+
+情報元：Football España
+
+分類：試合・戦術
+
+公開日時：2026-12-12 16:18
+
+🔗 リンク
+
+https://www.football-espana.net/2026/12/12/real-madrid-first-into-champions-league-last-16-after-4-2-win-at-arsenal
+
+📝 **参考コメント（日本語）**
+
+チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。
+
+---
+
+## ④ Rodrygo completes part of Friday’s training session with Real Madrid squad
 
 **トレーニングに関するニュース**
 
@@ -57,26 +77,6 @@ https://www.managingmadrid.com/116587/rodrygo-completes-part-of-fridays-training
 📝 **参考コメント（日本語）**
 
 チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。
-
----
-
-## ④ Mou Expectations | Dec 11th, 2026
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-12 00:14
-
-🔗 リンク
-
-https://www.managingmadrid.com/general/116583/mou-expectations-dec-11th-2026
-
-📝 **参考コメント（日本語）**
-
-この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
 
 ---
 
@@ -102,7 +102,7 @@ https://en.as.com/soccer/boost-for-real-madrid-as-rodrygo-nears-comeback-after-2
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「トレーニングに関するニュース」です。
+今回の主なニュースは、「試合に関するニュース」、「レアル・マドリード関連ニュース」、「チャンピオンズリーグに関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
