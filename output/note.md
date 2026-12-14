@@ -1,18 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-13）
+# 📰 レアル・マドリードニュースまとめ（2026-12-14）
 
-## ① 36 years ago, the 3rd Spanish Super Cup was won
+## ① Player Ratings: Real Madrid 5–0 Osasuna
 
 **レアル・マドリード関連ニュース**
 
-情報元：Real Madrid Official
+情報元：Managing Madrid
 
 分類：試合・戦術
 
-公開日時：2026-12-13 01:06
+公開日時：2026-12-14 11:49
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/latest-news/hace-36-anos-se-gano-la-3a-supercopa-de-espana-12-12-2026
+https://www.managingmadrid.com/real-madrid-cf-la-liga/116721/player-ratings-real-madrid-5-0-osasuna
 
 📝 **参考コメント（日本語）**
 
@@ -20,7 +20,47 @@ https://www.realmadrid.com/en-US/news/club/latest-news/hace-36-anos-se-gano-la-3
 
 ---
 
-## ② Mourinho’s surprising revelation about his most successful team: “Two players didn’t speak”
+## ② Real Madrid Close Out 2026 at the Bernabéu With a Win
+
+**ベルナベウに関するニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-14 10:00
+
+🔗 リンク
+
+https://www.managingmadrid.com/real-madrid-cf-la-liga/116707/real-madrid-close-out-2026-at-the-bernabeu-with-a-win
+
+📝 **参考コメント（日本語）**
+
+ベルナベウに関する話題で、スタジアムの機能やクラブの将来性に注目が集まっている。収益面やブランド価値にも関わるテーマであり、今後のレアル・マドリードの成長戦略を考えるうえでも重要なニュース。
+
+---
+
+## ③ Barça eye Real Madrid's 121-goal record: Fermín in LaLiga double figures
+
+**レアル・マドリード関連ニュース**
+
+情報元：OneFootball
+
+分類：選手・記録
+
+公開日時：2026-12-14 01:44
+
+🔗 リンク
+
+https://onefootball.com/en/news/barca-eye-real-madrids-121-goal-record-fermin-in-laliga-double-figures-43954627
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ What is Real Madrid’s starting XI to face Osasuna today? Why is Tchouaméni not playing?
 
 **レアル・マドリード関連ニュース**
 
@@ -28,51 +68,11 @@ https://www.realmadrid.com/en-US/news/club/latest-news/hace-36-anos-se-gano-la-3
 
 分類：その他
 
-公開日時：2026-12-13 00:03
+公開日時：2026-12-13 23:14
 
 🔗 リンク
 
-https://en.as.com/soccer/mourinhos-surprising-revelation-about-his-most-successful-team-two-players-didnt-speak-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ Less Is Mou | Dec 12th, 2026
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-12 22:14
-
-🔗 リンク
-
-https://www.managingmadrid.com/general/116639/less-is-mou-dec-12th-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Real Madrid squad list against Osasuna
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：チーム情報
-
-公開日時：2026-12-12 19:40
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-contra-osasuna-12-12-2026
+https://en.as.com/soccer/what-is-real-madrids-starting-xi-to-face-osasuna-today-why-is-tchouameni-not-playing-f202612-n
 
 📝 **参考コメント（日本語）**
 
@@ -102,7 +102,7 @@ https://www.football-espana.net/2026/12/12/real-madrid-first-into-champions-leag
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「ベルナベウに関するニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
