@@ -1,66 +1,6 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-15）
+# 📰 レアル・マドリードニュースまとめ（2026-12-16）
 
-## ① Mourinho isn’t satisfied despite Real Madrid setting new season highs
-
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-15 08:34
-
-🔗 リンク
-
-https://en.as.com/soccer/mourinho-isnt-satisfied-despite-real-madrid-setting-new-season-highs-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② Mbappé honored with special recognition at the 2026 AS Sports Awards Gala
-
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：選手・記録
-
-公開日時：2026-12-15 07:35
-
-🔗 リンク
-
-https://en.as.com/soccer/mbappe-honored-with-special-recognition-at-the-2026-as-sports-awards-gala-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ Espi: “I try to be ready to seize opportunities”
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-15 01:16
-
-🔗 リンク
-
-https://www.managingmadrid.com/116739/espi-i-try-to-be-ready-to-seize-opportunities
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ GSK and the Real Madrid Foundation promote prevention and vaccination in adults through sport
+## ① Registrations now open for the 10th Solidarity Race of the Real Madrid Foundation
 
 **レアル・マドリード関連ニュース**
 
@@ -68,11 +8,11 @@ https://www.managingmadrid.com/116739/espi-i-try-to-be-ready-to-seize-opportunit
 
 分類：試合・戦術
 
-公開日時：2026-12-15 00:38
+公開日時：2026-12-16 03:00
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/foundation/gsk-y-la-fundacion-real-madrid-impulsan-la-prevencion-y-la-vacunacion-en-adultos-a-traves-del-deporte-14-12-2026
+https://www.realmadrid.com/en-US/news/club/madridistas/abiertas-las-inscripciones-de-la-x-carrera-solidaria-de-la-fundacion-real-madrid-15-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -80,19 +20,39 @@ https://www.realmadrid.com/en-US/news/club/foundation/gsk-y-la-fundacion-real-ma
 
 ---
 
-## ⑤ Real Madrid will hold an open-door training session exclusively for members on December 31.
+## ② Mourinho makes Valverde decision
 
-**トレーニングに関するニュース**
+**バルベルデに関するニュース**
 
-情報元：Real Madrid Official
+情報元：AS
 
-分類：チーム情報
+分類：その他
 
-公開日時：2026-12-15 00:25
+公開日時：2026-12-16 02:09
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/latest-news/anuncio-entrenamiento-puertas-abiertas-socios-14-12-2026
+https://en.as.com/soccer/mourinho-makes-valverde-decision-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Asencio rejoins Real Madrid squad in training
+
+**トレーニングに関するニュース**
+
+情報元：Managing Madrid
+
+分類：チーム情報
+
+公開日時：2026-12-16 01:29
+
+🔗 リンク
+
+https://www.managingmadrid.com/116760/asencio-rejoins-real-madrid-squad-in-training
 
 📝 **参考コメント（日本語）**
 
@@ -100,11 +60,55 @@ https://www.realmadrid.com/en-US/news/club/latest-news/anuncio-entrenamiento-pue
 
 ---
 
+## ④ The Real Madrid Foundation and the Pedro Jaén Foundation renew their alliance in Tanzania
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：移籍・契約
+
+公開日時：2026-12-15 23:59
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-la-fundacion-pedro-jaen-renuevan-su-alianza-en-tanzania-15-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ⑤ La Liga president Javier Tebas dismisses Real Madrid refereeing narrative and defends Barcelona
+
+**レアル・マドリード関連ニュース**
+
+情報元：OneFootball
+
+分類：審判・クラブ運営
+
+公開日時：2026-12-15 20:39
+
+🔗 リンク
+
+https://onefootball.com/en/news/la-liga-president-javier-tebas-dismisses-real-madrid-refereeing-narrative-and-defends-barcelona-43965047
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「バルベルデに関するニュース」、「トレーニングに関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
+
+移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
+
+クラブ運営や審判に関する問題も、今後の公式発表を確認していきたいです。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 
