@@ -1,10 +1,30 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-16T02:35:55.271907+09:00",
-  "count": 26,
+  "generated_at_jst": "2026-12-16T17:15:42.427350+09:00",
+  "count": 31,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Real Madrid finish behind Barcelona in La Liga TV revenue earnings",
+      "link": "https://onefootball.com/en/news/real-madrid-finish-behind-barcelona-in-la-liga-tv-revenue-earnings-43969921",
+      "source": "OneFootball",
+      "published": "2026-12-16T08:00:00+00:00",
+      "category": "審判・クラブ運営",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions",
+      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116764/real-madrid-osasuna-low-block-tactical-analysis",
+      "source": "Managing Madrid",
+      "published": "2026-12-16T02:13:22+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Registrations now open for the 10th Solidarity Race of the Real Madrid Foundation",
       "link": "https://www.realmadrid.com/en-US/news/club/madridistas/abiertas-las-inscripciones-de-la-x-carrera-solidaria-de-la-fundacion-real-madrid-15-12-2026",
@@ -34,29 +54,64 @@
       "title_ja": "トレーニングに関するニュース",
       "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
       "date_estimated": false
-    },
-    {
-      "title": "The Real Madrid Foundation and the Pedro Jaén Foundation renew their alliance in Tanzania",
-      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-la-fundacion-pedro-jaen-renuevan-su-alianza-en-tanzania-15-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-15T14:59:00+00:00",
-      "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "La Liga president Javier Tebas dismisses Real Madrid refereeing narrative and defends Barcelona",
-      "link": "https://onefootball.com/en/news/la-liga-president-javier-tebas-dismisses-real-madrid-refereeing-narrative-and-defends-barcelona-43965047",
-      "source": "OneFootball",
-      "published": "2026-12-15T11:39:51+00:00",
-      "category": "審判・クラブ運営",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Real Madrid finish behind Barcelona in La Liga TV revenue earnings",
+      "link": "https://onefootball.com/en/news/real-madrid-finish-behind-barcelona-in-la-liga-tv-revenue-earnings-43969921",
+      "source": "OneFootball",
+      "published": "2026-12-16T08:00:00+00:00",
+      "category": "審判・クラブ運営",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Laporta and Barcelona edged Real Madrid by €90,000 in LaLiga TV rights",
+      "link": "https://onefootball.com/en/news/laporta-and-barcelona-edged-real-madrid-by-90000-in-laliga-tv-rights-43969910",
+      "source": "OneFootball",
+      "published": "2026-12-16T07:57:12+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions",
+      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116764/real-madrid-osasuna-low-block-tactical-analysis",
+      "source": "Managing Madrid",
+      "published": "2026-12-16T02:13:22+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "DAILY THREAD | Dec 16, 2026",
+      "link": "https://www.managingmadrid.com/general/116786/daily-thread-dec-16-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-16T05:29:36+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Barcelona edge Real Madrid as LaLiga’s Top TV revenue earner, with both clubs collecting $195 million",
+      "link": "https://en.as.com/soccer/barcelona-edge-real-madrid-as-laligas-top-tv-revenue-earner-with-both-clubs-collecting-195-million-f202612-n",
+      "source": "AS",
+      "published": "2026-12-15T22:31:32+00:00",
+      "category": "審判・クラブ運営",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
     {
       "title": "Mourinho makes Valverde decision",
       "link": "https://en.as.com/soccer/mourinho-makes-valverde-decision-f202612-n",
@@ -80,6 +135,17 @@
       "selected": true
     },
     {
+      "title": "The Real Madrid Graduate School - European University and the Sports University of Tirana promote a dual-degree agreement",
+      "link": "https://www.realmadrid.com/en-US/news/club/ue-real-madrid/la-escuela-universitaria-real-madrid-universidad-europea-y-la-universidad-de-deportes-de-tirana-ponen-en-marcha-un-acuerdo-de-doble-titulacion-15-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-15T16:28:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
       "title": "Alberto's Unforgettable Experience at the Dubai Run",
       "link": "https://www.realmadrid.com/en-US/news/club/madridistas/la-experiencia-inolvidable-de-alberto-en-la-dubai-run-15-12-2026",
       "source": "Real Madrid Official",
@@ -89,17 +155,6 @@
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
-    },
-    {
-      "title": "The Real Madrid Foundation and the Pedro Jaén Foundation renew their alliance in Tanzania",
-      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-la-fundacion-pedro-jaen-renuevan-su-alianza-en-tanzania-15-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-15T14:59:00+00:00",
-      "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
     },
     {
       "title": "European Commission examining Real Madrid’s Valdebebas rezoning—report",
@@ -129,10 +184,10 @@
       "source": "OneFootball",
       "published": "2026-12-15T11:39:51+00:00",
       "category": "審判・クラブ運営",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "“The greatest of them all, whether people like it or not, is Real Madrid”",
