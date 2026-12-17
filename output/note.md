@@ -1,58 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-17）
+# 📰 レアル・マドリードニュースまとめ（2026-12-18）
 
-## ① Training session for non-squad players ahead of the Ávila match
+## ① CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey
 
-**トレーニングに関するニュース**
+**レアル・マドリード関連ニュース**
 
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-17 20:05
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/trainings/sesion-de-trabajo-para-los-no-convocados-17-12-2026
-
-📝 **参考コメント（日本語）**
-
-チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。
-
----
-
-## ② Real Madrid Squad for the Match Against Ávila
-
-**試合に関するニュース**
-
-情報元：Real Madrid Official
+情報元：Managing Madrid
 
 分類：試合・戦術
 
-公開日時：2026-12-17 18:55
+公開日時：2026-12-18 04:18
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-para-el-debut-en-la-copa-del-rey-16-12-2026
-
-📝 **参考コメント（日本語）**
-
-試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
-
----
-
-## ③ Mourinho’s $94 million veto on Endrick: What is Real Madrid’s buyback clause?
-
-**エンドリッキに関するニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-17 18:42
-
-🔗 リンク
-
-https://en.as.com/soccer/mourinhos-94-million-veto-on-endrick-what-is-real-madrids-buyback-clause-f202612-n
+https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream
 
 📝 **参考コメント（日本語）**
 
@@ -60,19 +20,79 @@ https://en.as.com/soccer/mourinhos-94-million-veto-on-endrick-what-is-real-madri
 
 ---
 
-## ④ OFFICIAL: Huijsen injury report
+## ② Why isn’t Kylian Mbappé playing for Real Madrid against Real Ávila in the Copa del Rey?
 
-**負傷に関するニュース**
+**レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：AS
 
-分類：負傷・コンディション
+分類：その他
 
-公開日時：2026-12-17 02:50
+公開日時：2026-12-18 03:30
 
 🔗 リンク
 
-https://www.managingmadrid.com/116799/official-huijsen-injury-report
+https://en.as.com/soccer/why-isnt-kylian-mbappe-playing-for-real-madrid-against-real-avila-in-the-copa-del-rey-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI
+
+**レアル・マドリード関連ニュース**
+
+情報元：AS
+
+分類：試合・戦術
+
+公開日時：2026-12-18 02:00
+
+🔗 リンク
+
+https://en.as.com/soccer/real-madrids-likely-lineup-vs-real-avila-a-never-before-seen-xi-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ The Real Madrid Foundation and the Chamos Foundation renew their alliance to support the integration of migrant minors
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：移籍・契約
+
+公開日時：2026-12-17 23:33
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-fundacion-chamos-renuevan-su-alianza-para-favorecer-la-integracion-de-menores-migrantes-17-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ⑤ Asencio's Medical Report
+
+**負傷・コンディションに関するニュース**
+
+情報元：Real Madrid Official
+
+分類：負傷・コンディション
+
+公開日時：2026-12-17 22:47
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-medico-de-asencio-17-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -80,33 +100,13 @@ https://www.managingmadrid.com/116799/official-huijsen-injury-report
 
 ---
 
-## ⑤ Cucurella reveals Messi conversation during World Cup final: “I was scared”
-
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：監督・選手の発言
-
-公開日時：2026-12-17 01:06
-
-🔗 リンク
-
-https://en.as.com/soccer/cucurella-reveals-messi-conversation-during-world-cup-final-i-was-scared-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「トレーニングに関するニュース」、「試合に関するニュース」、「エンドリッキに関するニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
-監督や選手の発言を通じて、今後のチーム方針を確認していきたいです。
+移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
 
 負傷者の回復状況と、今後の選手起用にも注目です。
 

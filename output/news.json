@@ -1,72 +1,149 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-17T21:03:51.673264+09:00",
-  "count": 24,
+  "generated_at_jst": "2026-12-18T06:37:09.936614+09:00",
+  "count": 27,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Training session for non-squad players ahead of the Ávila match",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/sesion-de-trabajo-para-los-no-convocados-17-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-17T11:05:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "トレーニングに関するニュース",
-      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
-      "date_estimated": false
-    },
-    {
-      "title": "Real Madrid Squad for the Match Against Ávila",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-para-el-debut-en-la-copa-del-rey-16-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-17T09:55:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Mourinho’s $94 million veto on Endrick: What is Real Madrid’s buyback clause?",
-      "link": "https://en.as.com/soccer/mourinhos-94-million-veto-on-endrick-what-is-real-madrids-buyback-clause-f202612-n",
-      "source": "AS",
-      "published": "2026-12-17T09:42:36+00:00",
-      "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "OFFICIAL: Huijsen injury report",
-      "link": "https://www.managingmadrid.com/116799/official-huijsen-injury-report",
+      "title": "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
+      "link": "https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream",
       "source": "Managing Madrid",
-      "published": "2026-12-16T17:50:16+00:00",
-      "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
-      "date_estimated": false
-    },
-    {
-      "title": "Cucurella reveals Messi conversation during World Cup final: “I was scared”",
-      "link": "https://en.as.com/soccer/cucurella-reveals-messi-conversation-during-world-cup-final-i-was-scared-f202612-n",
-      "source": "AS",
-      "published": "2026-12-16T16:06:23+00:00",
-      "category": "監督・選手の発言",
+      "published": "2026-12-17T19:18:04+00:00",
+      "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Why isn’t Kylian Mbappé playing for Real Madrid against Real Ávila in the Copa del Rey?",
+      "link": "https://en.as.com/soccer/why-isnt-kylian-mbappe-playing-for-real-madrid-against-real-avila-in-the-copa-del-rey-f202612-n",
+      "source": "AS",
+      "published": "2026-12-17T18:30:00+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI",
+      "link": "https://en.as.com/soccer/real-madrids-likely-lineup-vs-real-avila-a-never-before-seen-xi-f202612-n",
+      "source": "AS",
+      "published": "2026-12-17T17:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "The Real Madrid Foundation and the Chamos Foundation renew their alliance to support the integration of migrant minors",
+      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-fundacion-chamos-renuevan-su-alianza-para-favorecer-la-integracion-de-menores-migrantes-17-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-17T14:33:00+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Asencio's Medical Report",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-medico-de-asencio-17-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-17T13:47:00+00:00",
+      "category": "負傷・コンディション",
+      "title_ja": "負傷・コンディションに関するニュース",
+      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
       "date_estimated": false
     }
   ],
   "items": [
     {
+      "title": "Why isn’t Kylian Mbappé playing for Real Madrid against Real Ávila in the Copa del Rey?",
+      "link": "https://en.as.com/soccer/why-isnt-kylian-mbappe-playing-for-real-madrid-against-real-avila-in-the-copa-del-rey-f202612-n",
+      "source": "AS",
+      "published": "2026-12-17T18:30:00+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
+      "link": "https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream",
+      "source": "Managing Madrid",
+      "published": "2026-12-17T19:18:04+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI",
+      "link": "https://en.as.com/soccer/real-madrids-likely-lineup-vs-real-avila-a-never-before-seen-xi-f202612-n",
+      "source": "AS",
+      "published": "2026-12-17T17:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "The Real Madrid Foundation and the Chamos Foundation renew their alliance to support the integration of migrant minors",
+      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-y-fundacion-chamos-renuevan-su-alianza-para-favorecer-la-integracion-de-menores-migrantes-17-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-17T14:33:00+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid announce squad for Copa del Rey match against Ávila",
+      "link": "https://www.managingmadrid.com/116827/real-madrid-announce-squad-for-copa-del-rey-match-against-avila",
+      "source": "Managing Madrid",
+      "published": "2026-12-17T14:32:09+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Asencio's Medical Report",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-medico-de-asencio-17-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-17T13:47:00+00:00",
+      "category": "負傷・コンディション",
+      "title_ja": "負傷・コンディションに関するニュース",
+      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Rüdiger and Dumfries, main figures in the autograph session in Ávila",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/x-y-x-protagonistas-en-la-sesion-de-firmas-en-avila-17-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-17T12:15:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
       "title": "Mourinho’s $94 million veto on Endrick: What is Real Madrid’s buyback clause?",
       "link": "https://en.as.com/soccer/mourinhos-94-million-veto-on-endrick-what-is-real-madrids-buyback-clause-f202612-n",
       "source": "AS",
       "published": "2026-12-17T09:42:36+00:00",
       "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Training session for non-squad players ahead of the Ávila match",
@@ -74,21 +151,21 @@
       "source": "Real Madrid Official",
       "published": "2026-12-17T11:05:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "トレーニングに関するニュース",
-      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
-      "title": "Real Madrid Squad for the Match Against Ávila",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-para-el-debut-en-la-copa-del-rey-16-12-2026",
+      "title": "Real Madrid's starting lineup against Ávila",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-avila-17-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-17T09:55:00+00:00",
+      "published": "2026-12-17T10:20:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "DAILY THREAD | Dec 17, 2026",
@@ -113,17 +190,6 @@
       "selected": false
     },
     {
-      "title": "Official Statement",
-      "link": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-16-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-16T19:11:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Mourinho responds to Endrick’s agent: “If he gave him peace of mind, maybe he’d play more”",
       "link": "https://en.as.com/soccer/mourinho-responds-to-endricks-agent-if-he-gave-him-peace-of-mind-maybe-hed-play-more-f202612-n",
       "source": "AS",
@@ -140,17 +206,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-16T17:50:16+00:00",
       "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "Mourinho: “I approach the Copa with seriousness because these matches are never easy”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-16-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-16T14:00:37+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -173,10 +228,10 @@
       "source": "AS",
       "published": "2026-12-16T16:06:23+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mourinho hits back at Endrick’s agent over playing time allegations",
@@ -256,17 +311,6 @@
       "selected": false
     },
     {
-      "title": "Barcelona edge Real Madrid as LaLiga’s Top TV revenue earner, with both clubs collecting $195 million",
-      "link": "https://en.as.com/soccer/barcelona-edge-real-madrid-as-laligas-top-tv-revenue-earner-with-both-clubs-collecting-195-million-f202612-n",
-      "source": "AS",
-      "published": "2026-12-15T22:31:32+00:00",
-      "category": "審判・クラブ運営",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "European Commission examining Real Madrid’s Valdebebas rezoning—report",
       "link": "https://www.managingmadrid.com/real-madrid-cf-news/116757/european-commission-examining-real-madrids-valdebebas-rezoning-report",
       "source": "Managing Madrid",
@@ -305,17 +349,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-15T09:32:29+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Espi: “I try to be ready to seize opportunities”",
-      "link": "https://www.managingmadrid.com/116739/espi-i-try-to-be-ready-to-seize-opportunities",
-      "source": "Managing Madrid",
-      "published": "2026-12-14T16:16:17+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
