@@ -20,7 +20,27 @@ https://www.managingmadrid.com/coach/116802/mourinho-the-most-difficult-thing-is
 
 ---
 
-## ② OFFICIAL: Huijsen injury report
+## ② Official Statement
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：試合・戦術
+
+公開日時：2026-12-17 04:11
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-16-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ OFFICIAL: Huijsen injury report
 
 **負傷に関するニュース**
 
@@ -40,7 +60,7 @@ https://www.managingmadrid.com/116799/official-huijsen-injury-report
 
 ---
 
-## ③ Cucurella reveals Messi conversation during World Cup final: “I was scared”
+## ④ Cucurella reveals Messi conversation during World Cup final: “I was scared”
 
 **レアル・マドリード関連ニュース**
 
@@ -57,26 +77,6 @@ https://en.as.com/soccer/cucurella-reveals-messi-conversation-during-world-cup-f
 📝 **参考コメント（日本語）**
 
 レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Mourinho: “I approach the Copa with seriousness because these matches are never easy”
-
-**試合に関するニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-16 23:00
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-16-12-2026
-
-📝 **参考コメント（日本語）**
-
-試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
 
 ---
 
@@ -102,7 +102,7 @@ https://onefootball.com/en/news/real-madrid-finish-behind-barcelona-in-la-liga-t
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「負傷に関するニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「負傷に関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 

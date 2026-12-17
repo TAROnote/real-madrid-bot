@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-17T05:34:44.449603+09:00",
-  "count": 30,
+  "generated_at_jst": "2026-12-17T12:53:09.747412+09:00",
+  "count": 26,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
@@ -11,6 +11,16 @@
       "source": "Managing Madrid",
       "published": "2026-12-16T20:19:30+00:00",
       "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Official Statement",
+      "link": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-16-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-16T19:11:00+00:00",
+      "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
@@ -36,16 +46,6 @@
       "date_estimated": false
     },
     {
-      "title": "Mourinho: “I approach the Copa with seriousness because these matches are never easy”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-16-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-16T14:00:37+00:00",
-      "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
       "title": "Real Madrid finish behind Barcelona in La Liga TV revenue earnings",
       "link": "https://onefootball.com/en/news/real-madrid-finish-behind-barcelona-in-la-liga-tv-revenue-earnings-43969921",
       "source": "OneFootball",
@@ -63,6 +63,17 @@
       "source": "Managing Madrid",
       "published": "2026-12-16T20:19:30+00:00",
       "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Official Statement",
+      "link": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-16-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-16T19:11:00+00:00",
+      "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
@@ -96,10 +107,21 @@
       "source": "Real Madrid Official",
       "published": "2026-12-16T14:00:37+00:00",
       "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
+    },
+    {
+      "title": "Nine years ago, the sixth Club World Cup was won",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-nueve-anos-se-gano-el-sexto-mundial-de-clubes-16-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-16T16:27:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "Endrick’s agent: “If they’d at least let him play...”",
@@ -179,17 +201,6 @@
       "selected": false
     },
     {
-      "title": "The Real Madrid-Levante match will be played on Saturday, January 9, at 9:00 pm CEST",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-levante-se-jugara-el-sabado-9-de-enero-a-las-21-00-h-16-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-16T11:06:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Real Madrid finish behind Barcelona in La Liga TV revenue earnings",
       "link": "https://onefootball.com/en/news/real-madrid-finish-behind-barcelona-in-la-liga-tv-revenue-earnings-43969921",
       "source": "OneFootball",
@@ -212,10 +223,10 @@
       "selected": false
     },
     {
-      "title": "How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions",
-      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116764/real-madrid-osasuna-low-block-tactical-analysis",
+      "title": "DAILY THREAD | Dec 16, 2026",
+      "link": "https://www.managingmadrid.com/general/116786/daily-thread-dec-16-2026",
       "source": "Managing Madrid",
-      "published": "2026-12-16T02:13:22+00:00",
+      "published": "2026-12-16T05:29:36+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -223,10 +234,10 @@
       "selected": false
     },
     {
-      "title": "DAILY THREAD | Dec 16, 2026",
-      "link": "https://www.managingmadrid.com/general/116786/daily-thread-dec-16-2026",
+      "title": "How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions",
+      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116764/real-madrid-osasuna-low-block-tactical-analysis",
       "source": "Managing Madrid",
-      "published": "2026-12-16T05:29:36+00:00",
+      "published": "2026-12-16T02:13:22+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -326,61 +337,6 @@
       "link": "https://www.managingmadrid.com/general/116726/daily-thread-dec-14-2026",
       "source": "Managing Madrid",
       "published": "2026-12-14T06:12:33+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Player Ratings: Real Madrid 5–0 Osasuna",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116721/player-ratings-real-madrid-5-0-osasuna",
-      "source": "Managing Madrid",
-      "published": "2026-12-14T02:49:44+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid Close Out 2026 at the Bernabéu With a Win",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116707/real-madrid-close-out-2026-at-the-bernabeu-with-a-win",
-      "source": "Managing Madrid",
-      "published": "2026-12-14T01:00:40+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho: “100 wins in 131 games? I could’ve done better”",
-      "link": "https://www.managingmadrid.com/coach/116688/mourinho-100-wins-in-131-games-i-couldve-done-better",
-      "source": "Managing Madrid",
-      "published": "2026-12-13T22:56:59+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "TOP 10 PLAYERS: Real Madrid 5–0 Osasuna",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116713/top-10-players-real-madrid-5-0-osasuna",
-      "source": "Managing Madrid",
-      "published": "2026-12-14T00:44:46+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Immediate Reaction: Real Madrid 5-0 Osasuna",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116698/immediate-reaction-real-madrid-5-0-osasuna",
-      "source": "Managing Madrid",
-      "published": "2026-12-13T21:54:03+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
