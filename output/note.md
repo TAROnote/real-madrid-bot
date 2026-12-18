@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-19）
 
-## ① Real Madrid coaches and players visit hospitalized children
+## ① Real Madrid’s Top-5 January departures in the 21st century
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-19 02:36
+
+🔗 リンク
+
+https://www.managingmadrid.com/real-madrid-cf-history/116870/real-madrids-top-5-january-departures-in-the-21st-century
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Real Madrid coaches and players visit hospitalized children
 
 **レアル・マドリード関連ニュース**
 
@@ -20,7 +40,7 @@ https://www.realmadrid.com/en-US/news/club/latest-news/los-entrenadores-y-jugado
 
 ---
 
-## ② Real Madrid draw CE Europa in Copa del Rey’s Round of 16
+## ③ Real Madrid draw CE Europa in Copa del Rey’s Round of 16
 
 **レアル・マドリード関連ニュース**
 
@@ -40,7 +60,7 @@ https://www.managingmadrid.com/116865/real-madrid-draw-ce-europa-in-copa-del-rey
 
 ---
 
-## ③ Felipe Reyes receives the Sports Legend Award at the XXVII Arganda del Rey Sports Gala
+## ④ Felipe Reyes receives the Sports Legend Award at the XXVII Arganda del Rey Sports Gala
 
 **レアル・マドリード関連ニュース**
 
@@ -53,26 +73,6 @@ https://www.managingmadrid.com/116865/real-madrid-draw-ce-europa-in-copa-del-rey
 🔗 リンク
 
 https://www.realmadrid.com/en-US/news/club/latest-news/felipe-reyes-recibe-el-premio-leyenda-deportiva-en-la-xxvii-gala-del-deporte-de-arganda-del-rey-18-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Endrick: “Mourinho is a great coach but I want to leave”
-
-**エンドリッキに関するニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-18 19:07
-
-🔗 リンク
-
-https://www.managingmadrid.com/116861/endrick-mourinho-is-a-great-coach-but-i-want-to-leave
 
 📝 **参考コメント（日本語）**
 
