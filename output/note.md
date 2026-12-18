@@ -1,6 +1,6 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-18）
+# 📰 レアル・マドリードニュースまとめ（2026-12-19）
 
-## ① Ten years since the fifth Club World Cup
+## ① Real Madrid coaches and players visit hospitalized children
 
 **レアル・マドリード関連ニュース**
 
@@ -8,11 +8,11 @@
 
 分類：試合・戦術
 
-公開日時：2026-12-18 19:25
+公開日時：2026-12-19 00:57
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-diez-anos-del-quinto-mundial-de-clubes-18-12-2026
+https://www.realmadrid.com/en-US/news/club/latest-news/los-entrenadores-y-jugadores-del-real-madrid-visitan-a-los-ninos-hospitalizados-18-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -20,7 +20,47 @@ https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-diez-anos-del-
 
 ---
 
-## ② Endrick: “Mourinho is a great coach but I want to leave”
+## ② Real Madrid draw CE Europa in Copa del Rey’s Round of 16
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-18 21:33
+
+🔗 リンク
+
+https://www.managingmadrid.com/116865/real-madrid-draw-ce-europa-in-copa-del-reys-round-of-16
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Felipe Reyes receives the Sports Legend Award at the XXVII Arganda del Rey Sports Gala
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：選手・記録
+
+公開日時：2026-12-18 21:08
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/latest-news/felipe-reyes-recibe-el-premio-leyenda-deportiva-en-la-xxvii-gala-del-deporte-de-arganda-del-rey-18-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ Endrick: “Mourinho is a great coach but I want to leave”
 
 **エンドリッキに関するニュース**
 
@@ -40,7 +80,7 @@ https://www.managingmadrid.com/116861/endrick-mourinho-is-a-great-coach-but-i-wa
 
 ---
 
-## ③ Real Madrid’s telling response to Endrick’s transfer bombshell
+## ⑤ Real Madrid’s telling response to Endrick’s transfer bombshell
 
 **移籍に関するニュース**
 
@@ -60,51 +100,9 @@ https://en.as.com/soccer/real-madrids-telling-response-to-endricks-transfer-bomb
 
 ---
 
-## ④ DAILY THREAD | Dec 18, 2026
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：試合・戦術
-
-公開日時：2026-12-18 14:10
-
-🔗 リンク
-
-https://www.managingmadrid.com/general/116852/daily-thread-dec-18-2026
-
-📝 **参考コメント（日本語）**
-
-この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
-
----
-
-## ⑤ Ávila-Real Madrid: Copa del Rey begins
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合日程
-
-公開日時：2026-12-18 08:46
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/fixtures/avila-real-madrid-arranca-la-copa-del-rey-17-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「エンドリッキに関するニュース」、「移籍に関するニュース」です。
-
-今後の試合日程と、各大会での選手起用に注目です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
