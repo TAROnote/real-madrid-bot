@@ -1,10 +1,20 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-20T01:14:59.783441+09:00",
-  "count": 24,
+  "generated_at_jst": "2026-12-20T05:42:05.369235+09:00",
+  "count": 22,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Real Madrid announce squad for La Liga match against Deportivo",
+      "link": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo",
+      "source": "Managing Madrid",
+      "published": "2026-12-19T17:55:14+00:00",
+      "category": "試合・戦術",
+      "title_ja": "試合に関するニュース",
+      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move",
       "link": "https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-madrid-players-who-went-public-to-force-a-move-f202612-n",
@@ -16,23 +26,13 @@
       "date_estimated": false
     },
     {
-      "title": "Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”",
-      "link": "https://www.managingmadrid.com/coach/116893/mourinho-if-the-door-to-an-endrick-exit-was-closed-before-its-even-more-closed-now",
-      "source": "Managing Madrid",
-      "published": "2026-12-19T11:43:13+00:00",
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
+      "source": "Football España",
+      "published": "2026-12-19T09:38:36+00:00",
       "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
+      "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Mourinho: “We are playing a crucial match, and it’s essential to win it”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-19-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-19T07:59:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
       "date_estimated": false
     },
     {
@@ -46,13 +46,13 @@
       "date_estimated": false
     },
     {
-      "title": "OFFICIAL: Huijsen injury report",
-      "link": "https://www.managingmadrid.com/116799/official-huijsen-injury-report",
-      "source": "Managing Madrid",
-      "published": "2026-12-16T17:50:16+00:00",
-      "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
+      "title": "Europa-Real Madrid in the Round of 16 of the Copa del Rey",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-octavos-de-final-de-la-copa-del-rey-18-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-18T09:04:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     }
   ],
@@ -69,21 +69,10 @@
       "selected": true
     },
     {
-      "title": "Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”",
-      "link": "https://www.managingmadrid.com/coach/116893/mourinho-if-the-door-to-an-endrick-exit-was-closed-before-its-even-more-closed-now",
+      "title": "Real Madrid announce squad for La Liga match against Deportivo",
+      "link": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo",
       "source": "Managing Madrid",
-      "published": "2026-12-19T11:43:13+00:00",
-      "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "Mourinho: “We are playing a crucial match, and it’s essential to win it”",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-19-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-19T07:59:00+00:00",
+      "published": "2026-12-19T17:55:14+00:00",
       "category": "試合・戦術",
       "title_ja": "試合に関するニュース",
       "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
@@ -91,15 +80,37 @@
       "selected": true
     },
     {
-      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
-      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
-      "source": "Football España",
-      "published": "2026-12-19T09:38:36+00:00",
+      "title": "Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”",
+      "link": "https://www.managingmadrid.com/coach/116893/mourinho-if-the-door-to-an-endrick-exit-was-closed-before-its-even-more-closed-now",
+      "source": "Managing Madrid",
+      "published": "2026-12-19T11:43:13+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
+    },
+    {
+      "title": "Mourinho: “We are playing a crucial match, and it’s essential to win it”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-19-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-19T07:59:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
+      "source": "Football España",
+      "published": "2026-12-19T09:38:36+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
     },
     {
       "title": "AC Milan ready big offer for Real Madrid but need Endrick to play his part",
@@ -179,17 +190,6 @@
       "selected": false
     },
     {
-      "title": "Real Madrid coaches and players visit hospitalized children",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/los-entrenadores-y-jugadores-del-real-madrid-visitan-a-los-ninos-hospitalizados-18-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-18T15:57:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Real Madrid draw CE Europa in Copa del Rey’s Round of 16",
       "link": "https://www.managingmadrid.com/116865/real-madrid-draw-ce-europa-in-copa-del-reys-round-of-16",
       "source": "Managing Madrid",
@@ -206,10 +206,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-18T09:04:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Endrick: “Mourinho is a great coach but I want to leave”",
@@ -298,28 +298,6 @@
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
-    },
-    {
-      "title": "Mourinho: “The most difficult thing is keeping players happy, and keeping their agents happy”",
-      "link": "https://www.managingmadrid.com/coach/116802/mourinho-the-most-difficult-thing-is-keeping-players-happy-and-keeping-their-agents-happy",
-      "source": "Managing Madrid",
-      "published": "2026-12-16T20:19:30+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "OFFICIAL: Huijsen injury report",
-      "link": "https://www.managingmadrid.com/116799/official-huijsen-injury-report",
-      "source": "Managing Madrid",
-      "published": "2026-12-16T17:50:16+00:00",
-      "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
-      "date_estimated": false,
-      "selected": true
     }
   ]
 }

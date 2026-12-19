@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-20）
 
-## ① Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move
+## ① Real Madrid announce squad for La Liga match against Deportivo
+
+**試合に関するニュース**
+
+情報元：Managing Madrid
+
+分類：試合・戦術
+
+公開日時：2026-12-20 02:55
+
+🔗 リンク
+
+https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo
+
+📝 **参考コメント（日本語）**
+
+試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
+
+---
+
+## ② Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move
 
 **エンドリッキに関するニュース**
 
@@ -20,43 +40,23 @@ https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-
 
 ---
 
-## ② Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”
+## ③ Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16
 
-**エンドリッキに関するニュース**
+**レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：Football España
 
 分類：その他
 
-公開日時：2026-12-19 20:43
+公開日時：2026-12-19 18:38
 
 🔗 リンク
 
-https://www.managingmadrid.com/coach/116893/mourinho-if-the-door-to-an-endrick-exit-was-closed-before-its-even-more-closed-now
+https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16
 
 📝 **参考コメント（日本語）**
 
 レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ Mourinho: “We are playing a crucial match, and it’s essential to win it”
-
-**試合に関するニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-19 16:59
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-19-12-2026
-
-📝 **参考コメント（日本語）**
-
-試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。
 
 ---
 
@@ -80,33 +80,31 @@ https://www.managingmadrid.com/general/116881/daily-thread-dec-19-2026
 
 ---
 
-## ⑤ OFFICIAL: Huijsen injury report
+## ⑤ Europa-Real Madrid in the Round of 16 of the Copa del Rey
 
-**負傷に関するニュース**
+**レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：Real Madrid Official
 
-分類：負傷・コンディション
+分類：試合・戦術
 
-公開日時：2026-12-17 02:50
+公開日時：2026-12-18 18:04
 
 🔗 リンク
 
-https://www.managingmadrid.com/116799/official-huijsen-injury-report
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-octavos-de-final-de-la-copa-del-rey-18-12-2026
 
 📝 **参考コメント（日本語）**
 
-負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
 
 ---
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「エンドリッキに関するニュース」、「エンドリッキに関するニュース」、「試合に関するニュース」です。
+今回の主なニュースは、「試合に関するニュース」、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
-
-負傷者の回復状況と、今後の選手起用にも注目です。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 
