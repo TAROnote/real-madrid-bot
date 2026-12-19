@@ -1,10 +1,20 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-19T06:25:31.884823+09:00",
-  "count": 30,
+  "generated_at_jst": "2026-12-19T12:03:10.824869+09:00",
+  "count": 26,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Two cup finals and a membership card: Mourinho’s history with CE Europa",
+      "link": "https://www.managingmadrid.com/coach/116876/two-cup-finals-and-a-membership-card-mourinhos-history-with-ce-europa",
+      "source": "Managing Madrid",
+      "published": "2026-12-19T01:12:15+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Real Madrid’s Top-5 January departures in the 21st century",
       "link": "https://www.managingmadrid.com/real-madrid-cf-history/116870/real-madrids-top-5-january-departures-in-the-21st-century",
@@ -21,16 +31,6 @@
       "source": "Real Madrid Official",
       "published": "2026-12-18T15:57:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Real Madrid draw CE Europa in Copa del Rey’s Round of 16",
-      "link": "https://www.managingmadrid.com/116865/real-madrid-draw-ce-europa-in-copa-del-reys-round-of-16",
-      "source": "Managing Madrid",
-      "published": "2026-12-18T12:33:37+00:00",
-      "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
@@ -57,6 +57,17 @@
     }
   ],
   "items": [
+    {
+      "title": "Two cup finals and a membership card: Mourinho’s history with CE Europa",
+      "link": "https://www.managingmadrid.com/coach/116876/two-cup-finals-and-a-membership-card-mourinhos-history-with-ce-europa",
+      "source": "Managing Madrid",
+      "published": "2026-12-19T01:12:15+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
     {
       "title": "Real Madrid’s Top-5 January departures in the 21st century",
       "link": "https://www.managingmadrid.com/real-madrid-cf-history/116870/real-madrids-top-5-january-departures-in-the-21st-century",
@@ -91,17 +102,6 @@
       "selected": false
     },
     {
-      "title": "The new official store at the Bernabéu",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/la-nueva-tienda-oficial-en-el-bernabeu-18-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-18T10:42:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Felipe Reyes receives the Sports Legend Award at the XXVII Arganda del Rey Sports Gala",
       "link": "https://www.realmadrid.com/en-US/news/club/latest-news/felipe-reyes-recibe-el-premio-leyenda-deportiva-en-la-xxvii-gala-del-deporte-de-arganda-del-rey-18-12-2026",
       "source": "Real Madrid Official",
@@ -118,10 +118,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-18T12:33:37+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Europa-Real Madrid in the Round of 16 of the Copa del Rey",
@@ -234,17 +234,6 @@
       "selected": false
     },
     {
-      "title": "Why isn’t Kylian Mbappé playing for Real Madrid against Real Ávila in the Copa del Rey?",
-      "link": "https://en.as.com/soccer/why-isnt-kylian-mbappe-playing-for-real-madrid-against-real-avila-in-the-copa-del-rey-f202612-n",
-      "source": "AS",
-      "published": "2026-12-17T18:30:00+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
       "link": "https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream",
       "source": "Managing Madrid",
@@ -256,32 +245,10 @@
       "selected": false
     },
     {
-      "title": "Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI",
-      "link": "https://en.as.com/soccer/real-madrids-likely-lineup-vs-real-avila-a-never-before-seen-xi-f202612-n",
-      "source": "AS",
-      "published": "2026-12-17T17:00:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Real Madrid announce squad for Copa del Rey match against Ávila",
       "link": "https://www.managingmadrid.com/116827/real-madrid-announce-squad-for-copa-del-rey-match-against-avila",
       "source": "Managing Madrid",
       "published": "2026-12-17T14:32:09+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Into the Copa del Rey Round of 16",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-avila-real-madrid-dieciseisavos-de-final-copa-del-rey-17-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-17T08:43:00+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -360,17 +327,6 @@
       "source": "OneFootball",
       "published": "2026-12-16T07:57:12+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions",
-      "link": "https://www.managingmadrid.com/managing-madrid-editorials/116764/real-madrid-osasuna-low-block-tactical-analysis",
-      "source": "Managing Madrid",
-      "published": "2026-12-16T02:13:22+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
