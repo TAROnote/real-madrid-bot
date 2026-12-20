@@ -1,18 +1,18 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-20）
+# 📰 レアル・マドリードニュースまとめ（2026-12-21）
 
-## ① 12 years ago, the fourth Club World Cup was won
+## ① Carreras and Thiago, protagonists of the signing session in La Coruña
 
 **レアル・マドリード関連ニュース**
 
 情報元：Real Madrid Official
 
-分類：試合・戦術
+分類：移籍・契約
 
-公開日時：2026-12-20 19:31
+公開日時：2026-12-20 22:03
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/club/latest-news/hace-12-anos-se-gano-el-cuarto-mundial-de-clubes-20-12-2026
+https://www.realmadrid.com/en-US/news/football/first-team/latest-news/thiago-y-a-carreras-protagonistas-en-la-sesion-de-firmas-en-la-coruna-20-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -107,6 +107,8 @@ https://www.managingmadrid.com/general/116899/daily-thread-dec-20-2026
 今後の試合日程と、各大会での選手起用に注目です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
+
+移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
 
 ※海外メディアの記事から重要部分を抽出し、キーワードに基づく日本語の参考コメントを付けたニュースまとめです。
 

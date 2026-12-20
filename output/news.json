@@ -1,16 +1,16 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-20T20:22:44.837265+09:00",
-  "count": 26,
+  "generated_at_jst": "2026-12-21T01:30:35.329650+09:00",
+  "count": 27,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "12 years ago, the fourth Club World Cup was won",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-12-anos-se-gano-el-cuarto-mundial-de-clubes-20-12-2026",
+      "title": "Carreras and Thiago, protagonists of the signing session in La Coruña",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/thiago-y-a-carreras-protagonistas-en-la-sesion-de-firmas-en-la-coruna-20-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-20T10:31:00+00:00",
-      "category": "試合・戦術",
+      "published": "2026-12-20T13:03:00+00:00",
+      "category": "移籍・契約",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
@@ -58,6 +58,17 @@
   ],
   "items": [
     {
+      "title": "Carreras and Thiago, protagonists of the signing session in La Coruña",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/thiago-y-a-carreras-protagonistas-en-la-sesion-de-firmas-en-la-coruna-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T13:03:00+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
       "title": "Five Real Madrid players feature in the most valuable La Liga XI",
       "link": "https://onefootball.com/en/news/five-real-madrid-players-feature-in-the-most-valuable-la-liga-xi-43995446",
       "source": "OneFootball",
@@ -74,10 +85,21 @@
       "source": "Real Madrid Official",
       "published": "2026-12-20T10:31:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
+    },
+    {
+      "title": "Real Madrid is already in A Coruña",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-ya-esta-en-la-coruna-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T11:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
     },
     {
       "title": "What is Real Madrid’s starting line-up against Deportivo in LaLiga?",
@@ -124,22 +146,22 @@
       "selected": true
     },
     {
-      "title": "Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move",
-      "link": "https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-madrid-players-who-went-public-to-force-a-move-f202612-n",
-      "source": "AS",
-      "published": "2026-12-19T15:10:59+00:00",
-      "category": "その他",
+      "title": "Real Madrid announce squad for La Liga match against Deportivo",
+      "link": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo",
+      "source": "Managing Madrid",
+      "published": "2026-12-19T17:55:14+00:00",
+      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
     },
     {
-      "title": "Real Madrid announce squad for La Liga match against Deportivo",
-      "link": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo",
-      "source": "Managing Madrid",
-      "published": "2026-12-19T17:55:14+00:00",
-      "category": "試合・戦術",
+      "title": "Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move",
+      "link": "https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-madrid-players-who-went-public-to-force-a-move-f202612-n",
+      "source": "AS",
+      "published": "2026-12-19T15:10:59+00:00",
+      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -326,17 +348,6 @@
       "link": "https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream",
       "source": "Managing Madrid",
       "published": "2026-12-17T19:18:04+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid announce squad for Copa del Rey match against Ávila",
-      "link": "https://www.managingmadrid.com/116827/real-madrid-announce-squad-for-copa-del-rey-match-against-avila",
-      "source": "Managing Madrid",
-      "published": "2026-12-17T14:32:09+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
