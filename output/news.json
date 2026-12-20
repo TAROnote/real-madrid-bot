@@ -1,55 +1,55 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-20T11:48:42.477350+09:00",
-  "count": 21,
+  "generated_at_jst": "2026-12-20T20:22:44.837265+09:00",
+  "count": 26,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Real Madrid announce squad for La Liga match against Deportivo",
-      "link": "https://www.managingmadrid.com/116896/real-madrid-announce-squad-for-la-liga-match-against-deportivo",
-      "source": "Managing Madrid",
-      "published": "2026-12-19T17:55:14+00:00",
+      "title": "12 years ago, the fourth Club World Cup was won",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-12-anos-se-gano-el-cuarto-mundial-de-clubes-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T10:31:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move",
-      "link": "https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-madrid-players-who-went-public-to-force-a-move-f202612-n",
-      "source": "AS",
-      "published": "2026-12-19T15:10:59+00:00",
-      "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
-      "date_estimated": false
-    },
-    {
-      "title": "Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”",
-      "link": "https://www.managingmadrid.com/coach/116893/mourinho-if-the-door-to-an-endrick-exit-was-closed-before-its-even-more-closed-now",
-      "source": "Managing Madrid",
-      "published": "2026-12-19T11:43:13+00:00",
-      "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
+      "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
-      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
-      "source": "Football España",
-      "published": "2026-12-19T09:38:36+00:00",
+      "title": "Five Real Madrid players feature in the most valuable La Liga XI",
+      "link": "https://onefootball.com/en/news/five-real-madrid-players-feature-in-the-most-valuable-la-liga-xi-43995446",
+      "source": "OneFootball",
+      "published": "2026-12-20T09:30:00+00:00",
       "category": "その他",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
-      "title": "DAILY THREAD | Dec 19, 2026",
-      "link": "https://www.managingmadrid.com/general/116881/daily-thread-dec-19-2026",
+      "title": "Deportivo-Real Madrid: aiming to close the year with a victory",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T08:00:00+00:00",
+      "category": "試合日程",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "What is Real Madrid’s starting line-up against Deportivo in LaLiga?",
+      "link": "https://en.as.com/soccer/what-is-real-madrids-starting-line-up-against-deportivo-in-laliga-f202612-n",
+      "source": "AS",
+      "published": "2026-12-20T07:46:01+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false
+    },
+    {
+      "title": "DAILY THREAD | Dec 20, 2026",
+      "link": "https://www.managingmadrid.com/general/116899/daily-thread-dec-20-2026",
       "source": "Managing Madrid",
-      "published": "2026-12-19T06:05:45+00:00",
+      "published": "2026-12-20T07:39:55+00:00",
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
@@ -58,15 +58,81 @@
   ],
   "items": [
     {
+      "title": "Five Real Madrid players feature in the most valuable La Liga XI",
+      "link": "https://onefootball.com/en/news/five-real-madrid-players-feature-in-the-most-valuable-la-liga-xi-43995446",
+      "source": "OneFootball",
+      "published": "2026-12-20T09:30:00+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "12 years ago, the fourth Club World Cup was won",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-12-anos-se-gano-el-cuarto-mundial-de-clubes-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T10:31:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "What is Real Madrid’s starting line-up against Deportivo in LaLiga?",
+      "link": "https://en.as.com/soccer/what-is-real-madrids-starting-line-up-against-deportivo-in-laliga-f202612-n",
+      "source": "AS",
+      "published": "2026-12-20T07:46:01+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid ready to pull the Bernabéu from the 2030 World Cup unless it hosts the final",
+      "link": "https://en.as.com/soccer/real-madrid-ready-to-pull-the-bernabeu-from-the-2030-world-cup-unless-it-hosts-the-final-f202612-n",
+      "source": "AS",
+      "published": "2026-12-20T06:40:50+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Deportivo-Real Madrid: aiming to close the year with a victory",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T08:00:00+00:00",
+      "category": "試合日程",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "DAILY THREAD | Dec 20, 2026",
+      "link": "https://www.managingmadrid.com/general/116899/daily-thread-dec-20-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-20T07:39:55+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
       "title": "Endrick breaks his silence, joining a long list of Real Madrid players who went public to force a move",
       "link": "https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-madrid-players-who-went-public-to-force-a-move-f202612-n",
       "source": "AS",
       "published": "2026-12-19T15:10:59+00:00",
       "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Real Madrid announce squad for La Liga match against Deportivo",
@@ -74,10 +140,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-19T17:55:14+00:00",
       "category": "試合・戦術",
-      "title_ja": "試合に関するニュース",
-      "summary_ja": "試合に向けた見どころや状況を整理した内容で、チーム状態を把握するうえで押さえておきたい。相手との力関係だけでなく、選手起用や直近の流れも結果を左右するポイントになりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”",
@@ -85,10 +151,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-19T11:43:13+00:00",
       "category": "その他",
-      "title_ja": "エンドリッキに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mourinho: “We are playing a crucial match, and it’s essential to win it”",
@@ -107,10 +173,10 @@
       "source": "Football España",
       "published": "2026-12-19T09:38:36+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "AC Milan ready big offer for Real Madrid but need Endrick to play his part",
@@ -162,10 +228,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-19T06:05:45+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Two cup finals and a membership card: Mourinho’s history with CE Europa",
@@ -271,17 +337,6 @@
       "link": "https://www.managingmadrid.com/116827/real-madrid-announce-squad-for-copa-del-rey-match-against-avila",
       "source": "Managing Madrid",
       "published": "2026-12-17T14:32:09+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "DAILY THREAD | Dec 17, 2026",
-      "link": "https://www.managingmadrid.com/general/116806/daily-thread-dec-17-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-17T06:40:13+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
