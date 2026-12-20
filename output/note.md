@@ -40,7 +40,27 @@ https://en.as.com/soccer/endrick-breaks-his-silence-joining-a-long-list-of-real-
 
 ---
 
-## ③ Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16
+## ③ Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”
+
+**エンドリッキに関するニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2026-12-19 20:43
+
+🔗 リンク
+
+https://www.managingmadrid.com/coach/116893/mourinho-if-the-door-to-an-endrick-exit-was-closed-before-its-even-more-closed-now
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ④ Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16
 
 **レアル・マドリード関連ニュース**
 
@@ -60,7 +80,7 @@ https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey
 
 ---
 
-## ④ DAILY THREAD | Dec 19, 2026
+## ⑤ DAILY THREAD | Dec 19, 2026
 
 **レアル・マドリード関連ニュース**
 
@@ -80,29 +100,9 @@ https://www.managingmadrid.com/general/116881/daily-thread-dec-19-2026
 
 ---
 
-## ⑤ Europa-Real Madrid in the Round of 16 of the Copa del Rey
-
-**レアル・マドリード関連ニュース**
-
-情報元：Real Madrid Official
-
-分類：試合・戦術
-
-公開日時：2026-12-18 18:04
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/sorteo-octavos-de-final-de-la-copa-del-rey-18-12-2026
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「試合に関するニュース」、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「試合に関するニュース」、「エンドリッキに関するニュース」、「エンドリッキに関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
