@@ -1,38 +1,28 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-21T05:55:15.326173+09:00",
-  "count": 25,
+  "generated_at_jst": "2026-12-21T12:04:36.859692+09:00",
+  "count": 27,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Real Madrid's Starting Lineup Against Deportivo",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-ante-el-deportivo-20-12-2026",
+      "title": "Mourinho: \"I’m very happy with the group and with the players individually\"",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-20T18:30:29+00:00",
+      "published": "2026-12-20T22:30:45+00:00",
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     },
     {
-      "title": "Why isn’t Vinicius playing for Real Madrid against Deportivo in LaLiga?",
-      "link": "https://en.as.com/soccer/why-isnt-vinicius-playing-for-real-madrid-against-deportivo-in-laliga-f202612-n",
+      "title": "Even a little Mbappé is enough",
+      "link": "https://en.as.com/soccer/even-a-little-mbappe-is-enough-f202612-n",
       "source": "AS",
-      "published": "2026-12-20T18:30:00+00:00",
+      "published": "2026-12-20T22:22:45+00:00",
       "category": "その他",
-      "title_ja": "ヴィニシウスに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Carreras and Thiago, protagonists of the signing session in La Coruña",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/thiago-y-a-carreras-protagonistas-en-la-sesion-de-firmas-en-la-coruna-20-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-20T13:03:00+00:00",
-      "category": "移籍・契約",
       "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     },
     {
@@ -54,30 +44,128 @@
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
+    },
+    {
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
+      "source": "Football España",
+      "published": "2026-12-19T09:38:36+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Mourinho: \"I’m very happy with the group and with the players individually\"",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T22:30:45+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Jose Mourinho: “The scoreline doesn’t reflect the difficulty of the match”",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116930/jose-mourinho-the-scoreline-doesnt-reflect-the-difficulty-of-the-match",
+      "source": "Managing Madrid",
+      "published": "2026-12-20T23:51:50+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116927/real-madrid-3-0-deportivo-la-coruna-la-liga-2026-mbappe",
+      "source": "Managing Madrid",
+      "published": "2026-12-21T00:59:51+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Even a little Mbappé is enough",
+      "link": "https://en.as.com/soccer/even-a-little-mbappe-is-enough-f202612-n",
+      "source": "AS",
+      "published": "2026-12-20T22:22:45+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Madrid ends the year with a victory and a brace from Mbappé",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T22:00:08+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116933/top-10-players-deportivo-la-coruna-0-3-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-20T23:50:19+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Valverde: “The key was to score the first goal to maintain the advantage”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/declaraciones-valverde-post-deportivo-real-madrid-j17-liga-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T22:45:14+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Bernardo Silva: “The most important thing was to win and finish the year well”",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/bernardo-lo-mas-importante-era-ganar-y-terminar-bien-el-ano-20-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-20T22:55:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Immediate Reaction: Deportivo de A Coruña 0-3 Real Madrid",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116922/immediate-reaction-deportivo-de-a-coruna-0-3-real-madrid",
+      "source": "Managing Madrid",
+      "published": "2026-12-20T21:56:51+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
     {
       "title": "Why isn’t Vinicius playing for Real Madrid against Deportivo in LaLiga?",
       "link": "https://en.as.com/soccer/why-isnt-vinicius-playing-for-real-madrid-against-deportivo-in-laliga-f202612-n",
       "source": "AS",
       "published": "2026-12-20T18:30:00+00:00",
       "category": "その他",
-      "title_ja": "ヴィニシウスに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "Real Madrid's Starting Lineup Against Deportivo",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-ante-el-deportivo-20-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-20T18:30:29+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
@@ -91,17 +179,6 @@
       "selected": false
     },
     {
-      "title": "Carreras and Thiago, protagonists of the signing session in La Coruña",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/thiago-y-a-carreras-protagonistas-en-la-sesion-de-firmas-en-la-coruna-20-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-20T13:03:00+00:00",
-      "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
       "title": "Five Real Madrid players feature in the most valuable La Liga XI",
       "link": "https://onefootball.com/en/news/five-real-madrid-players-feature-in-the-most-valuable-la-liga-xi-43995446",
       "source": "OneFootball",
@@ -111,28 +188,6 @@
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
       "selected": true
-    },
-    {
-      "title": "12 years ago, the fourth Club World Cup was won",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-12-anos-se-gano-el-cuarto-mundial-de-clubes-20-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-20T10:31:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid is already in A Coruña",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-ya-esta-en-la-coruna-20-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-20T11:00:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
     },
     {
       "title": "What is Real Madrid’s starting line-up against Deportivo in LaLiga?",
@@ -206,10 +261,10 @@
       "source": "Football España",
       "published": "2026-12-19T09:38:36+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "AC Milan ready big offer for Real Madrid but need Endrick to play his part",
@@ -293,39 +348,6 @@
       "link": "https://www.managingmadrid.com/general/116852/daily-thread-dec-18-2026",
       "source": "Managing Madrid",
       "published": "2026-12-18T05:10:30+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid Beat Ávila 3-1 to Reach Copa del Rey Round of 16",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-news/116841/real-madrid-avila-3-1-copa-del-rey-round-of-16",
-      "source": "Managing Madrid",
-      "published": "2026-12-18T00:46:14+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho: “The team performed well, in the sense of playing a serious match”",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-domestic-cups/116844/mourinho-the-team-performed-well-in-the-sense-of-playing-a-serious-match",
-      "source": "Managing Madrid",
-      "published": "2026-12-17T22:37:28+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Immediate Reaction: Real Avilés 1-3 Real Madrid",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-domestic-cups/116836/immediate-reaction-real-aviles-1-3-real-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-17T21:52:23+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
