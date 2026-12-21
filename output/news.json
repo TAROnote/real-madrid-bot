@@ -1,18 +1,28 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-21T12:04:36.859692+09:00",
-  "count": 27,
+  "generated_at_jst": "2026-12-21T22:48:09.597794+09:00",
+  "count": 25,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Mourinho: \"I’m very happy with the group and with the players individually\"",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026",
+      "title": "Real Madrid conducted the ticket draw for the open-door training session for members.",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/el-real-madrid-llevo-a-cabo-el-sorteo-de-entradas-para-el-entrenamiento-a-puerta-abierta-para-los-socios-21-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-20T22:30:45+00:00",
+      "published": "2026-12-21T10:02:00+00:00",
+      "category": "チーム情報",
+      "title_ja": "トレーニングに関するニュース",
+      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
+      "date_estimated": false
+    },
+    {
+      "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
+      "link": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo",
+      "source": "Football España",
+      "published": "2026-12-21T07:12:52+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "title_ja": "クルトワに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
     {
@@ -26,12 +36,12 @@
       "date_estimated": false
     },
     {
-      "title": "Five Real Madrid players feature in the most valuable La Liga XI",
-      "link": "https://onefootball.com/en/news/five-real-madrid-players-feature-in-the-most-valuable-la-liga-xi-43995446",
-      "source": "OneFootball",
-      "published": "2026-12-20T09:30:00+00:00",
+      "title": "Why isn’t Vinicius playing for Real Madrid against Deportivo in LaLiga?",
+      "link": "https://en.as.com/soccer/why-isnt-vinicius-playing-for-real-madrid-against-deportivo-in-laliga-f202612-n",
+      "source": "AS",
+      "published": "2026-12-20T18:30:00+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
+      "title_ja": "ヴィニシウスに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     },
@@ -44,29 +54,41 @@
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
-    },
-    {
-      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
-      "link": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16",
-      "source": "Football España",
-      "published": "2026-12-19T09:38:36+00:00",
-      "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Real Madrid conducted the ticket draw for the open-door training session for members.",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/el-real-madrid-llevo-a-cabo-el-sorteo-de-entradas-para-el-entrenamiento-a-puerta-abierta-para-los-socios-21-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-21T10:02:00+00:00",
+      "category": "チーム情報",
+      "title_ja": "トレーニングに関するニュース",
+      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
+      "link": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo",
+      "source": "Football España",
+      "published": "2026-12-21T07:12:52+00:00",
+      "category": "試合・戦術",
+      "title_ja": "クルトワに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
     {
       "title": "Mourinho: \"I’m very happy with the group and with the players individually\"",
       "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026",
       "source": "Real Madrid Official",
       "published": "2026-12-20T22:30:45+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Jose Mourinho: “The scoreline doesn’t reflect the difficulty of the match”",
@@ -162,10 +184,10 @@
       "source": "AS",
       "published": "2026-12-20T18:30:00+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "ヴィニシウスに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
@@ -184,10 +206,10 @@
       "source": "OneFootball",
       "published": "2026-12-20T09:30:00+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "What is Real Madrid’s starting line-up against Deportivo in LaLiga?",
@@ -261,17 +283,6 @@
       "source": "Football España",
       "published": "2026-12-19T09:38:36+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "AC Milan ready big offer for Real Madrid but need Endrick to play his part",
-      "link": "https://en.as.com/soccer/ac-milan-ready-big-offer-for-real-madrid-but-need-endrick-to-play-his-part-f202612-n",
-      "source": "AS",
-      "published": "2026-12-19T07:54:21+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -316,39 +327,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-18T17:36:45+00:00",
       "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid draw CE Europa in Copa del Rey’s Round of 16",
-      "link": "https://www.managingmadrid.com/116865/real-madrid-draw-ce-europa-in-copa-del-reys-round-of-16",
-      "source": "Managing Madrid",
-      "published": "2026-12-18T12:33:37+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Endrick: “Mourinho is a great coach but I want to leave”",
-      "link": "https://www.managingmadrid.com/116861/endrick-mourinho-is-a-great-coach-but-i-want-to-leave",
-      "source": "Managing Madrid",
-      "published": "2026-12-18T10:07:27+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "DAILY THREAD | Dec 18, 2026",
-      "link": "https://www.managingmadrid.com/general/116852/daily-thread-dec-18-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-18T05:10:30+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
