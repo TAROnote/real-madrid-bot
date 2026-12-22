@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-22T08:54:33.893650+09:00",
-  "count": 24,
+  "generated_at_jst": "2026-12-22T13:50:28.619117+09:00",
+  "count": 23,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
@@ -124,17 +124,6 @@
       "selected": false
     },
     {
-      "title": "Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116927/real-madrid-3-0-deportivo-la-coruna-la-liga-2026-mbappe",
-      "source": "Managing Madrid",
-      "published": "2026-12-21T00:59:51+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
       "title": "Mourinho: \"I’m very happy with the group and with the players individually\"",
       "link": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/rueda-de-prensa-de-mourinho-post-deportivo-real-madrid-j17-liga-20-12-2026",
       "source": "Real Madrid Official",
@@ -150,6 +139,17 @@
       "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116930/jose-mourinho-the-scoreline-doesnt-reflect-the-difficulty-of-the-match",
       "source": "Managing Madrid",
       "published": "2026-12-20T23:51:50+00:00",
+      "category": "試合・戦術",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116927/real-madrid-3-0-deportivo-la-coruna-la-liga-2026-mbappe",
+      "source": "Managing Madrid",
+      "published": "2026-12-21T00:59:51+00:00",
       "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
@@ -305,17 +305,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-19T06:05:45+00:00",
       "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Two cup finals and a membership card: Mourinho’s history with CE Europa",
-      "link": "https://www.managingmadrid.com/coach/116876/two-cup-finals-and-a-membership-card-mourinhos-history-with-ce-europa",
-      "source": "Managing Madrid",
-      "published": "2026-12-19T01:12:15+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
