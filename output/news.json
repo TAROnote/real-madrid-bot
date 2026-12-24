@@ -1,18 +1,38 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-24T13:04:15.882259+09:00",
+  "generated_at_jst": "2026-12-24T21:56:38.599538+09:00",
   "count": 24,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Mourinho sends message to Madridistas",
-      "link": "https://en.as.com/soccer/mourinho-sends-message-to-madridistas-f202612-n",
+      "title": "When does Michael Olise’s Bayern Munich contract expire? How much could Real Madrid pay?",
+      "link": "https://en.as.com/soccer/when-does-michael-olises-bayern-munich-contract-expire-how-much-could-real-madrid-pay-f202612-n",
       "source": "AS",
-      "published": "2026-12-23T21:31:55+00:00",
-      "category": "その他",
+      "published": "2026-12-24T11:13:39+00:00",
+      "category": "移籍・契約",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Real Madrid's 2027 targets: José Mourinho eyes LaLiga and Champions League",
+      "link": "https://onefootball.com/en/news/real-madrids-2027-targets-jose-mourinho-eyes-laliga-and-champions-league-44018379",
+      "source": "OneFootball",
+      "published": "2026-12-24T10:13:11+00:00",
+      "category": "その他",
+      "title_ja": "チャンピオンズリーグに関するニュース",
+      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
+      "date_estimated": false
+    },
+    {
+      "title": "37 years ago Alfredo Di Stéfano won the Super Ballon d'Or",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-37-anos-alfredo-di-stefano-gano-el-superbalon-de-oro-24-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-24T08:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     },
     {
@@ -26,47 +46,71 @@
       "date_estimated": false
     },
     {
-      "title": "Florentino Pérez: “Merry Christmas, and may 2027 bring health, work, peace, solidarity, and happiness to everyone”",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/felicitacion-navidad-real-madrid-2026-23-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-23T16:00:00+00:00",
+      "title": "Florentino Pérez: “May 2027 bring health, work, peace, solidarity and happiness to everyone”",
+      "link": "https://www.managingmadrid.com/117014/florentino-perez-christmas-quotes-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-23T16:12:44+00:00",
       "category": "審判・クラブ運営",
       "title_ja": "フロレンティーノ・ペレス会長に関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "When will Rodrygo return from injury? Real Madrid comeback date and Mourinho’s plans",
-      "link": "https://en.as.com/soccer/when-will-rodrygo-return-from-injury-real-madrid-comeback-date-and-mourinhos-plans-f202612-n",
-      "source": "AS",
-      "published": "2026-12-23T14:16:31+00:00",
-      "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
-      "date_estimated": false
-    },
-    {
-      "title": "Vinicius: “I’m going through a rough stretch now but things change”",
-      "link": "https://www.managingmadrid.com/117011/vinicius-racism-quotes-2026-news",
-      "source": "Managing Madrid",
-      "published": "2026-12-23T11:12:11+00:00",
-      "category": "監督・選手の発言",
-      "title_ja": "ヴィニシウスに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     }
   ],
   "items": [
     {
+      "title": "Real Madrid's 2027 targets: José Mourinho eyes LaLiga and Champions League",
+      "link": "https://onefootball.com/en/news/real-madrids-2027-targets-jose-mourinho-eyes-laliga-and-champions-league-44018379",
+      "source": "OneFootball",
+      "published": "2026-12-24T10:13:11+00:00",
+      "category": "その他",
+      "title_ja": "チャンピオンズリーグに関するニュース",
+      "summary_ja": "チャンピオンズリーグに関する話題で、試合内容やチームの戦い方を確認するうえで重要な内容。レアル・マドリードにとって欧州での結果はクラブ評価に直結するため、注目度の高いニュース。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "When does Michael Olise’s Bayern Munich contract expire? How much could Real Madrid pay?",
+      "link": "https://en.as.com/soccer/when-does-michael-olises-bayern-munich-contract-expire-how-much-could-real-madrid-pay-f202612-n",
+      "source": "AS",
+      "published": "2026-12-24T11:13:39+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Arsenal considering move for Vinicius this winter -report",
+      "link": "https://www.managingmadrid.com/117028/arsenal-vinicius-2026-real-madrid-news-rumors",
+      "source": "Managing Madrid",
+      "published": "2026-12-24T10:12:30+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "37 years ago Alfredo Di Stéfano won the Super Ballon d'Or",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-37-anos-alfredo-di-stefano-gano-el-superbalon-de-oro-24-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-24T08:00:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
       "title": "Mourinho sends message to Madridistas",
       "link": "https://en.as.com/soccer/mourinho-sends-message-to-madridistas-f202612-n",
       "source": "AS",
       "published": "2026-12-23T21:31:55+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Confirmed: Real Madrid trio nominated for La Liga awards for December",
@@ -107,10 +151,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-23T16:00:00+00:00",
       "category": "審判・クラブ運営",
-      "title_ja": "フロレンティーノ・ペレス会長に関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Florentino Pérez: “May 2027 bring health, work, peace, solidarity and happiness to everyone”",
@@ -118,10 +162,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-23T16:12:44+00:00",
       "category": "審判・クラブ運営",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "フロレンティーノ・ペレス会長に関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "When will Rodrygo return from injury? Real Madrid comeback date and Mourinho’s plans",
@@ -129,10 +173,10 @@
       "source": "AS",
       "published": "2026-12-23T14:16:31+00:00",
       "category": "負傷・コンディション",
-      "title_ja": "負傷に関するニュース",
-      "summary_ja": "負傷やコンディションに関する更新で、今後の起用や復帰時期にも注目したい内容。シーズン終盤や重要な試合が続く時期ほど、選手層やローテーションに大きく影響する可能性がある。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Real Madrid 2026: Mourinho perfect in UCL, second in LaLiga on 43 points",
@@ -151,28 +195,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-23T11:12:11+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "ヴィニシウスに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "The Real Madrid Foundation supports the campaign against prostate cancer 'Don't Get Caught Offside' for another year",
-      "link": "https://www.realmadrid.com/en-US/news/club/foundation/la-fundacion-real-madrid-apoya-un-ano-mas-la-campana-contra-el-cancer-de-prostata-que-no-te-pille-fuera-de-juego-23-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-23T08:36:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Enjoy ‘Real Magnificos,’ the new animated series from Real Madrid",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/real-magnificos-la-nueva-serie-de-dibujos-animados-en-rm-play-22-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-23T09:35:00+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -194,17 +216,6 @@
       "link": "https://en.as.com/soccer/vinicius-theyll-never-get-me-down-ill-keep-on-dancing-f202612-n",
       "source": "AS",
       "published": "2026-12-22T20:15:52+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Real Madrid close the door on Militão",
-      "link": "https://en.as.com/soccer/real-madrid-close-the-door-on-militao-f202612-n",
-      "source": "AS",
-      "published": "2026-12-22T18:26:53+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
@@ -305,17 +316,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-21T14:00:58+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
-      "link": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo",
-      "source": "Football España",
-      "published": "2026-12-21T07:12:52+00:00",
-      "category": "試合・戦術",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
