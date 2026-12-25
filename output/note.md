@@ -1,6 +1,46 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-25）
 
-## ① La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park
+## ① Mbappé is going after Cristiano Ronaldo
+
+**レアル・マドリード関連ニュース**
+
+情報元：AS
+
+分類：その他
+
+公開日時：2026-12-25 16:57
+
+🔗 リンク
+
+https://en.as.com/soccer/mbappe-is-going-after-cristiano-ronaldo-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Mastantuono’s Fiorentina loan spell likely to continue–report
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：移籍・契約
+
+公開日時：2026-12-25 13:20
+
+🔗 リンク
+
+https://www.managingmadrid.com/real-madrid-cf-transfer-talk/117037/mastantuonos-fiorentina-loan-spell-likely-to-continue-report
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park
 
 **レアル・マドリード関連ニュース**
 
@@ -20,7 +60,7 @@ https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-s
 
 ---
 
-## ② When do Real Madrid and Barcelona play next after the LaLiga Christmas break?
+## ④ When do Real Madrid and Barcelona play next after the LaLiga Christmas break?
 
 **レアル・マドリード関連ニュース**
 
@@ -33,46 +73,6 @@ https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-s
 🔗 リンク
 
 https://en.as.com/soccer/when-do-real-madrid-and-barcelona-play-next-after-the-laliga-christmas-break-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ③ When does Michael Olise’s Bayern Munich contract expire? How much could Real Madrid pay?
-
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：移籍・契約
-
-公開日時：2026-12-24 20:13
-
-🔗 リンク
-
-https://en.as.com/soccer/when-does-michael-olises-bayern-munich-contract-expire-how-much-could-real-madrid-pay-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ④ Arsenal considering move for Vinicius this winter -report
-
-**ヴィニシウスに関するニュース**
-
-情報元：Managing Madrid
-
-分類：その他
-
-公開日時：2026-12-24 19:12
-
-🔗 リンク
-
-https://www.managingmadrid.com/117028/arsenal-vinicius-2026-real-madrid-news-rumors
 
 📝 **参考コメント（日本語）**
 
