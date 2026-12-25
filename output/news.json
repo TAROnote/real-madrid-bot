@@ -1,18 +1,38 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-25T21:49:06.462951+09:00",
-  "count": 20,
+  "generated_at_jst": "2026-12-26T07:17:49.557554+09:00",
+  "count": 22,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
     {
-      "title": "Mbappé is going after Cristiano Ronaldo",
-      "link": "https://en.as.com/soccer/mbappe-is-going-after-cristiano-ronaldo-f202612-n",
+      "title": "Mourinho still holds faith in Vinicius",
+      "link": "https://en.as.com/soccer/mourinho-still-holds-faith-in-vinicius-f202612-n",
       "source": "AS",
-      "published": "2026-12-25T07:57:29+00:00",
+      "published": "2026-12-25T20:59:29+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
+      "title_ja": "ヴィニシウスに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Arda Güler: Real star in La Liga's December XI with three top stats",
+      "link": "https://onefootball.com/en/news/arda-gueler-real-star-in-la-ligas-december-xi-with-three-top-stats-44023600",
+      "source": "OneFootball",
+      "published": "2026-12-25T18:50:51+00:00",
+      "category": "その他",
+      "title_ja": "ギュレルに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Merry Christmas: Open Thread 25/12/2026",
+      "link": "https://www.managingmadrid.com/general/117041/merry-christmas-open-thread-25-12-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-25T15:40:25+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
       "date_estimated": false
     },
     {
@@ -26,47 +46,82 @@
       "date_estimated": false
     },
     {
-      "title": "La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park",
-      "link": "https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid-out-of-the-park-44021112",
-      "source": "OneFootball",
-      "published": "2026-12-24T21:00:00+00:00",
-      "category": "試合日程",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "When do Real Madrid and Barcelona play next after the LaLiga Christmas break?",
-      "link": "https://en.as.com/soccer/when-do-real-madrid-and-barcelona-play-next-after-the-laliga-christmas-break-f202612-n",
-      "source": "AS",
-      "published": "2026-12-24T14:00:00+00:00",
-      "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "37 years ago Alfredo Di Stéfano won the Super Ballon d'Or",
-      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/hace-37-anos-alfredo-di-stefano-gano-el-superbalon-de-oro-24-12-2026",
+      "title": "Florentino Pérez: “Merry Christmas, and may 2027 bring health, work, peace, solidarity, and happiness to everyone”",
+      "link": "https://www.realmadrid.com/en-US/news/club/latest-news/felicitacion-navidad-real-madrid-2026-23-12-2026",
       "source": "Real Madrid Official",
-      "published": "2026-12-24T08:00:00+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "published": "2026-12-23T16:00:00+00:00",
+      "category": "審判・クラブ運営",
+      "title_ja": "フロレンティーノ・ペレス会長に関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
     }
   ],
   "items": [
     {
+      "title": "Mourinho still holds faith in Vinicius",
+      "link": "https://en.as.com/soccer/mourinho-still-holds-faith-in-vinicius-f202612-n",
+      "source": "AS",
+      "published": "2026-12-25T20:59:29+00:00",
+      "category": "その他",
+      "title_ja": "ヴィニシウスに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Switching play from left to right: The gulf between Toni Kroos and everyone else",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/117045/switching-play-from-left-to-right-the-gulf-between-toni-kroos-and-everyone-else",
+      "source": "Managing Madrid",
+      "published": "2026-12-25T20:05:43+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Arda Güler: Real star in La Liga's December XI with three top stats",
+      "link": "https://onefootball.com/en/news/arda-gueler-real-star-in-la-ligas-december-xi-with-three-top-stats-44023600",
+      "source": "OneFootball",
+      "published": "2026-12-25T18:50:51+00:00",
+      "category": "その他",
+      "title_ja": "ギュレルに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid members ask for 9,622 tickets for 4,000 places at 31 December open session",
+      "link": "https://www.football-espana.net/2026/12/25/real-madrid-members-ask-for-9622-tickets-for-4000-places-at-31-december-open-session",
+      "source": "Football España",
+      "published": "2026-12-25T14:28:25+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Merry Christmas: Open Thread 25/12/2026",
+      "link": "https://www.managingmadrid.com/general/117041/merry-christmas-open-thread-25-12-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-25T15:40:25+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
       "title": "Mbappé is going after Cristiano Ronaldo",
       "link": "https://en.as.com/soccer/mbappe-is-going-after-cristiano-ronaldo-f202612-n",
       "source": "AS",
       "published": "2026-12-25T07:57:29+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mastantuono’s Fiorentina loan spell likely to continue–report",
@@ -85,10 +140,10 @@
       "source": "OneFootball",
       "published": "2026-12-24T21:00:00+00:00",
       "category": "試合日程",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "When do Real Madrid and Barcelona play next after the LaLiga Christmas break?",
@@ -96,10 +151,10 @@
       "source": "AS",
       "published": "2026-12-24T14:00:00+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Real Madrid's 2027 targets: José Mourinho eyes LaLiga and Champions League",
@@ -140,10 +195,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-24T08:00:00+00:00",
       "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mourinho sends message to Madridistas",
@@ -195,10 +250,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-23T16:00:00+00:00",
       "category": "審判・クラブ運営",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "フロレンティーノ・ペレス会長に関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Florentino Pérez: “May 2027 bring health, work, peace, solidarity and happiness to everyone”",
@@ -206,17 +261,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-23T16:12:44+00:00",
       "category": "審判・クラブ運営",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "When will Rodrygo return from injury? Real Madrid comeback date and Mourinho’s plans",
-      "link": "https://en.as.com/soccer/when-will-rodrygo-return-from-injury-real-madrid-comeback-date-and-mourinhos-plans-f202612-n",
-      "source": "AS",
-      "published": "2026-12-23T14:16:31+00:00",
-      "category": "負傷・コンディション",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -249,28 +293,6 @@
       "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/117003/how-positional-was-zidanes-real-madrid",
       "source": "Managing Madrid",
       "published": "2026-12-23T04:23:02+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Bernardo Silva: “Learning from Mourinho after spending nine years with Guardiola is different but rewarding”",
-      "link": "https://www.managingmadrid.com/116992/bernardo-silva-learning-from-mourinho-after-spending-nine-years-with-guardiola-is-different-but-rewarding",
-      "source": "Managing Madrid",
-      "published": "2026-12-22T18:14:52+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Bellingham honored by his hometown Dudley",
-      "link": "https://www.managingmadrid.com/116988/bellingham-honored-by-his-hometown-dudley",
-      "source": "Managing Madrid",
-      "published": "2026-12-22T16:15:35+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
