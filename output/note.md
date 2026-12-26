@@ -1,18 +1,18 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-26）
 
-## ① Mourinho still holds faith in Vinicius
+## ① Will Vinícius leave Real Madrid in January? What we know about Arsenal and PSG’s interest
 
-**ヴィニシウスに関するニュース**
+**レアル・マドリード関連ニュース**
 
 情報元：AS
 
 分類：その他
 
-公開日時：2026-12-26 05:59
+公開日時：2026-12-26 17:30
 
 🔗 リンク
 
-https://en.as.com/soccer/mourinho-still-holds-faith-in-vinicius-f202612-n
+https://en.as.com/soccer/will-vinicius-leave-real-madrid-in-january-what-we-know-about-arsenal-and-psgs-interest-f202612-n
 
 📝 **参考コメント（日本語）**
 
@@ -20,23 +20,23 @@ https://en.as.com/soccer/mourinho-still-holds-faith-in-vinicius-f202612-n
 
 ---
 
-## ② Arda Güler: Real star in La Liga's December XI with three top stats
+## ② Rodrygo trains with group in December as return against Getafe on 3 January comes into view
 
-**ギュレルに関するニュース**
+**ロドリゴに関するニュース**
 
-情報元：OneFootball
+情報元：Football España
 
 分類：その他
 
-公開日時：2026-12-26 03:50
+公開日時：2026-12-26 16:18
 
 🔗 リンク
 
-https://onefootball.com/en/news/arda-gueler-real-star-in-la-ligas-december-xi-with-three-top-stats-44023600
+https://www.football-espana.net/2026/12/26/rodrygo-trains-with-group-in-december-as-return-against-getafe-on-3-january-comes-into-view
 
 📝 **参考コメント（日本語）**
 
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。
 
 ---
 
@@ -60,19 +60,19 @@ https://www.managingmadrid.com/general/117041/merry-christmas-open-thread-25-12-
 
 ---
 
-## ④ Mastantuono’s Fiorentina loan spell likely to continue–report
+## ④ La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park
 
 **レアル・マドリード関連ニュース**
 
-情報元：Managing Madrid
+情報元：OneFootball
 
-分類：移籍・契約
+分類：試合日程
 
-公開日時：2026-12-25 13:20
+公開日時：2026-12-25 06:00
 
 🔗 リンク
 
-https://www.managingmadrid.com/real-madrid-cf-transfer-talk/117037/mastantuonos-fiorentina-loan-spell-likely-to-continue-report
+https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid-out-of-the-park-44021112
 
 📝 **参考コメント（日本語）**
 
@@ -102,11 +102,11 @@ https://www.realmadrid.com/en-US/news/club/latest-news/felicitacion-navidad-real
 
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「ヴィニシウスに関するニュース」、「ギュレルに関するニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「ロドリゴに関するニュース」、「レアル・マドリード関連ニュース」です。
+
+今後の試合日程と、各大会での選手起用に注目です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
-
-移籍や契約に関する情報については、報道と正式発表を区別して今後の動向を追う必要があります。
 
 クラブ運営や審判に関する問題も、今後の公式発表を確認していきたいです。
 
