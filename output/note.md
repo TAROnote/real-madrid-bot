@@ -1,6 +1,46 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-27）
+# 📰 レアル・マドリードニュースまとめ（2026-12-28）
 
-## ① Asencio: “Endrick? If Mourinho wants you to stay, I’d listen”
+## ① Dubai hosted the first charity gala dinner in support of the Real Madrid Foundation
+
+**レアル・マドリード関連ニュース**
+
+情報元：Real Madrid Official
+
+分類：試合・戦術
+
+公開日時：2026-12-28 05:23
+
+🔗 リンク
+
+https://www.realmadrid.com/en-US/news/club/foundation/dubai-acogio-la-primera-cena-de-gala-benefica-a-favor-de-la-fundacion-real-madrid-27-12-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Thiago Pitarch set to join Racing Santander on loan deal -report
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：移籍・契約
+
+公開日時：2026-12-28 01:18
+
+🔗 リンク
+
+https://www.managingmadrid.com/117082/thiago-pitarch-real-madrid-racing-loan-deal-2026
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Asencio: “Endrick? If Mourinho wants you to stay, I’d listen”
 
 **エンドリッキに関するニュース**
 
@@ -20,7 +60,7 @@ https://www.managingmadrid.com/117079/asencio-quotes-real-madrid-2026-quotes-new
 
 ---
 
-## ② When will Man Utd’s JJ Gabriel move to Real Madrid? How much is will he cost?
+## ④ When will Man Utd’s JJ Gabriel move to Real Madrid? How much is will he cost?
 
 **レアル・マドリード関連ニュース**
 
@@ -40,7 +80,7 @@ https://en.as.com/soccer/when-will-man-utds-jj-gabriel-move-to-real-madrid-how-m
 
 ---
 
-## ③ Asencio defends Vinícius, backing Real Madrid teammate to bounce back
+## ⑤ Asencio defends Vinícius, backing Real Madrid teammate to bounce back
 
 **レアル・マドリード関連ニュース**
 
@@ -60,51 +100,11 @@ https://en.as.com/soccer/asencio-defends-vinicius-backing-real-madrid-teammate-t
 
 ---
 
-## ④ Alexander-Arnold not considering Real Madrid departure this winter
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：移籍・契約
-
-公開日時：2026-12-27 02:51
-
-🔗 リンク
-
-https://www.managingmadrid.com/117061/alexander-arnold-real-madrid-2026-transfer-rumors
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ⑤ La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park
-
-**レアル・マドリード関連ニュース**
-
-情報元：OneFootball
-
-分類：試合日程
-
-公開日時：2026-12-25 06:00
-
-🔗 リンク
-
-https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid-out-of-the-park-44021112
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」、「エンドリッキに関するニュース」です。
 
-今後の試合日程と、各大会での選手起用に注目です。
+直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
 監督や選手の発言を通じて、今後のチーム方針を確認していきたいです。
 

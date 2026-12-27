@@ -1,10 +1,30 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-27T21:20:32.291117+09:00",
-  "count": 17,
+  "generated_at_jst": "2026-12-28T06:40:48.584650+09:00",
+  "count": 15,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Dubai hosted the first charity gala dinner in support of the Real Madrid Foundation",
+      "link": "https://www.realmadrid.com/en-US/news/club/foundation/dubai-acogio-la-primera-cena-de-gala-benefica-a-favor-de-la-fundacion-real-madrid-27-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-27T20:23:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Thiago Pitarch set to join Racing Santander on loan deal -report",
+      "link": "https://www.managingmadrid.com/117082/thiago-pitarch-real-madrid-racing-loan-deal-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-27T16:18:11+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Asencio: “Endrick? If Mourinho wants you to stay, I’d listen”",
       "link": "https://www.managingmadrid.com/117079/asencio-quotes-real-madrid-2026-quotes-news",
@@ -34,29 +54,31 @@
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
-    },
-    {
-      "title": "Alexander-Arnold not considering Real Madrid departure this winter",
-      "link": "https://www.managingmadrid.com/117061/alexander-arnold-real-madrid-2026-transfer-rumors",
-      "source": "Managing Madrid",
-      "published": "2026-12-26T17:51:41+00:00",
-      "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park",
-      "link": "https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid-out-of-the-park-44021112",
-      "source": "OneFootball",
-      "published": "2026-12-24T21:00:00+00:00",
-      "category": "試合日程",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Dubai hosted the first charity gala dinner in support of the Real Madrid Foundation",
+      "link": "https://www.realmadrid.com/en-US/news/club/foundation/dubai-acogio-la-primera-cena-de-gala-benefica-a-favor-de-la-fundacion-real-madrid-27-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-27T20:23:00+00:00",
+      "category": "試合・戦術",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Thiago Pitarch set to join Racing Santander on loan deal -report",
+      "link": "https://www.managingmadrid.com/117082/thiago-pitarch-real-madrid-racing-loan-deal-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-27T16:18:11+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
     {
       "title": "When will Man Utd’s JJ Gabriel move to Real Madrid? How much is will he cost?",
       "link": "https://en.as.com/soccer/when-will-man-utds-jj-gabriel-move-to-real-madrid-how-much-is-will-he-cost-f202612-n",
@@ -107,27 +129,16 @@
       "source": "Managing Madrid",
       "published": "2026-12-26T17:51:41+00:00",
       "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "Dumfries: “I’m playing less than I’d like”",
-      "link": "https://www.managingmadrid.com/117058/dumfries-im-playing-less-than-id-like",
-      "source": "Managing Madrid",
-      "published": "2026-12-26T17:08:03+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
     },
     {
-      "title": "Will Vinícius leave Real Madrid in January? What we know about Arsenal and PSG’s interest",
-      "link": "https://en.as.com/soccer/will-vinicius-leave-real-madrid-in-january-what-we-know-about-arsenal-and-psgs-interest-f202612-n",
-      "source": "AS",
-      "published": "2026-12-26T08:30:17+00:00",
+      "title": "Dumfries: “I’m playing less than I’d like”",
+      "link": "https://www.managingmadrid.com/117058/dumfries-im-playing-less-than-id-like",
+      "source": "Managing Madrid",
+      "published": "2026-12-26T17:08:03+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
@@ -150,17 +161,6 @@
       "link": "https://www.football-espana.net/2026/12/26/rodrygo-trains-with-group-in-december-as-return-against-getafe-on-3-january-comes-into-view",
       "source": "Football España",
       "published": "2026-12-26T07:18:32+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Mourinho still holds faith in Vinicius",
-      "link": "https://en.as.com/soccer/mourinho-still-holds-faith-in-vinicius-f202612-n",
-      "source": "AS",
-      "published": "2026-12-25T20:59:29+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
@@ -217,28 +217,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-25T04:20:06+00:00",
       "category": "移籍・契約",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park",
-      "link": "https://onefootball.com/en/news/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid-out-of-the-park-44021112",
-      "source": "OneFootball",
-      "published": "2026-12-24T21:00:00+00:00",
-      "category": "試合日程",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "When do Real Madrid and Barcelona play next after the LaLiga Christmas break?",
-      "link": "https://en.as.com/soccer/when-do-real-madrid-and-barcelona-play-next-after-the-laliga-christmas-break-f202612-n",
-      "source": "AS",
-      "published": "2026-12-24T14:00:00+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
