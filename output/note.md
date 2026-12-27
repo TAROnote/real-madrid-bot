@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-27）
 
-## ① Alexander-Arnold not considering Real Madrid departure this winter
+## ① Asencio defends Vinícius, backing Real Madrid teammate to bounce back
+
+**レアル・マドリード関連ニュース**
+
+情報元：AS
+
+分類：その他
+
+公開日時：2026-12-27 08:31
+
+🔗 リンク
+
+https://en.as.com/soccer/asencio-defends-vinicius-backing-real-madrid-teammate-to-bounce-back-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Alexander-Arnold not considering Real Madrid departure this winter
 
 **レアル・マドリード関連ニュース**
 
@@ -13,26 +33,6 @@
 🔗 リンク
 
 https://www.managingmadrid.com/117061/alexander-arnold-real-madrid-2026-transfer-rumors
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② Will Vinícius leave Real Madrid in January? What we know about Arsenal and PSG’s interest
-
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-26 17:30
-
-🔗 リンク
-
-https://en.as.com/soccer/will-vinicius-leave-real-madrid-in-january-what-we-know-about-arsenal-and-psgs-interest-f202612-n
 
 📝 **参考コメント（日本語）**
 
