@@ -1,10 +1,40 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-29T00:04:46.089937+09:00",
-  "count": 18,
+  "generated_at_jst": "2026-12-29T10:21:50.194375+09:00",
+  "count": 20,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Kylian Mbappe and Arda Guler win two trophies each at Globe Soccer Awards",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-news/117098/kylian-mbappe-and-arda-guler-win-two-trophies-each-at-globe-soccer-awards",
+      "source": "Managing Madrid",
+      "published": "2026-12-28T23:26:34+00:00",
+      "category": "選手・記録",
+      "title_ja": "エムバペに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
+    {
+      "title": "Cristiano: “If he keeps this up, Mbappé will win the Ballon d’Or”",
+      "link": "https://en.as.com/soccer/cristiano-if-he-keeps-this-up-mbappe-will-win-the-ballon-dor-f202612-n",
+      "source": "AS",
+      "published": "2026-12-28T21:49:29+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false
+    },
+    {
+      "title": "Real Madrid put Rodrygo and Militão contract extensions on hold",
+      "link": "https://en.as.com/soccer/real-madrid-put-rodrygo-and-militao-contract-extensions-on-hold-f202612-n",
+      "source": "AS",
+      "published": "2026-12-28T20:04:35+00:00",
+      "category": "移籍・契約",
+      "title_ja": "ロドリゴに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
+    },
     {
       "title": "Courtois: “I have three or four years left in football”",
       "link": "https://www.managingmadrid.com/117092/courtois-real-madrid-quotes-retirement-2026",
@@ -24,39 +54,75 @@
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
-    },
-    {
-      "title": "The one Real Madrid deal still on the table",
-      "link": "https://en.as.com/soccer/the-one-real-madrid-deal-still-on-the-table-f202612-n",
-      "source": "AS",
-      "published": "2026-12-28T09:28:24+00:00",
-      "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Thiago Pitarch set to join Racing Santander on loan deal -report",
-      "link": "https://www.managingmadrid.com/117082/thiago-pitarch-real-madrid-racing-loan-deal-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-27T16:18:11+00:00",
-      "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Merry Christmas: Open Thread 25/12/2026",
-      "link": "https://www.managingmadrid.com/general/117041/merry-christmas-open-thread-25-12-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-25T15:40:25+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
-      "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Cristiano: “If he keeps this up, Mbappé will win the Ballon d’Or”",
+      "link": "https://en.as.com/soccer/cristiano-if-he-keeps-this-up-mbappe-will-win-the-ballon-dor-f202612-n",
+      "source": "AS",
+      "published": "2026-12-28T21:49:29+00:00",
+      "category": "その他",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Kylian Mbappe and Arda Guler win two trophies each at Globe Soccer Awards",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-news/117098/kylian-mbappe-and-arda-guler-win-two-trophies-each-at-globe-soccer-awards",
+      "source": "Managing Madrid",
+      "published": "2026-12-28T23:26:34+00:00",
+      "category": "選手・記録",
+      "title_ja": "エムバペに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Real Madrid put Rodrygo and Militão contract extensions on hold",
+      "link": "https://en.as.com/soccer/real-madrid-put-rodrygo-and-militao-contract-extensions-on-hold-f202612-n",
+      "source": "AS",
+      "published": "2026-12-28T20:04:35+00:00",
+      "category": "移籍・契約",
+      "title_ja": "ロドリゴに関するニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Mbappé, Globe Soccer Awards Best Player and Best Forward of 2026",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-premios-globe-soccer-al-mejor-jugador-y-al-mejor-delantero-de-2026-28-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-28T19:46:00+00:00",
+      "category": "選手・記録",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Real Madrid have no plans to recall Franco Mastantuono as Fiorentina loan turns sour",
+      "link": "https://en.as.com/soccer/real-madrid-have-no-plans-to-recall-franco-mastantuono-as-fiorentina-loan-turns-sour-f202612-n",
+      "source": "AS",
+      "published": "2026-12-28T17:16:57+00:00",
+      "category": "移籍・契約",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Arda Güler receives the Maradona Award at the 2026 Globe Soccer Awards",
+      "link": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/arda-guler-recibe-el-premio-maradona-en-los-globe-soccer-2026-28-12-2026",
+      "source": "Real Madrid Official",
+      "published": "2026-12-28T19:50:00+00:00",
+      "category": "選手・記録",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
     {
       "title": "LaLiga ends 2026: Barça top on 51, Raphinha leads Mbappé in Pichichi race",
       "link": "https://onefootball.com/en/news/laliga-ends-2026-barca-top-on-51-raphinha-leads-mbappe-in-pichichi-race-44034802",
@@ -74,10 +140,10 @@
       "source": "AS",
       "published": "2026-12-28T09:28:24+00:00",
       "category": "その他",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mbappé’s New Year’s resolutions",
@@ -140,17 +206,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-27T16:18:11+00:00",
       "category": "移籍・契約",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false,
-      "selected": true
-    },
-    {
-      "title": "When will Man Utd’s JJ Gabriel move to Real Madrid? How much is will he cost?",
-      "link": "https://en.as.com/soccer/when-will-man-utds-jj-gabriel-move-to-real-madrid-how-much-is-will-he-cost-f202612-n",
-      "source": "AS",
-      "published": "2026-12-27T08:48:55+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
@@ -221,39 +276,6 @@
       "summary_ja": "",
       "date_estimated": false,
       "selected": false
-    },
-    {
-      "title": "Switching play from left to right: The gulf between Toni Kroos and everyone else",
-      "link": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/117045/switching-play-from-left-to-right-the-gulf-between-toni-kroos-and-everyone-else",
-      "source": "Managing Madrid",
-      "published": "2026-12-25T20:05:43+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Arda Güler: Real star in La Liga's December XI with three top stats",
-      "link": "https://onefootball.com/en/news/arda-gueler-real-star-in-la-ligas-december-xi-with-three-top-stats-44023600",
-      "source": "OneFootball",
-      "published": "2026-12-25T18:50:51+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Merry Christmas: Open Thread 25/12/2026",
-      "link": "https://www.managingmadrid.com/general/117041/merry-christmas-open-thread-25-12-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-25T15:40:25+00:00",
-      "category": "試合・戦術",
-      "title_ja": "レアル・マドリード関連ニュース",
-      "summary_ja": "この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。",
-      "date_estimated": false,
-      "selected": true
     }
   ]
 }
