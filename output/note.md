@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2026-12-31）
 
-## ① Real Madrid return from Christmas break: When is their next game and who is unavailable?
+## ① Real Madrid return to training after the Christmas break
+
+**トレーニングに関するニュース**
+
+情報元：Managing Madrid
+
+分類：チーム情報
+
+公開日時：2026-12-31 12:10
+
+🔗 リンク
+
+https://www.managingmadrid.com/real-madrid-cf-news/117163/real-madrid-return-to-training-after-the-christmas-break
+
+📝 **参考コメント（日本語）**
+
+チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。
+
+---
+
+## ② Real Madrid return from Christmas break: When is their next game and who is unavailable?
 
 **レアル・マドリード関連ニュース**
 
@@ -13,26 +33,6 @@
 🔗 リンク
 
 https://en.as.com/soccer/real-madrid-return-from-christmas-break-when-is-their-next-game-and-who-is-unavailable-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ② Bellingham’s contract extension with Real Madrid is imminent -report
-
-**ベリンガムに関するニュース**
-
-情報元：Managing Madrid
-
-分類：移籍・契約
-
-公開日時：2026-12-31 01:46
-
-🔗 リンク
-
-https://www.managingmadrid.com/117143/bellingham-real-madrid-contract-extesion-news-2026-rumors
 
 📝 **参考コメント（日本語）**
 
@@ -60,27 +60,7 @@ https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-fall
 
 ---
 
-## ④ Real Madrid returned to training
-
-**トレーニングに関するニュース**
-
-情報元：Real Madrid Official
-
-分類：チーム情報
-
-公開日時：2026-12-30 22:12
-
-🔗 リンク
-
-https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-30-12-2026
-
-📝 **参考コメント（日本語）**
-
-チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。
-
----
-
-## ⑤ “Milan still interested in Endrick,” says his agent
+## ④ “Milan still interested in Endrick,” says his agent
 
 **エンドリッキに関するニュース**
 
@@ -100,9 +80,29 @@ https://www.managingmadrid.com/117140/milan-endric-rumors-reports-2026
 
 ---
 
+## ⑤ Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal
+
+**レアル・マドリード関連ニュース**
+
+情報元：Football España
+
+分類：移籍・契約
+
+公開日時：2026-12-30 16:19
+
+🔗 リンク
+
+https://www.football-espana.net/2026/12/30/real-madrid-loan-thiago-pitarch-to-racing-after-mourinho-drops-his-refusal
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「レアル・マドリード関連ニュース」、「ベリンガムに関するニュース」、「レアル・マドリード関連ニュース」です。
+今回の主なニュースは、「トレーニングに関するニュース」、「レアル・マドリード関連ニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 

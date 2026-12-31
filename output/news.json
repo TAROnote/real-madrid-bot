@@ -1,10 +1,20 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2026-12-31T08:04:41.644682+09:00",
-  "count": 17,
+  "generated_at_jst": "2026-12-31T13:18:07.897833+09:00",
+  "count": 19,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
+    {
+      "title": "Real Madrid return to training after the Christmas break",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-news/117163/real-madrid-return-to-training-after-the-christmas-break",
+      "source": "Managing Madrid",
+      "published": "2026-12-31T03:10:26+00:00",
+      "category": "チーム情報",
+      "title_ja": "トレーニングに関するニュース",
+      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
+      "date_estimated": false
+    },
     {
       "title": "Real Madrid return from Christmas break: When is their next game and who is unavailable?",
       "link": "https://en.as.com/soccer/real-madrid-return-from-christmas-break-when-is-their-next-game-and-who-is-unavailable-f202612-n",
@@ -16,16 +26,6 @@
       "date_estimated": false
     },
     {
-      "title": "Bellingham’s contract extension with Real Madrid is imminent -report",
-      "link": "https://www.managingmadrid.com/117143/bellingham-real-madrid-contract-extesion-news-2026-rumors",
-      "source": "Managing Madrid",
-      "published": "2026-12-30T16:46:57+00:00",
-      "category": "移籍・契約",
-      "title_ja": "ベリンガムに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
       "title": "Official Statement",
       "link": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-fallecimiento-diogenes-30-12-2026",
       "source": "Real Madrid Official",
@@ -33,16 +33,6 @@
       "category": "試合・戦術",
       "title_ja": "レアル・マドリード関連ニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
-      "date_estimated": false
-    },
-    {
-      "title": "Real Madrid returned to training",
-      "link": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-30-12-2026",
-      "source": "Real Madrid Official",
-      "published": "2026-12-30T13:12:00+00:00",
-      "category": "チーム情報",
-      "title_ja": "トレーニングに関するニュース",
-      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
       "date_estimated": false
     },
     {
@@ -54,9 +44,52 @@
       "title_ja": "エンドリッキに関するニュース",
       "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false
+    },
+    {
+      "title": "Real Madrid loan Thiago Pitarch to Racing after Mourinho drops his refusal",
+      "link": "https://www.football-espana.net/2026/12/30/real-madrid-loan-thiago-pitarch-to-racing-after-mourinho-drops-his-refusal",
+      "source": "Football España",
+      "published": "2026-12-30T07:19:52+00:00",
+      "category": "移籍・契約",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "date_estimated": false
     }
   ],
   "items": [
+    {
+      "title": "Real Madrid return to training after the Christmas break",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-news/117163/real-madrid-return-to-training-after-the-christmas-break",
+      "source": "Managing Madrid",
+      "published": "2026-12-31T03:10:26+00:00",
+      "category": "チーム情報",
+      "title_ja": "トレーニングに関するニュース",
+      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
+      "date_estimated": false,
+      "selected": true
+    },
+    {
+      "title": "Daily Thoughts: 31 Dec. 2026",
+      "link": "https://www.managingmadrid.com/latest-news/117147/daily-thoughts-31-dec-2026",
+      "source": "Managing Madrid",
+      "published": "2026-12-30T23:37:59+00:00",
+      "category": "その他",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
+    {
+      "title": "Thiago Pitarch explains his decision to leave Real Madrid on loan",
+      "link": "https://www.managingmadrid.com/real-madrid-cf-news/117159/thiago-pitarch-explains-his-decision-to-leave-real-madrid-on-loan",
+      "source": "Managing Madrid",
+      "published": "2026-12-31T01:00:47+00:00",
+      "category": "移籍・契約",
+      "title_ja": "",
+      "summary_ja": "",
+      "date_estimated": false,
+      "selected": false
+    },
     {
       "title": "Real Madrid return from Christmas break: When is their next game and who is unavailable?",
       "link": "https://en.as.com/soccer/real-madrid-return-from-christmas-break-when-is-their-next-game-and-who-is-unavailable-f202612-n",
@@ -74,10 +107,10 @@
       "source": "Managing Madrid",
       "published": "2026-12-30T16:46:57+00:00",
       "category": "移籍・契約",
-      "title_ja": "ベリンガムに関するニュース",
-      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Official Statement",
@@ -96,10 +129,10 @@
       "source": "Real Madrid Official",
       "published": "2026-12-30T13:12:00+00:00",
       "category": "チーム情報",
-      "title_ja": "トレーニングに関するニュース",
-      "summary_ja": "チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。",
+      "title_ja": "",
+      "summary_ja": "",
       "date_estimated": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Six Barça, four Real Madrid and Kike Salas: LaLiga’s 2026 XI, €50m clause",
@@ -129,10 +162,10 @@
       "source": "Football España",
       "published": "2026-12-30T07:19:52+00:00",
       "category": "移籍・契約",
-      "title_ja": "",
-      "summary_ja": "",
+      "title_ja": "レアル・マドリード関連ニュース",
+      "summary_ja": "レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。",
       "date_estimated": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Real Madrid have no plans to withdraw the Bernabéu from the 2030 World Cup—report",
@@ -228,17 +261,6 @@
       "source": "Managing Madrid",
       "published": "2026-12-28T11:00:18+00:00",
       "category": "監督・選手の発言",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "My Final Article On Managing Madrid",
-      "link": "https://www.managingmadrid.com/kiyans-observations/116920/my-final-article-on-managing-madrid",
-      "source": "Managing Madrid",
-      "published": "2026-12-27T23:22:03+00:00",
-      "category": "その他",
       "title_ja": "",
       "summary_ja": "",
       "date_estimated": false,
