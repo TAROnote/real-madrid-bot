@@ -1,18 +1,58 @@
-# 📰 レアル・マドリードニュースまとめ（2026-12-31）
+# 📰 レアル・マドリードニュースまとめ（2027-01-01）
 
-## ① Medical Report on Courtois
+## ① OFFICIAL: Endrick out four months with foot fracture
 
-**クルトワに関するニュース**
+**エンドリッキに関するニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2027-01-01 03:32
+
+🔗 リンク
+
+https://www.managingmadrid.com/117179/official-endrick-out-four-months-with-foot-fracture
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ② Real Madrid confirm JJ Gabriel signing: How long is his contract and where will he play?
+
+**レアル・マドリード関連ニュース**
+
+情報元：AS
+
+分類：移籍・契約
+
+公開日時：2027-01-01 02:43
+
+🔗 リンク
+
+https://en.as.com/soccer/real-madrid-confirm-jj-gabriel-signing-how-long-is-his-contract-and-where-will-he-play-f202612-n
+
+📝 **参考コメント（日本語）**
+
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
+
+---
+
+## ③ Endrick's Medical Report
+
+**負傷・コンディションに関するニュース**
 
 情報元：Real Madrid Official
 
 分類：負傷・コンディション
 
-公開日時：2026-12-31 21:30
+公開日時：2027-01-01 02:16
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-medico-de-courtois-31-12-2026
+https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-medico-de-endrick-31-12-2026
 
 📝 **参考コメント（日本語）**
 
@@ -20,7 +60,7 @@ https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-
 
 ---
 
-## ② Madridismo enjoyed at the Di Stéfano
+## ④ Official Statement: JJ Gabriel
 
 **レアル・マドリード関連ニュース**
 
@@ -28,19 +68,19 @@ https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-
 
 分類：試合・戦術
 
-公開日時：2026-12-31 21:00
+公開日時：2027-01-01 01:28
 
 🔗 リンク
 
-https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-madridismo-disfruto-en-el-alfredo-di-stefano-31-12-2026
+https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026
 
 📝 **参考コメント（日本語）**
 
-この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
+レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
 
 ---
 
-## ③ Real Madrid return to training after the Christmas break
+## ⑤ Real Madrid return to training after the Christmas break
 
 **トレーニングに関するニュース**
 
@@ -60,49 +100,9 @@ https://www.managingmadrid.com/real-madrid-cf-news/117163/real-madrid-return-to-
 
 ---
 
-## ④ Thiago Pitarch explains his decision to leave Real Madrid on loan
-
-**レアル・マドリード関連ニュース**
-
-情報元：Managing Madrid
-
-分類：移籍・契約
-
-公開日時：2026-12-31 10:00
-
-🔗 リンク
-
-https://www.managingmadrid.com/real-madrid-cf-news/117159/thiago-pitarch-explains-his-decision-to-leave-real-madrid-on-loan
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
-## ⑤ Real Madrid return from Christmas break: When is their next game and who is unavailable?
-
-**レアル・マドリード関連ニュース**
-
-情報元：AS
-
-分類：その他
-
-公開日時：2026-12-31 05:23
-
-🔗 リンク
-
-https://en.as.com/soccer/real-madrid-return-from-christmas-break-when-is-their-next-game-and-who-is-unavailable-f202612-n
-
-📝 **参考コメント（日本語）**
-
-レアル・マドリードに関する重要トピックで、チームやクラブの動きを追ううえで確認しておきたい内容。選手の状態、監督方針、移籍市場の動きなど、今後の流れを読む材料になりそうだ。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「クルトワに関するニュース」、「レアル・マドリード関連ニュース」、「トレーニングに関するニュース」です。
+今回の主なニュースは、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」、「負傷・コンディションに関するニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
