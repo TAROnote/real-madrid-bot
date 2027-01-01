@@ -1,6 +1,26 @@
 # 📰 レアル・マドリードニュースまとめ（2027-01-01）
 
-## ① OFFICIAL: Endrick out four months with foot fracture
+## ① HAPPY NEW YEAR: 01 Jan. 2027
+
+**レアル・マドリード関連ニュース**
+
+情報元：Managing Madrid
+
+分類：その他
+
+公開日時：2027-01-01 12:55
+
+🔗 リンク
+
+https://www.managingmadrid.com/latest-news/117190/happy-new-year-01-jan-2027
+
+📝 **参考コメント（日本語）**
+
+この記事ではレアル・マドリードに関する主要な話題が扱われており、今後の動向を追ううえでも注目したい。チーム状況やクラブの判断を知る材料として、引き続きチェックしておきたい内容。
+
+---
+
+## ② OFFICIAL: Endrick out four months with foot fracture
 
 **エンドリッキに関するニュース**
 
@@ -20,7 +40,7 @@ https://www.managingmadrid.com/117179/official-endrick-out-four-months-with-foot
 
 ---
 
-## ② Real Madrid confirm JJ Gabriel signing: How long is his contract and where will he play?
+## ③ Real Madrid confirm JJ Gabriel signing: How long is his contract and where will he play?
 
 **レアル・マドリード関連ニュース**
 
@@ -40,7 +60,7 @@ https://en.as.com/soccer/real-madrid-confirm-jj-gabriel-signing-how-long-is-his-
 
 ---
 
-## ③ Endrick's Medical Report
+## ④ Endrick's Medical Report
 
 **負傷・コンディションに関するニュース**
 
@@ -60,7 +80,7 @@ https://www.realmadrid.com/en-US/news/football/first-team/medical-reports/parte-
 
 ---
 
-## ④ Official Statement: JJ Gabriel
+## ⑤ Official Statement: JJ Gabriel
 
 **レアル・マドリード関連ニュース**
 
@@ -80,29 +100,9 @@ https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-g
 
 ---
 
-## ⑤ Real Madrid return to training after the Christmas break
-
-**トレーニングに関するニュース**
-
-情報元：Managing Madrid
-
-分類：チーム情報
-
-公開日時：2026-12-31 12:10
-
-🔗 リンク
-
-https://www.managingmadrid.com/real-madrid-cf-news/117163/real-madrid-return-to-training-after-the-christmas-break
-
-📝 **参考コメント（日本語）**
-
-チームは次戦に向けて調整を進めており、コンディションや戦術面の確認が主なポイントになっている。主力選手の状態や起用法にも関わるため、試合前の流れを把握するうえで押さえておきたい内容。
-
----
-
 ## 🧾 記事全体のコメント
 
-今回の主なニュースは、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」、「負傷・コンディションに関するニュース」です。
+今回の主なニュースは、「レアル・マドリード関連ニュース」、「エンドリッキに関するニュース」、「レアル・マドリード関連ニュース」です。
 
 直近の試合で見られた課題が、次戦でどのように改善されるかにも注目したいところです。
 
