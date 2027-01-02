@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "generated_at_jst": "2027-01-02T07:59:36.032354+09:00",
-  "count": 27,
+  "generated_at_jst": "2027-01-02T13:01:03.750132+09:00",
+  "count": 26,
   "selected_count": 5,
   "translation_model": "rule-based-japanese",
   "selected_items": [
@@ -337,17 +337,6 @@
       "link": "https://www.managingmadrid.com/real-madrid-cf-news/117137/real-madrid-have-no-plans-to-withdraw-the-bernabeu-from-the-2030-world-cup-report",
       "source": "Managing Madrid",
       "published": "2026-12-30T05:31:24+00:00",
-      "category": "その他",
-      "title_ja": "",
-      "summary_ja": "",
-      "date_estimated": false,
-      "selected": false
-    },
-    {
-      "title": "Daily Thoughts: 30 Dec. 2026",
-      "link": "https://www.managingmadrid.com/latest-news/117125/daily-thoughts-30-dec-2026",
-      "source": "Managing Madrid",
-      "published": "2026-12-29T23:19:27+00:00",
       "category": "その他",
       "title_ja": "",
       "summary_ja": "",
